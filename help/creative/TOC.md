@@ -47,6 +47,7 @@ breadcrumb-title: Creative Guide
     + [Manage creative bundles](/help/creative/creative-libraries/bundle-manage.md)
 + Ad experiences {#creative-experiences}
   + [About experiences in Advertising Creative](/help/creative/experiences/experience-about.md)
+  + [Performance-based recommendations for standard ads](/help/creative/experiences/experience-performance-based-recommendations.md)
   + Experiences with targeting {#experience-targeted}
     + [The decision tree layout](/help/creative/experiences/experience-decision-tree.md)
     + [Create an experience with targeting](/help/creative/experiences/experience-create-targeting.md)
