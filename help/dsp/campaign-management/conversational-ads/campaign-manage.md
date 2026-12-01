@@ -21,11 +21,9 @@ You're billed for [!DNL ChatGPT Ads] usage at the end of the month with your oth
 
 ## The [!UICONTROL Conversational Ads Beta] > [!UICONTROL Campaigns] view {#campaign-views-about}
 
-The [!UICONTROL Conversational Ads Beta] > [!UICONTROL Campaigns] view includes three tabs: [!UICONTROL Campaigns], [!UICONTROL Ad Groups], and [!UICONTROL Ads]. Each tab lists the campaigns, ad groups, or ads for the selected account, along with performance data for the selected date range. Performance data at the campaign, ad group, and ad level includes [!UICONTROL Impressions], [!UICONTROL Clicks], [!UICONTROL Spend], [!UICONTROL CTR], [!UICONTROL Avg CPC], and [!UICONTROL Avg CPM].
+The [!UICONTROL Conversational Ads Beta] > [!UICONTROL Campaigns] view includes three tabs: [!UICONTROL Campaigns], [!UICONTROL Ad Groups], and [!UICONTROL Ads]. Each tab lists the campaigns, ad groups, or ads for the selected account, along with performance data for the selected date range. Performance data at the campaign, ad group, and ad level includes [!UICONTROL Impressions], [!UICONTROL Clicks], [!UICONTROL Conversions], [!UICONTROL Media Cost], [!UICONTROL Total Cost], [!UICONTROL CTR], [!UICONTROL Avg CPC], and [!UICONTROL Avg CPM].
 
->[!NOTE]
->
->* Organizations who are configured to view tax values in reporting views won't see them for [!DNL ChatGPT Ads]. Calculate your tax values manually.
+[!UICONTROL Media Cost] is the media spend. [!UICONTROL Total Cost] includes media spend, [!DNL Adobe] technology fees, and estimated tax. Cost values are in the [!DNL ChatGPT Ads] account's currency.
 
 ### Available actions
 
@@ -50,6 +48,8 @@ The [!UICONTROL Conversational Ads Beta] > [!UICONTROL Campaigns] view includes 
 ### Create a [!DNL ChatGPT Ads] conversational ad campaign {#campaign-create}
 
 When you create a campaign, you can optionally create its first ad group and ad. Each step creates that entity as soon as you click **[!UICONTROL Next]**, so you can't go back to a previous step&mdash;if you need to change something afterward, edit it once the wizard is closed.
+
+For a campaign with the [!UICONTROL Conversions] objective, first [create a conversion event](conversion-event-create.md) for the account.
 
 1. In the main menu, click **[!UICONTROL Conversational Ads Beta]**.
 
@@ -97,7 +97,7 @@ When you create a campaign, you can optionally create its first ad group and ad.
 
 1. Hold the cursor over the row and click **[!UICONTROL ...] > [!UICONTROL Edit]**.
 
-1. Edit any of the [campaign settings](#campaign-settings), [ad group settings](#ad-group-settings), and [ad settings](#ad-settings).
+1. Edit the [campaign settings](#campaign-settings).
 
 1. Click **[!UICONTROL Save]**.
 
@@ -107,13 +107,29 @@ When you create a campaign, you can optionally create its first ad group and ad.
 
 **[!UICONTROL Campaign type]:** (Read-only) *Standard* is the only available type.
 
-**[!UICONTROL Objective]:** The metric on which to focus the campaign: *Reach* or *Clicks*. The objective determines the bid type for the campaign's ad groups.
+**[!UICONTROL Objective]:** The metric on which to focus the campaign: *Reach*, *Clicks*, or *Conversions*. The objective determines the available [ad group bid strategies](#ad-group-settings). You can't change the objective after you create the campaign.
 
-**[!UICONTROL Locations]:** (Optional) One or more specific locations to target. To target all locations, leave this setting empty. To specify a specific location, enter at least two letters that appear anywhere within the name, and then click the name within the search results.
+**[!UICONTROL Billing event]:** (Campaigns with the [!UICONTROL Conversions] objective only) How you're charged: *Clicks (CPC)* (the default) or *Impressions (CPM)*. You can't change the billing event after you create the campaign. Campaigns with the [!UICONTROL Reach] objective are billed for impressions, and campaigns with the [!UICONTROL Clicks] objective are billed for clicks.
+
+**[!UICONTROL Conversion event]** or **[!UICONTROL Conversion events]:** The account's [conversion events](conversion-event-create.md) to use for the campaign:
+
+* Campaigns with the [!UICONTROL Conversions] objective require one event to optimize toward. You can't change the event after you create the campaign.
+
+* Campaigns with the [!UICONTROL Reach] or [!UICONTROL Clicks] objective can optionally track multiple events. You can change the selected events later.
+
+**[!UICONTROL Locations]:** (Optional) One or more countries, states, or cities to target. To target all supported locations except any exclusions, leave this setting empty. To find a location, enter at least two characters in the name, and then select the location in the search results.
+
+**[!UICONTROL Excluded locations]:** (Optional) One or more countries, states, or cities in which you don't want to run ads. Search for and select locations in the same way as for [!UICONTROL Locations].
+
+**[!UICONTROL Platforms]:** The platforms on which to run ads: *Android app*, *Android web*, *Desktop web*, *iOS app*, and *iOS web*. All platforms are selected by default. Select at least one platform.
+
+**[!UICONTROL Include audience]:** (Optional) One or more [custom audiences](audience-manage.md) to target. Only ready audiences with at least 25,000 matched users can be included.
+
+**[!UICONTROL Exclude audience]:** (Optional) One or more [custom audiences](audience-manage.md) to exclude. Audiences must be ready, but there's no minimum matched-user count for exclusions. You can't both include and exclude the same audience.
 
 **[!UICONTROL Budget type]:** *Daily budget* or *Lifetime budget*.
 
-**[!UICONTROL Budget]:** The budget for the specified budget type. The value must be greater than zero (0).
+**[!UICONTROL Budget]:** The budget for the specified budget type, in the account's currency. The value must be greater than zero (0).
 
 **[!UICONTROL Start date]:** The date the campaign starts, in the account's timezone.
 
@@ -157,11 +173,19 @@ When you create a campaign, you can optionally create its first ad group and ad.
 
 **[!UICONTROL Ad group name]:** A unique name for the ad group. The name must include at least three characters.
 
-**[!UICONTROL Maximum CPC bid]** or **[!UICONTROL Maximum CPM bid]:** The maximum amount you'll pay for each click or for 1,000 impressions. The value must be greater than zero (0). The campaign's objective determines the bid field: *Clicks* campaigns show **[!UICONTROL Maximum CPC bid]**, and *Reach* campaigns show **[!UICONTROL Maximum CPM bid]**.
+**[!UICONTROL Bid strategy]:** (Campaigns with the [!UICONTROL Clicks] or [!UICONTROL Conversions] objective only) How bids are set:
 
->[!TIP]
->
->Higher bids may win more auctions.
+* **[!UICONTROL Autobid]:** (The default for new ad groups) Automatically sets bids to get the most clicks or conversions, depending on the campaign objective, within the campaign budget.
+
+* **[!UICONTROL Target CPC]:** (Campaigns with the [!UICONTROL Clicks] objective only) Optimizes toward an average cost per click.
+
+* **[!UICONTROL Target CPA]:** (Campaigns with the [!UICONTROL Conversions] objective only) Optimizes toward an average cost per conversion.
+
+Existing ad groups that use a manual maximum bid also show [!UICONTROL Manual: Max bid]. The bid amount is read-only and is kept unless you switch to [!UICONTROL Autobid], [!UICONTROL Target CPC], or [!UICONTROL Target CPA], as applicable.
+
+**[!UICONTROL Target CPC]** or **[!UICONTROL Target CPA]:** (When you select a target bid strategy) The average amount you want to pay per click or conversion, in the account's currency. The value must be greater than zero (0). Individual clicks or conversions may cost more or less than the target; the target isn't a maximum bid.
+
+**[!UICONTROL Maximum CPM bid]:** (Campaigns with the [!UICONTROL Reach] objective only) The maximum amount you'll pay for 1,000 impressions, in the account's currency. The value must be greater than zero (0). Higher bids may win more auctions.
 
 **[!UICONTROL Context hints]:** (Optional) A description of the conversations, topics, or keywords for which your products or services are relevant. These hints guide matching but aren't exact-match targeting rules.
 
@@ -258,3 +282,6 @@ Redisplay the list of campaigns, ad groups, or ads when other users may have mad
 >[!MORELIKETHIS]
 >
 >* [Manage conversational ad accounts](account-manage.md)
+>* [Create a conversion event](conversion-event-create.md)
+>* [Manage custom audiences](audience-manage.md)
+>* [View change history](change-history-view.md)
