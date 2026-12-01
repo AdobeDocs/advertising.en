@@ -30,6 +30,8 @@ Support isn't available for [!DNL Microsoft Advertising] accounts.
 
 1. In the main menu, click **[!UICONTROL Goals] > [!UICONTROL Conversions]**.
 
+1. Click the **[!UICONTROL Other Networks]** tab.
+
 1. Above the data table, click **[!UICONTROL Set up Conversion]**.
 
 1. Specify the [conversion action settings](#conversion-action-settings-google).
