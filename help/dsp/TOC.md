@@ -106,6 +106,7 @@ index: true
   + [FAQs about campaign management](/help/dsp/campaign-management/faq-campaign-management.md)
   + [FAQs about universal video](/help/dsp/campaign-management/faq-universal-video.md)
 + Conversational Ads (Beta) {#conversational-ads}
+  + [About [!DNL ChatGPT Ads] in DSP](/help/dsp/campaign-management/conversational-ads/about.md)
   + [Manage [!DNL ChatGPT] conversational ad accounts](/help/dsp/campaign-management/conversational-ads/account-manage.md)
   + [Manage [!DNL ChatGPT] conversational ad campaigns, ad groups, and ads](/help/dsp/campaign-management/conversational-ads/campaign-manage.md)
   + [Create a tracking pixel for [!DNL ChatGPT Ads]](/help/dsp/campaign-management/conversational-ads/conversion-pixel-create.md)

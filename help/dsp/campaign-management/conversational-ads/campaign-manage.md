@@ -119,7 +119,7 @@ For a campaign with the [!UICONTROL Conversions] objective, first [create a conv
 
 **[!UICONTROL Enable Tracking]:** Whether to enable landing page suffix-based tracking for the campaign. New campaigns use the [account's tracking setting](account-manage.md#account-settings) by default. You can change the tracking setting for an individual campaign.
 
-When you enable tracking, DSP manages the `ef_id` tracking parameter in the landing page suffix that it sends to [!DNL OpenAI]. For accounts with an [!DNL Analytics] integration, DSP also manages the AMO ID (`s_kwcid`) parameter. For [!DNL Adobe Analytics] measurement, first [confirm the advertiser's integration and report-suite mappings](account-manage.md#analytics-tracking).
+When you enable tracking, DSP manages the `ef_id` tracking parameter in the landing page suffix that it sends to [!DNL OpenAI]. For accounts with an Adobe Analytics integration, DSP also manages the AMO ID (`s_kwcid`) parameter. For [!DNL Adobe Analytics] measurement, first [confirm the advertiser's integration and report-suite mappings](about.md#analytics-tracking).
 
 The [!UICONTROL Enable Tracking] setting is separate from the [!DNL OpenAI] tracking pixel and conversion events.
 
@@ -289,6 +289,7 @@ Redisplay the list of campaigns, ad groups, or ads when other users may have mad
 
 >[!MORELIKETHIS]
 >
+>* [About [!DNL ChatGPT Ads] in DSP](about.md)
 >* [Manage conversational ad accounts](account-manage.md)
 >* [Create a conversion event](conversion-event-create.md)
 >* [Manage custom audiences](audience-manage.md)

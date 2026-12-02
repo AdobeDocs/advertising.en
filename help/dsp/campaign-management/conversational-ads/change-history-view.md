@@ -37,5 +37,6 @@ The table includes the [!UICONTROL Level], [!UICONTROL Name], [!UICONTROL Attrib
 
 >[!MORELIKETHIS]
 >
+>* [About [!DNL ChatGPT Ads] in DSP](about.md)
 >* [Manage conversational ad campaigns](campaign-manage.md)
 >* [Manage conversational ad accounts](account-manage.md)
