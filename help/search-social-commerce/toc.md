@@ -262,8 +262,8 @@ role_v2:
 + Targeting {#targeting}
   + Audiences {#audiences-new-ui}
     + [Manage audiences](/help/search-social-commerce/targeting/audiences/audience-manage.md)
-    + [Manage audience targets for campaigns and ad groups](/help/search-social-commerce/targeting/audiences/audience-targets-manage.md)
-    + [Manage audience exclusions for campaigns and ad groups](/help/search-social-commerce/targeting/audiences/audience-exclusions.md)
+    + [Manage audience targets for [!DNL Google Ads] and [!DNL Microsoft Advertising]](/help/search-social-commerce/targeting/audiences/audience-targets-manage.md)
+    + [Manage audience exclusions for [!DNL Google Ads] and [!DNL Microsoft Advertising]](/help/search-social-commerce/targeting/audiences/audience-exclusions.md)
   + [Manage [!DNL Google Ads] dynamic search targets](/help/search-social-commerce/targeting/dynamic-search-target-manage.md)
   + [Manage placements](/help/search-social-commerce/targeting/placement-manage.md)
 + Library {#library}

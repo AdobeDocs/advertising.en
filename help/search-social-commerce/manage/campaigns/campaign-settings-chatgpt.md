@@ -63,9 +63,9 @@ You can [create a conversion event](/help/search-social-commerce/goals/conversio
 
 **[!UICONTROL Landing Page Suffix]:** (Optional) Any parameters to append to the end of landing page URLs to track information. Example: `param1=value1&param2=value2`.
 
-**[!UICONTROL Include audience]:** (Optional) Existing custom audiences for the account whose users are eligible to see ads in the campaign. Only audiences that are ready and have at least 25,000 matched users are selectable. Audience sizes are shown as ranges, not exact counts.
+**[!UICONTROL Include audience]:** (Optional) Existing [custom audiences](/help/search-social-commerce/targeting/audiences/audience-manage.md#audience-chatgpt-create) for the account whose users are eligible to see ads in the campaign. Only audiences that are ready and have at least 25,000 matched users are selectable. Audience sizes are shown as ranges, not exact counts.
 
-**[!UICONTROL Exclude audience]:** (Optional) Existing custom audiences for the account whose users shouldn't see ads in the campaign. Only audiences that are ready are selectable. Ready audiences with fewer than 25,000 matched users can be excluded even though they can't be included.
+**[!UICONTROL Exclude audience]:** (Optional) Existing [custom audiences](/help/search-social-commerce/targeting/audiences/audience-manage.md#audience-chatgpt-create) for the account whose users shouldn't see ads in the campaign. Only audiences that are ready are selectable. Ready audiences with fewer than 25,000 matched users can be excluded even though they can't be included.
 
 Audiences that are still processing, have no matched users, or failed processing aren't available for inclusion or exclusion.
 

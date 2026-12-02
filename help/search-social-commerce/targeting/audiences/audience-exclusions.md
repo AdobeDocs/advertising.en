@@ -1,5 +1,5 @@
 ---
-title: Manage audience exclusions for campaigns and ad groups
+title: Manage audience exclusions for [!DNL Google Ads] and [!DNL Microsoft Advertising]
 description: Learn about Google Ads and Microsoft Advertising audience exclusions, including how to delete Google Ads exclusions.
 feature: Search Campaign Management
 product_v2:
@@ -17,9 +17,13 @@ role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
 ---
-# Manage audience exclusions for campaigns and ad groups
+# Manage audience exclusions for [!DNL Google Ads] and [!DNL Microsoft Advertising]
 
 *[!DNL Google Ads] and [!DNL Microsoft Advertising] accounts only*
+
+>[!NOTE]
+>
+>The procedures on this page don't apply to [!DNL ChatGPT Ads]. To exclude custom audiences from a [!DNL ChatGPT Ads] campaign, select them in the "[!UICONTROL Exclude audience]"setting in the [campaign settings](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md), rather than in the [!UICONTROL Exclusions] view.
 
 An audience exclusion prevents ads in a campaign or ad group from being shown to users in a specific [audience](audience-manage.md).
 
@@ -108,4 +112,4 @@ Copy the visible information in selected rows, according to the applied filters 
 >[!MORELIKETHIS]
 >
 >* [Manage audiences](audience-manage.md)
->* [Manage audience targets for campaigns and ad groups](audience-targets-manage.md)
+>* [Manage audience targets for [!DNL Google Ads] and [!DNL Microsoft Advertising]](audience-targets-manage.md)
