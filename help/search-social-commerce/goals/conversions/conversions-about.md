@@ -16,7 +16,11 @@ subfeature_v2:
 ---
 # (New UI) Available features for managing conversion metrics
 
-From the [!UICONTROL Goals] > [!UICONTROL Conversions] view, you can do the following:
+The [!UICONTROL Goals] > [!UICONTROL Conversions] view has separate tabs for [!UICONTROL Other Networks] and [!UICONTROL ChatGPT Ads].
+
+## [!UICONTROL Other Networks] tab
+
+From this tab, you can do the following:
 
 * [Generate an Adobe Advertising conversion-tracking tag](/help/search-social-commerce/goals/conversions/conversion-tag-generate.md)
 
@@ -33,3 +37,11 @@ From the [!UICONTROL Goals] > [!UICONTROL Conversions] view, you can do the foll
 * [Create conversion actions for [!DNL Google Ads] enhanced conversions for leads](/help/search-social-commerce/goals/conversions/conversion-action-google-create.md) to be tracked for individual [!DNL Google Ads] accounts.
 
 * [Upload first-party, offline conversion data](/help/search-social-commerce/goals/conversions/conversions-upload-offline-enhanced-conversions.md) to map to your existing [!DNL Google Ads] enhanced conversions for leads and [[!DNL Microsoft Advertising] enhanced conversions](https://help.ads.microsoft.com/#apex/ads/en/60178).
+
+## [!UICONTROL ChatGPT Ads] tab
+
+From this tab, you can do the following for a selected [!DNL ChatGPT Ads] account:
+
+* [Create a pixel and copy its code](conversion-pixel-chatgpt-create.md).
+
+* [Create conversion events](conversion-event-chatgpt-create.md) to associate with campaigns.

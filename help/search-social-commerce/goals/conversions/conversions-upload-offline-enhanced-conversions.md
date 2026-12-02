@@ -26,6 +26,8 @@ You can upload your first-party, offline conversion data &mdash; including hashe
 
 1. In the main menu, click **[!UICONTROL Goals] > [!UICONTROL Conversions]**.
 
+1. Click the **[!UICONTROL Other Networks]** tab.
+
 1. Above the data table, click **[!UICONTROL Set up Conversion]**.
 
 1. Specify the data upload settings:

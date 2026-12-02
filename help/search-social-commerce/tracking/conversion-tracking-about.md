@@ -31,6 +31,8 @@ Search, Social, & Commerce can use conversion data that's tracked in the followi
 
 * **[!DNL Google Analytics] conversions:** The advertiser uses the [!DNL Google Analytics] tag to track all conversions. See "[[!DNL Google Ads] conversion data in Search, Social, & Commerce](google-conversion-data.md)" for more information about the conversions that are automatically synced.
 
+* **[!DNL ChatGPT Ads] conversions:** The advertiser [creates and implements a [!DNL ChatGPT Ads] pixel](/help/search-social-commerce/goals/conversions/conversion-pixel-chatgpt-create.md) and [creates conversion events](/help/search-social-commerce/goals/conversions/conversion-event-chatgpt-create.md) for the ad account. [!DNL ChatGPT Ads]-tracked conversions, click-through conversions, and view-through conversions are available in the [[!UICONTROL Campaigns] view](/help/search-social-commerce/manage/campaigns/campaign-manage.md#campaign-view-about). This setup is separate from [landing page suffix-based tracking and [!DNL Analytics] reporting](/help/search-social-commerce/manage/accounts/api-accounts/api-account-manage.md#account-details).
+
 * **Advertiser-tracked conversions:** (Search, Social, & Commerce clients only) The advertiser provides Search, Social, & Commerce a feed file with any combination of online and offline conversion data. See "[Conversion tracking using an EF ID feed](feed-efid.md)" and "[Conversion tracking using a transaction ID feed](feed-transaction-id.md)."
 
 ## Comparison of each conversion tracking method {#conversion-tracking-comparison}
