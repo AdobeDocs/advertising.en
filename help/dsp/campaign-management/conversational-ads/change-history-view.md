@@ -19,7 +19,7 @@ Review changes to campaigns, ad groups, and ads in a [conversational ad account]
 
 >[!NOTE]
 >
->Changes may take some time to appear. Targeting, audience, and conversion changes aren't recorded.
+>Changes take up to 24 hours to appear in the history. Targeting, audience, and conversion changes aren't recorded.
 
 1. In the main menu, click **[!UICONTROL Conversational Ads Beta]**.
 
