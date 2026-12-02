@@ -63,9 +63,25 @@ The [!UICONTROL Conversational Ads Beta] > [!UICONTROL Accounts] tab lists the [
 
 * [Edit an account](#account-edit)
 
+* [Configure [!DNL Adobe Analytics] tracking for [!DNL ChatGPT Ads]](#analytics-tracking)
+
 * [Refresh the account list](#account-refresh)
 
 * [Return to the DSP main menu](#return-to-menu)
+
+## [!DNL Adobe Analytics] tracking for [!DNL ChatGPT Ads] {#analytics-tracking}
+
+With an [!DNL Adobe Analytics for Advertising] integration, you can measure website activity associated with your [!DNL ChatGPT Ads] campaigns in [!DNL Analytics].
+
+<!-- REVIEW QUESTION: Which ChatGPT traffic metrics and classifications are delivered to Analytics, and when does data become available? Verify end-to-end delivery before publishing any more specific reporting claims. -->
+
+Ask your [!DNL Adobe] Account Team to confirm that the advertiser's integration and report-suite mappings are configured to receive [!DNL ChatGPT Ads] data. An administrator configures report suites in the advertiser's [!UICONTROL General] > [!UICONTROL Integrations] settings, under [!UICONTROL Report suites] > [!UICONTROL Adobe Analytics]. This configuration requires an [!UICONTROL Attribution services] connection.<!-- Not published: See the [advertiser integration settings](/help/dsp/admin/advertiser-settings.md). -->
+
+<!-- REVIEW QUESTION: Do advertiser-level report-suite mappings automatically apply to DSP-managed ChatGPT accounts, or is additional account-level mapping or provisioning required? Current source has no report-suite picker in the ChatGPT account dialog. -->
+
+When you create or edit an account, configure **[!UICONTROL Enable Tracking]** in the [account settings](#account-settings). You can also enable or disable tracking for individual campaigns in the [campaign settings](campaign-manage.md#campaign-settings).
+
+This setup is separate from creating an [!DNL OpenAI] [tracking pixel](conversion-pixel-create.md) and [conversion events](conversion-event-create.md).
 
 ## Manage accounts
 
@@ -115,7 +131,7 @@ New accounts are created in a paused state while [!DNL OpenAI] reviews them. DSP
 
 ### Edit a [!DNL ChatGPT Ads] conversational ad account {#account-edit}
 
-You can edit an account's account name, legal business name, brand name, website, and favicon after you create it.
+You can edit an account's account name, legal business name, brand name, website, favicon, and tracking setting after you create it.
 
 1. In the main menu, click **[!UICONTROL Conversational Ads Beta]**.
 
@@ -127,7 +143,7 @@ You can edit an account's account name, legal business name, brand name, website
 
 >[!IMPORTANT]
 >
->Changing the legal business name, brand name, website, or favicon restarts [!DNL OpenAI]'s review for the account. The account won't serve ads again until the account is re-approved.
+>Changing the legal business name, brand name, website, or favicon restarts [!DNL OpenAI]'s review for the account. The account won't serve ads again until the account is re-approved. Changing only the tracking setting doesn't restart the account review.
 
 ### Refresh the account list {#account-refresh}
 
@@ -165,7 +181,9 @@ Account, legal business, and brand names must each include 2-1000 characters and
 
 To upload an icon, click **[!UICONTROL Upload favicon]** (new accounts) or **[!UICONTROL Replace favicon]** (existing accounts), and then locate and select a file on your device or network.
 
-**[!UICONTROL Enable Tracking]:** Whether to enable tracking by default for new campaigns. The setting is off by default. New campaigns start with this setting.
+**[!UICONTROL Enable Tracking]:** Sets the default tracking setting for new campaigns. Tracking is disabled by default for new accounts. You can enable or disable tracking for an individual campaign in the [campaign settings](campaign-manage.md#campaign-settings), regardless of the account's setting.
+
+For [!DNL Adobe Analytics] measurement, first confirm the advertiser's integration and report-suite mappings, and then [enable tracking for the account or individual campaigns](#analytics-tracking).
 
 Pixel-based conversion measurement requires a separate [tracking pixel](conversion-pixel-create.md) and [conversion event](conversion-event-create.md).
 

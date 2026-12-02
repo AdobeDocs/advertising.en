@@ -117,6 +117,14 @@ For a campaign with the [!UICONTROL Conversions] objective, first [create a conv
 
 * Campaigns with the [!UICONTROL Reach] or [!UICONTROL Clicks] objective can optionally track multiple events. You can change the selected events later.
 
+**[!UICONTROL Enable Tracking]:** Whether to enable landing page suffix-based tracking for the campaign. New campaigns use the [account's tracking setting](account-manage.md#account-settings) by default. You can change the tracking setting for an individual campaign.
+
+When you enable tracking, DSP manages the `ef_id` tracking parameter in the landing page suffix that it sends to [!DNL OpenAI]. For accounts with an [!DNL Analytics] integration, DSP also manages the AMO ID (`s_kwcid`) parameter. For [!DNL Adobe Analytics] measurement, first [confirm the advertiser's integration and report-suite mappings](account-manage.md#analytics-tracking).
+
+The [!UICONTROL Enable Tracking] setting is separate from the [!DNL OpenAI] tracking pixel and conversion events.
+
+**[!UICONTROL Landing page suffix]:** (Optional) Additional parameters to append to the landing page URL, such as `utm_source=chatgpt&utm_medium=cpc`. Enter parameters as `key=value` pairs separated by `&`, without a leading `?` or `&` and without spaces.
+
 **[!UICONTROL Locations]:** (Optional) One or more countries, states, or cities to target. To target all supported locations except any exclusions, leave this setting empty. To find a location, enter at least two characters in the name, and then select the location in the search results.
 
 **[!UICONTROL Excluded locations]:** (Optional) One or more countries, states, or cities in which you don't want to run ads. Search for and select locations in the same way as for [!UICONTROL Locations].
