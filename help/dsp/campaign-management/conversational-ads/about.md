@@ -35,15 +35,11 @@ To use the feature, contact your [!DNL Adobe] Account Team to begin the onboardi
 
 ## [!DNL Adobe Analytics] tracking for [!DNL ChatGPT Ads] {#analytics-tracking}
 
-With an [!DNL Adobe Analytics for Advertising] integration, you can measure website activity associated with your [!DNL ChatGPT Ads] campaigns in [!DNL Analytics].
+With an [!DNL Adobe Analytics for Advertising] integration, you can measure website activity associated with your [!DNL ChatGPT Ads] campaigns in [!DNL Analytics]. DSP sends the following information to [!DNL Analytics]: your aggregate campaign metrics (impressions, clicks, and media spend) and click-level trackers (including the unique identifier [ef_id] and ad-level identifiers [ad ID, ad group ID, campaign ID, and ad account ID]).
 
-<!-- REVIEW QUESTION: Which ChatGPT traffic metrics and classifications are delivered to Analytics, and when does data become available? Verify end-to-end delivery before publishing any more specific reporting claims. -->
+Ask your [!DNL Adobe] Account Team to confirm that the advertiser's integration is configured to receive [!DNL ChatGPT Ads] data. To track and report campaign data, you'll specify the [!DNL Analytics] report suites for each [!DNL ChatGPT Ads] account instead of using the report suites already specified for the advertiser's [!DNL Analytics] integration.
 
-Ask your [!DNL Adobe] Account Team to confirm that the advertiser's integration and report-suite mappings are configured to receive [!DNL ChatGPT Ads] data. An administrator configures report suites in the advertiser's [!UICONTROL General] > [!UICONTROL Integrations] settings, under [!UICONTROL Report suites] > [!UICONTROL Adobe Analytics]. This configuration requires an [!UICONTROL Attribution services] connection.<!-- Not published: See the [advertiser integration settings](/help/dsp/admin/advertiser-settings.md). -->
-
-<!-- REVIEW QUESTION: Do advertiser-level report-suite mappings automatically apply to DSP-managed ChatGPT accounts, or is additional account-level mapping or provisioning required? Current source has no report-suite picker in the ChatGPT account dialog. -->
-
-When you create or edit an account, turn on tracking using the **[!UICONTROL Enable Tracking]** feature in the [account settings](account-manage.md#account-settings). You can also enable or disable tracking for individual campaigns in the [campaign settings](campaign-manage.md#campaign-settings).
+When you create or edit an account, enable tracking and specify the report suite in the [account settings](account-manage.md#account-settings). You can also enable or disable tracking for individual campaigns in the [campaign settings](campaign-manage.md#campaign-settings).
 
 This setup is separate from creating an [!DNL OpenAI] [tracking pixel](conversion-pixel-create.md) and [conversion events](conversion-event-create.md).
 

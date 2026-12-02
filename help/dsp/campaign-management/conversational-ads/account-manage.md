@@ -145,11 +145,13 @@ Account, legal business, and brand names must each include 2-1000 characters and
 
 To upload an icon, click **[!UICONTROL Upload favicon]** (new accounts) or **[!UICONTROL Replace favicon]** (existing accounts), and then locate and select a file on your device or network.
 
-**[!UICONTROL Enable Tracking]:** Sets the default tracking setting for new campaigns. Tracking is disabled by default for new accounts. You can enable or disable tracking for an individual campaign in the [campaign settings](campaign-manage.md#campaign-settings), regardless of the account's setting.
+**[!UICONTROL Enable Tracking]:** Sets the default tracking setting for new campaigns. Enable tracking to capture and measure campaign performance using landing page suffix-based tracking. Tracking is disabled by default for new accounts. For Adobe Analytics measurement, first [confirm the advertiser's integration](about.md#analytics-tracking); then, enable tracking for the account, and select one or more [!DNL Analytics] report suites to use for tracking and reporting.
 
-For [!DNL Adobe Analytics] measurement, first [confirm the advertiser's integration and report-suite mappings](about.md#analytics-tracking), and then enable tracking for the account or individual campaigns.
+You can enable or disable tracking for an individual campaign in the [campaign settings](campaign-manage.md#campaign-settings), regardless of the account's setting.
 
 Pixel-based conversion measurement requires a separate [tracking pixel](conversion-pixel-create.md) and [conversion event](conversion-event-create.md).
+
+**[!UICONTROL Adobe Analytics Report Suite]:** One or more of the advertiser's available [!DNL Analytics] report suites to receive tracking and reporting data for this [!DNL ChatGPT Ads] account. This account-specific selection is separate from the advertiser's [!DNL Analytics] integration settings.
 
 **[!UICONTROL I agree to these terms and conditions.]:** (New accounts only) A checkbox to indicate that you agree to the legal terms. Select the checkbox to create an account.
 
