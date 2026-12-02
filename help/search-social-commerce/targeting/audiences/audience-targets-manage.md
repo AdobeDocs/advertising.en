@@ -1,5 +1,5 @@
 ---
-title: Manage audience targets for campaigns and ad groups
+title: Manage audience targets for [!DNL Google Ads] and [!DNL Microsoft Advertising]
 description: Learn how to manage audience targets and their bid adjustments for Google Ads and Microsoft Advertising.
 feature: Search Campaign Management
 product_v2:
@@ -17,9 +17,13 @@ role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
 ---
-# Manage audience targets for campaigns and ad groups
+# Manage audience targets for [!DNL Google Ads] and [!DNL Microsoft Advertising]
 
 *[!DNL Google Ads] and [!DNL Microsoft Advertising] accounts only*
+
+>[!NOTE]
+>
+>The procedures on this page don't apply to [!DNL ChatGPT Ads]. To target custom audiences in a [!DNL ChatGPT Ads] campaign, select them in "[!UICONTROL Include audience]" setting in the [campaign settings](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md), rather than in the [!UICONTROL Targets] view.
 
 [!DNL Google Ads] campaigns and ad groups, and [!DNL Microsoft Advertising] ad groups, can target specific [audiences](audience-manage.md) from the same ad network. The ad network determines how large an audience must be to be targetable.
 
@@ -158,4 +162,4 @@ For a set value, 0% doesn't adjust the bid. Other supported values range from -9
 >[!MORELIKETHIS]
 >
 >* [Manage audiences](audience-manage.md)
->* [Manage audience exclusions for campaigns and ad groups](audience-exclusions.md)
+>* [Manage audience exclusions for [!DNL Google Ads] and [!DNL Microsoft Advertising]](audience-exclusions.md)

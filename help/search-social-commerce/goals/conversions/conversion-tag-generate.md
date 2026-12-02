@@ -25,6 +25,8 @@ Create a separate conversion tag for each set of metrics that you want to track.
 
 1. In the main menu, click **[!UICONTROL Goals] > [!UICONTROL Conversions]**.
 
+1. Click the **[!UICONTROL Other Networks]** tab.
+
 1. In the main toolbar, click **[!UICONTROL Conversion Tag]**.
 
 1. Specify the [conversion tag settings](#conversion-tag-settings).

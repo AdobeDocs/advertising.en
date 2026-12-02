@@ -55,7 +55,9 @@ From the list of conversion metrics that are available, each user with access to
 
 ## View the conversion metrics tracked for an advertiser
 
-* In the main menu, click **[!UICONTROL Goals] > [!UICONTROL Conversions]**.
+1. In the main menu, click **[!UICONTROL Goals] > [!UICONTROL Conversions]**.
+
+1. Click the **[!UICONTROL Other Networks]** tab.
 
 All conversion metrics that have been gathered for the advertiser, and any different display names assigned to them, are listed. Each metric row includes the source of the metric.
 
@@ -70,6 +72,8 @@ You can't delete an existing display name.
 >For [metrics from [!DNL Google Analytics]](/help/search-social-commerce/legacy-ui/admin/data-sources/data-source-about.md), any manual changes to the display name are overwritten if you update or reauthenticate the integration. Similarly, any name changes within [!DNL Google Analytics] are ignored unless you [update](/help/search-social-commerce/legacy-ui/admin/data-sources/data-source-edit.md) or [reauthenticate](/help/search-social-commerce/legacy-ui/admin/data-sources/data-source-reauthenticate.md) the integration.
 
 1. In the main menu, click **[!UICONTROL Goals] > [!UICONTROL Conversions]**.
+
+1. Click the **[!UICONTROL Other Networks]** tab.
 
 1. Filter the list [from the toolbar](/help/search-social-commerce/common-tasks/data-views/ad-hoc-settings/column-filter-apply-from-toolbar.md) or from a [column heading](/help/search-social-commerce/common-tasks/data-views/ad-hoc-settings/column-filter-apply-from-column-heading.md).
 
@@ -86,6 +90,8 @@ You can't delete an existing display name.
 >When you hide a conversion metric that previously was available, it's removed from any derived metrics that contain the conversion metric.
 
 1. In the main menu, click **[!UICONTROL Goals] > [!UICONTROL Conversions]**.
+
+1. Click the **[!UICONTROL Other Networks]** tab.
 
    All conversion metrics that have been gathered for the advertiser, and any different names that have been specified for display, are listed.
 
@@ -113,6 +119,8 @@ You can download the following information about your tracked conversions: the s
 
 1. In the main menu, click **[!UICONTROL Goals] > [!UICONTROL Conversions]**.
 
+1. Click the **[!UICONTROL Other Networks]** tab.
+
 1. Specify the conversions whose data you want to download:
 
    * To download data for specific rows, select the check boxes next to the rows.
@@ -135,6 +143,8 @@ You can download the following information about your tracked conversions: the s
 
 1. In the main menu, click **[!UICONTROL Goals] > [!UICONTROL Conversions]**.
 
+1. Click the **[!UICONTROL Other Networks]** tab.
+
 1. In the toolbar above the data table, click ![Download Report](/help/search-social-commerce/assets/download.png "Download Report") **[!UICONTROL Reports]**.
 
 1. In the [!UICONTROL Recently Generated] list in the [!UICONTROL Grid Reports] dialog, click ![Download](/help/search-social-commerce/assets/download.png "Download") next to the file name.
@@ -144,6 +154,8 @@ You can download the following information about your tracked conversions: the s
 ### Delete a completed report
 
 1. In the main menu, click **[!UICONTROL Goals] > [!UICONTROL Conversions]**.
+
+1. Click the **[!UICONTROL Other Networks]** tab.
 
 1. In the toolbar above the data table, click ![Download](/help/search-social-commerce/assets/download.png "Download") **[!UICONTROL Reports]**.
 
