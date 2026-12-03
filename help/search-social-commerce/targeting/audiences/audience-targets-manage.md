@@ -37,15 +37,11 @@ An audience target associates an existing audience with a campaign or ad group. 
 
 The [!UICONTROL Targeting] > [!UICONTROL Audiences] > [!UICONTROL Targets] view lists the audience targets in the filtered view for the selected advertiser.
 
-Viewing the data requires the [!UICONTROL View Audiences] permission. Editing, changing the status of, and deleting targets requires the [!UICONTROL Edit Audience Targets] permission.
+Viewing the data requires the [!UICONTROL View Audiences] permission. Creating, editing, changing the status of, and deleting targets require the [!UICONTROL Edit Audience Targets] permission.
 
 ### Available actions
 
-<!--
-Restricted to internal beta users:
-
 * [Configure audience targets](#audience-targets-create)
--->
 
 * [Edit audience target bid adjustments and status](#audience-targets-edit)
 
@@ -53,12 +49,9 @@ Restricted to internal beta users:
 
 * [Copy all data in selected rows to your clipboard](#copy-to-clipboard)
 
-<!--
-Restricted to internal beta users: audience target creation.
-
 ## Configure audience targets {#audience-targets-create}
 
-Creating targets requires the [!UICONTROL Edit Audience Targets] permission in addition to internal beta access.
+Creating targets requires the [!UICONTROL Edit Audience Targets] permission.
 
 1. In the main menu, click **[!UICONTROL Targeting] > [!UICONTROL Audiences]**, and then click the **[!UICONTROL Targets]** tab.
 
@@ -70,15 +63,15 @@ Creating targets requires the [!UICONTROL Edit Audience Targets] permission in a
 
    [!DNL Google Ads] customer match audiences are available only for search and shopping campaigns.
 
-1. Select the campaigns or ad groups to target:
+1. Select at least one campaign or ad group to target:
 
-   * Select each applicable campaign or ad group for inclusion.
+   * To select a campaign, click the selection circle next to it in the **[!UICONTROL Campaigns]** column.
 
-   * To view a campaign's ad groups, expand the campaign.
+   * To select individual ad groups, click the arrow next to a campaign to display the **[!UICONTROL Adgroups]** column, and then click the selection circle next to each applicable ad group.
 
-   * Use the list's search controls to find specific campaigns or ad groups.
+   * To find specific campaigns or ad groups, click the filter icon in the applicable column heading and enter search text.
 
-   You can't configure a target for both a parent campaign and a child ad group that automatically uses the target.
+   Your selections appear under **[!UICONTROL Included]** in the **[!UICONTROL Selection]** area. You can select campaigns and their ad groups independently.
 
 1. Click **[!UICONTROL Review and Save]**.
 
@@ -86,12 +79,13 @@ Creating targets requires the [!UICONTROL Edit Audience Targets] permission in a
 
 1. Click **[!UICONTROL Create]**.
 
-1. (Optional) [Set a bid adjustment](#audience-targets-edit) for the new targets.
--->
+To optionally set a bid adjustment after creating the targets, [edit the targets](#audience-targets-edit).
 
 ## Edit audience target bid adjustments and status {#audience-targets-edit}
 
 You can edit one or more audience targets at a time. Your changes apply to all selected targets.
+
+You can also edit a single target's bid adjustment directly in the data table by clicking its value in the **[!UICONTROL Bid Adjustment]** column.
 
 >[!NOTE]
 >
@@ -105,15 +99,11 @@ You can edit one or more audience targets at a time. Your changes apply to all s
 
 1. In the bulk actions toolbar, click **[!UICONTROL Edit]**.
 
-1. Edit the **[!UICONTROL Bid Modifier]** or **[!UICONTROL Status]**, or both. See the [editing settings](#audience-targets-edit-settings).
+1. Edit the [audience target settings](#audience-targets-edit-settings).
 
    Leave a field unchanged to retain the existing value.
 
-1. (Optional) Expand **[!UICONTROL ADDITIONAL DETAILS]** and enter a **[!UICONTROL Project Name]** and **[!UICONTROL Description]**.
-
 1. Click **[!UICONTROL Save]**.
-
-You can also edit a single target's bid adjustment directly in the data table by clicking its value in the **[!UICONTROL Bid Adjustment]** column.
 
 ## Change the status of, or delete, audience targets {#audience-targets-status}
 
@@ -143,7 +133,9 @@ Copy the visible information in selected rows, according to the applied filters 
 
 1. In the bulk actions toolbar, click **[!UICONTROL Copy]**.
 
-## Audience target editing settings {#audience-targets-edit-settings}
+## Audience target settings {#audience-targets-edit-settings}
+
+*Existing audience targets* 
 
 **[!UICONTROL Bid Modifier]:** How to change the audience bid adjustment:
 
@@ -158,6 +150,12 @@ For [!UICONTROL Increase] and [!UICONTROL Decrease], enter a nonnegative value.
 For a set value, 0% doesn't adjust the bid. Other supported values range from -90% to 900%. For example, if the keyword-level bid is 1 USD and the audience bid adjustment is 50%, the bid for that audience increases to 1.50 USD.
 
 **[!UICONTROL Status]:** Select **[!UICONTROL Active]** to enable bidding or **[!UICONTROL Paused]** to disable bidding for the target.
+
+When you edit a single target, its current status is selected. When you edit multiple targets, the field initially shows **[!UICONTROL No change]**.
+
+**[!UICONTROL Project Name]:** An optional name for the editing job, available in **[!UICONTROL ADDITIONAL DETAILS]**. A name is generated automatically, which you can change.
+
+**[!UICONTROL Description]:** An optional description of the editing job, available in **[!UICONTROL ADDITIONAL DETAILS]**.
 
 >[!MORELIKETHIS]
 >
