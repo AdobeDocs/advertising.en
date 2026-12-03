@@ -117,6 +117,14 @@ For a campaign with the [!UICONTROL Conversions] objective, first [create a conv
 
 * Campaigns with the [!UICONTROL Reach] or [!UICONTROL Clicks] objective can optionally track multiple events. You can change the selected events later.
 
+**[!UICONTROL Enable Tracking]:** Whether to enable landing page suffix-based tracking for the campaign. New campaigns use the [account's tracking setting](account-manage.md#account-settings) by default. You can change the tracking setting for an individual campaign.
+
+When you enable tracking, DSP manages the `ef_id` tracking parameter in the landing page suffix that it sends to [!DNL OpenAI]. For accounts with an Adobe Analytics integration, DSP also manages the AMO ID (`s_kwcid`) parameter. For Adobe Analytics measurement, you can confirm the [!DNL Analytics] report suites to which the [!DNL ChatGPT Ads] account data is sent in [the account settings](account-manage.md#account-settings).
+
+The [!UICONTROL Enable Tracking] setting is separate from the [!DNL OpenAI] tracking pixel and conversion events.
+
+**[!UICONTROL Landing page suffix]:** (Optional) Additional parameters to append to the landing page URL, such as `utm_source=chatgpt&utm_medium=cpc`. Enter parameters as `key=value` pairs separated by `&`, without a leading `?` or `&` and without spaces.
+
 **[!UICONTROL Locations]:** (Optional) One or more countries, states, or cities to target. To target all supported locations except any exclusions, leave this setting empty. To find a location, enter at least two characters in the name, and then select the location in the search results.
 
 **[!UICONTROL Excluded locations]:** (Optional) One or more countries, states, or cities in which you don't want to run ads. Search for and select locations in the same way as for [!UICONTROL Locations].
@@ -281,6 +289,7 @@ Redisplay the list of campaigns, ad groups, or ads when other users may have mad
 
 >[!MORELIKETHIS]
 >
+>* [About [!DNL ChatGPT Ads] in DSP](about.md)
 >* [Manage conversational ad accounts](account-manage.md)
 >* [Create a conversion event](conversion-event-create.md)
 >* [Manage custom audiences](audience-manage.md)

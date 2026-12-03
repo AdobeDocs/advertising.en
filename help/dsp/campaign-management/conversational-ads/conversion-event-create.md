@@ -43,5 +43,6 @@ Before you create an event, [create a tracking pixel](conversion-pixel-create.md
 
 >[!MORELIKETHIS]
 >
+>* [About [!DNL ChatGPT Ads] in DSP](about.md)
 >* [Create a tracking pixel](conversion-pixel-create.md)
 >* [Manage conversational ad campaigns](campaign-manage.md)

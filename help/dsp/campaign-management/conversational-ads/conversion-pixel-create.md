@@ -47,5 +47,6 @@ Next, [create a conversion event that uses the pixel](conversion-event-create.md
 
 >[!MORELIKETHIS]
 >
+>* [About [!DNL ChatGPT Ads] in DSP](about.md)
 >* [Create a conversion event](conversion-event-create.md)
 >* [Manage conversational ad campaigns](campaign-manage.md)
