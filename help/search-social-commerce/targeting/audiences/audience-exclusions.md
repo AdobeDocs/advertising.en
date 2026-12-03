@@ -27,6 +27,8 @@ role_v2:
 
 An audience exclusion prevents ads in a campaign or ad group from being shown to users in a specific [audience](audience-manage.md).
 
+You can't edit an existing audience exclusion in this view.
+
 For [!DNL Google Ads] accounts, you can exclude any audience type. For [!DNL Microsoft Advertising] accounts, you can exclude only dynamic remarketing audiences.
 
 >[!NOTE]
@@ -37,26 +39,19 @@ For [!DNL Google Ads] accounts, you can exclude any audience type. For [!DNL Mic
 
 The [!UICONTROL Targeting] > [!UICONTROL Audiences] > [!UICONTROL Exclusions] view lists the audience exclusions in the filtered view for the selected advertiser.
 
-Viewing the data requires the [!UICONTROL View Audiences] permission. Selecting rows and deleting supported exclusions requires the [!UICONTROL Edit Audience Exclusions] permission.
+Viewing the data requires the [!UICONTROL View Audiences] permission. Creating exclusions, selecting rows, and deleting supported exclusions require the [!UICONTROL Edit Audience Exclusions] permission.
 
 ### Available actions
 
-<!--
-Restricted to internal beta users:
-
 * [Configure audience exclusions](#audience-exclusions-create)
--->
 
 * [Delete audience exclusions](#audience-exclusions-delete)
 
 * [Copy all data in selected rows to your clipboard](#copy-to-clipboard)
 
-<!--
-Restricted to internal beta users: audience exclusion creation.
-
 ## Configure audience exclusions {#audience-exclusions-create}
 
-Creating exclusions requires the [!UICONTROL Edit Audience Exclusions] permission in addition to internal beta access.
+Creating exclusions requires the [!UICONTROL Edit Audience Exclusions] permission.
 
 1. In the main menu, click **[!UICONTROL Targeting] > [!UICONTROL Audiences]**, and then click the **[!UICONTROL Exclusions]** tab.
 
@@ -68,20 +63,21 @@ Creating exclusions requires the [!UICONTROL Edit Audience Exclusions] permissio
 
    [!DNL Google Ads] customer match audiences are available only for search and shopping campaigns.
 
-1. Select the campaigns or ad groups from which to exclude the audiences:
+1. Select at least one campaign or ad group from which to exclude the audiences:
 
-   * Select each applicable campaign or ad group for exclusion.
+   * To select a campaign, click the selection circle next to it in the **[!UICONTROL Campaigns]** column.
 
-   * To view a campaign's ad groups, expand the campaign.
+   * To select individual ad groups, click the arrow next to a campaign to display the **[!UICONTROL Adgroups]** column, and then click the selection circle next to each applicable ad group.
 
-   * Use the list's search controls to find specific campaigns or ad groups.
+   * To find specific campaigns or ad groups, click the filter icon in the applicable column heading and enter search text.
+
+   Your selections appear under **[!UICONTROL Excluded]** in the **[!UICONTROL Selection]** area. You can select campaigns and their ad groups independently.
 
 1. Click **[!UICONTROL Review and Save]**.
 
 1. Review the selections. To make changes, click **[!UICONTROL Edit]** in the applicable section.
 
 1. Click **[!UICONTROL Create]**.
--->
 
 ## Delete audience exclusions {#audience-exclusions-delete}
 
