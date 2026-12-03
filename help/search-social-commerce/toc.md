@@ -252,6 +252,8 @@ role_v2:
     + [Available features for managing conversion metrics](/help/search-social-commerce/goals/conversions/conversions-about.md)
     + [Generate and implement an Adobe Advertising conversion-tracking tag](/help/search-social-commerce/goals/conversions/conversion-tag-generate.md)
     + [Manage an advertiser's conversion metrics](/help/search-social-commerce/goals/conversions/conversion-metrics-manage.md)
+    + [Create a [!DNL ChatGPT Ads] pixel](/help/search-social-commerce/goals/conversions/conversion-pixel-chatgpt-create.md)
+    + [Create a [!DNL ChatGPT Ads] conversion event](/help/search-social-commerce/goals/conversions/conversion-event-chatgpt-create.md)
     + Enhanced conversions {#enhanced-conversions}
       + [Create a conversion action for a [!DNL Google Ads] enhanced conversion for leads](/help/search-social-commerce/goals/conversions/conversion-action-google-create.md)
       + [Upload offline conversion data for enhanced conversions](/help/search-social-commerce/goals/conversions/conversions-upload-offline-enhanced-conversions.md)
@@ -260,8 +262,8 @@ role_v2:
 + Targeting {#targeting}
   + Audiences {#audiences-new-ui}
     + [Manage audiences](/help/search-social-commerce/targeting/audiences/audience-manage.md)
-    + [Manage audience targets for campaigns and ad groups](/help/search-social-commerce/targeting/audiences/audience-targets-manage.md)
-    + [Manage audience exclusions for campaigns and ad groups](/help/search-social-commerce/targeting/audiences/audience-exclusions.md)
+    + [Manage audience targets for [!DNL Google Ads] and [!DNL Microsoft Advertising]](/help/search-social-commerce/targeting/audiences/audience-targets-manage.md)
+    + [Manage audience exclusions for [!DNL Google Ads] and [!DNL Microsoft Advertising]](/help/search-social-commerce/targeting/audiences/audience-exclusions.md)
   + [Manage [!DNL Google Ads] dynamic search targets](/help/search-social-commerce/targeting/dynamic-search-target-manage.md)
   + [Manage placements](/help/search-social-commerce/targeting/placement-manage.md)
 + Library {#library}

@@ -108,6 +108,10 @@ index: true
 + Conversational Ads (Beta) {#conversational-ads}
   + [Manage [!DNL ChatGPT] conversational ad accounts](/help/dsp/campaign-management/conversational-ads/account-manage.md)
   + [Manage [!DNL ChatGPT] conversational ad campaigns, ad groups, and ads](/help/dsp/campaign-management/conversational-ads/campaign-manage.md)
+  + [Create a tracking pixel for [!DNL ChatGPT Ads]](/help/dsp/campaign-management/conversational-ads/conversion-pixel-create.md)
+  + [Create a conversion event for [!DNL ChatGPT Ads]](/help/dsp/campaign-management/conversational-ads/conversion-event-create.md)
+  + [Manage custom audiences for [!DNL ChatGPT Ads]](/help/dsp/campaign-management/conversational-ads/audience-manage.md)
+  + [View the change history for [!DNL ChatGPT Ads]](/help/dsp/campaign-management/conversational-ads/change-history-view.md)
 + Optimization {#optimization}
   + [How Advertising DSP optimizes your campaigns](/help/dsp/optimization/optimization-how-dsp-optimizes-campaigns.md)
   + [Optimization goals and how to use them](/help/dsp/optimization/optimization-goals.md)

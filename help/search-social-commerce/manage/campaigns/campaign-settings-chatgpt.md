@@ -35,25 +35,43 @@ role_v2:
 
 **[!UICONTROL Status]:** The display status of the campaign: *Active* or *Paused*. The default for new ad campaigns is *Active*.
 
-**[!UICONTROL Objective]:** The campaign objective: *[!UICONTROL Reach]*, *[!UICONTROL Clicks]*, or *[!UICONTROL Conversions]*. The objective determines the available [ad group bidding options](/help/search-social-commerce/manage/ad-groups/ad-group-settings-chatgpt.md): target CPC bidding is supported for clicks, and target CPA bidding is supported for conversions. Target CPC and target CPA bidding aren't available for reach campaigns.
+**[!UICONTROL Objective]:** The campaign objective: *[!UICONTROL Reach]*, *[!UICONTROL Clicks]*, or *[!UICONTROL Conversions]*. The objective determines the available [ad group bidding options](/help/search-social-commerce/manage/ad-groups/ad-group-settings-chatgpt.md): target CPC bidding is supported for clicks, and target CPA bidding is supported for conversions. Target CPC and target CPA bidding aren't available for reach campaigns. You can't change the objective after you save the campaign.
 
-**[!UICONTROL Billing event]:** (New campaigns with the objective [!UICONTROL Conversions]) Whether you're charged based on clicks or impressions. The default is clicks. The objective determines what the campaign optimizes for; the billing event determines how you're charged. You can't change the billing event after you save the campaign.
+**[!UICONTROL Billing Event]:** (Campaigns with the objective [!UICONTROL Conversions]) Whether you're charged based on *[!UICONTROL Impressions (CPM)]* or *[!UICONTROL Clicks (CPC)]*. The default for new campaigns is *[!UICONTROL Impressions (CPM)]*. The objective determines what the campaign optimizes for; the billing event determines how you're charged.
 
-**[!UICONTROL Location Targets]:** Supported user geographical locations to include as targets. By default, all supported locations are targeted. You can narrow the targets to include (but not exclude) users in any combination of locations.
+**[!UICONTROL Conversion events]:** Existing conversion events for the account to associate with the campaign:
+
+* For a new campaign with the objective *[!UICONTROL Conversions]*, select exactly one event. You can't change the event after you save the campaign.
+
+* For campaigns with the objective *[!UICONTROL Clicks]* or *[!UICONTROL Reach]*, you can optionally select multiple events.
+
+You can [create a conversion event](/help/search-social-commerce/goals/conversions/conversion-event-chatgpt-create.md) from [!UICONTROL Goals] > [!UICONTROL Conversions] > [!UICONTROL ChatGPT Ads]. To view performance, [add conversion metrics to the campaign view](/help/search-social-commerce/common-tasks/data-views/ad-hoc-settings/column-set-edit-sort-icon.md).
+
+**[!UICONTROL Location Targets]:** Supported user geographical locations to include as targets or exclude from the campaign. By default, all supported locations are targeted.
 
 * To target all locations, don't select any locations.
 
-* To include a location and its child locations, click the adjacent circle.
+* To include a location and its child locations, click the adjacent circle once.
+
+* To exclude a location and its child locations, click the adjacent circle twice.
 
 * To expand a location into its subcomponents (such as the regions, territories, or cities), click the location name.
 
 * To search for a location, enter or paste at least the first three characters of the location in the input field.
 
-**[!UICONTROL Budget Type]:** The type of campaign budget: *Daily budget* or *Lifetime*. You can't change the budget type after you save the campaign.
+**[!UICONTROL Platform Targets]:** (Optional) The device platforms on which ads can run: *[!UICONTROL Android app]*, *[!UICONTROL Android web]*, *[!UICONTROL Desktop web]*, *[!UICONTROL iOS app]*, and *[!UICONTROL iOS web]*. By default, all platforms are selected. To narrow targeting, remove the platforms you don't want to target. You must target at least one platform.
 
-**[!UICONTROL Budget]:** The budget for the specified campaign type.
+**[!UICONTROL Landing Page Suffix]:** (Optional) Any parameters to append to the end of landing page URLs to track information. Example: `param1=value1&param2=value2`.
 
-**[!UICONTROL Conversion events]:** (Optional) Any existing conversion events set up within [!DNL ChatGPT Ads] to associate with the campaign. **Note:** Performance data for [!DNL OpenAI]-tracked conversions isn't available in Search, Social, & Commerce. Monitor your [!DNL OpenAI]-tracked conversions within [!DNL ChatGPT Ads Manager].
+**[!UICONTROL Include audience]:** (Optional) Existing [custom audiences](/help/search-social-commerce/targeting/audiences/audience-manage.md#audience-chatgpt-create) for the account whose users are eligible to see ads in the campaign. Only audiences that are ready and have at least 25,000 matched users are selectable. Audience sizes are shown as ranges, not exact counts.
+
+**[!UICONTROL Exclude audience]:** (Optional) Existing [custom audiences](/help/search-social-commerce/targeting/audiences/audience-manage.md#audience-chatgpt-create) for the account whose users shouldn't see ads in the campaign. Only audiences that are ready are selectable. Ready audiences with fewer than 25,000 matched users can be excluded even though they can't be included.
+
+Audiences that are still processing, have no matched users, or failed processing aren't available for inclusion or exclusion.
+
+**[!UICONTROL Budget type]:** The type of campaign budget: *[!UICONTROL Daily budget]* or *[!UICONTROL Campaign total budget]*. You can't change the budget type after you save the campaign.
+
+**[!UICONTROL Budget]:** The budget for the specified budget type, in the account's currency. The minimum is 25 for a daily budget or 100 for a campaign total budget.
 
 <!-- **[!UICONTROL Start Date]:** -->
 
@@ -63,6 +81,14 @@ role_v2:
 
 {{$include /help/_includes/end-date.md}}
 
+## [!UICONTROL Campaign Tracking] tab
+
+**[!UICONTROL Enable Tracking]:** Whether to enable landing page suffix-based tracking from [!UICONTROL Search, Social, & Commerce Tracking] for the campaign. New campaigns initially use the account's tracking setting. You can change the setting for an individual campaign.
+
+To send campaign data to [!DNL Adobe Analytics], also select the report suites on the [[!UICONTROL Set up Adobe Analytics] tab in the account settings](/help/search-social-commerce/manage/accounts/api-accounts/api-account-manage.md#adobe-analytics).
+
 >[!MORELIKETHIS]
 >
 >* [Manage campaigns](campaign-manage.md)
+>* [Create a [!DNL ChatGPT Ads] pixel](/help/search-social-commerce/goals/conversions/conversion-pixel-chatgpt-create.md)
+>* [Create a [!DNL ChatGPT Ads] conversion event](/help/search-social-commerce/goals/conversions/conversion-event-chatgpt-create.md)

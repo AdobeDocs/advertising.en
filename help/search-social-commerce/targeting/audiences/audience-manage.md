@@ -1,6 +1,6 @@
 ---
 title: Manage audiences
-description: Learn about the audience library and how to manage supported audiences for Google Ads and Microsoft Advertising.
+description: Learn about the audience library and how to manage supported audiences for [!DNL Google Ads], [!DNL Microsoft Advertising], and [!DNL ChatGPT Ads].
 feature: Search Campaign Management
 product_v2:
   - id: a829a185-511f-4bf8-8dcf-9e684f8011cf
@@ -22,33 +22,47 @@ topic_v2:
 ---
 # Manage audiences
 
-*[!DNL Google Ads] and [!DNL Microsoft Advertising] accounts only*
+*[!DNL Google Ads], [!DNL Microsoft Advertising], and [!DNL ChatGPT Ads] accounts only*
 
 An audience is a group of users that you can use as a [target](audience-targets-manage.md) or an [exclusion](audience-exclusions.md) for supported campaigns and ad groups on the same ad network. The ad network determines how large an audience must be to be targetable.
 
+For [!DNL ChatGPT Ads], select audiences to include or exclude in the [campaign settings](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md), rather than in the [!UICONTROL Targets] and [!UICONTROL Exclusions] views.
+
 ## About the [!UICONTROL Library] view {#audience-view-about}
 
-The [!UICONTROL Targeting] > [!UICONTROL Audiences] > [!UICONTROL Library] view lists the audiences for the selected advertiser. To view [!DNL Google Ads] and [!DNL Microsoft Advertising] audiences, select **[!UICONTROL All Other Network]** from the **[!UICONTROL Network]** menu.
+The [!UICONTROL Targeting] > [!UICONTROL Audiences] > [!UICONTROL Library] view lists the audiences for the selected advertiser.
 
-The library includes [!DNL Google Ads] customer data-based, in-market, and similar audiences and [!DNL Microsoft Advertising] remarketing, dynamic remarketing, custom, customer match, in-market, and similar audiences.
+### Audiences by network
 
-Viewing the data requires the [!UICONTROL View Audiences] permission. Selecting rows and deleting supported audiences requires the [!UICONTROL Edit Audience Library] permission.
+Use the **[!UICONTROL Network]** menu to choose which audiences to view:
+
+* **[!UICONTROL All Other Network]:** [!DNL Google Ads] and [!DNL Microsoft Advertising] audiences, including:
+
+  * **[!DNL Google Ads]:** Customer data-based, in-market, and similar audiences.
+
+  * **[!DNL Microsoft Advertising]:** Remarketing, dynamic remarketing, custom, customer match, in-market, and similar audiences.
+
+* **[!UICONTROL ChatGPT Ads]:** Customer-list audiences that belong to individual [!DNL ChatGPT Ads] accounts.
+
+### Required permissions
+
+* **[!UICONTROL View Audiences]:** View audience data.
+
+* **[!UICONTROL Edit Audience Library]:** Create and edit supported audiences, select rows, and delete supported audiences.
 
 ### Available actions
 
-<!--
-Restricted to internal beta users:
+* [Create a [!DNL ChatGPT Ads] custom audience from a customer list](#audience-chatgpt-create)
 
 * [Create a customer match audience from a customer data list](#audience-customer-list-create)
 
-* [Create a Google Ads audience from Adobe audiences](#audience-adobe-create)
+* [Create a [!DNL Google Ads] audience from [!DNL Adobe] audiences](#audience-adobe-create)
 
 * [Create a Microsoft Advertising dynamic remarketing audience](#audience-dynamic-create)
 
 * [Update a customer match audience using a customer data list](#audience-customer-list-edit)
 
 * [Edit a dynamic remarketing audience](#audience-dynamic-edit)
--->
 
 * [Delete a dynamic remarketing audience](#audience-delete)
 
@@ -70,7 +84,7 @@ You can use audiences based on the following data sources:
 
 * **Adobe Campaign email lists:** Your Adobe Account Team can help you set up a workflow to create and update a [!DNL Google Ads] customer match audience from an email list in [!DNL Campaign]. The workflow is configured in [!DNL Campaign], not in the audience library. See "[Create a customer match audience from an Adobe Campaign email list](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/google-audience-from-campaign-email-list.md)."
 
-* **Customer data lists:** Advertisers with eligible [!DNL Google Ads] or [!DNL Microsoft Advertising] accounts can use customer match audiences based on CSV files containing primary identifiers from their customer relationship management (CRM) systems.
+* **Customer data lists:** Advertisers with eligible [!DNL Google Ads] or [!DNL Microsoft Advertising] accounts can use customer match audiences based on CSV files containing primary identifiers from their customer relationship management (CRM) systems. [!DNL ChatGPT Ads] accounts support [custom audiences created from CSV or TXT customer lists](#audience-chatgpt-create).
 
 * **Dynamic remarketing lists:** Advertisers with [!DNL Microsoft Advertising] accounts can use audiences based on users who recently interacted with their products, such as product viewers or past buyers. These audiences require the ad network's JavaScript conversion- and audience-tracking tag on the relevant webpages.
 
@@ -82,10 +96,53 @@ You can use audiences based on the following data sources:
 
 >[!NOTE]
 >
->Search, Social, & Commerce doesn't store customer data that you upload or customer data from [!DNL Adobe] segments used to create or edit an audience.
+>For [!DNL Google Ads] and [!DNL Microsoft Advertising] audiences, Search, Social, & Commerce doesn't store customer data that you upload or customer data from [!DNL Adobe] segments used to create or edit an audience.
 
-<!--
-Restricted to internal beta users: audience creation and library editing.
+## Create a [!DNL ChatGPT Ads] custom audience from a customer list {#audience-chatgpt-create}
+
+*Ads in [!DNL ChatGPT] are a pilot feature by [!DNL OpenAI]*
+
+Create a custom audience from a customer list to target or exclude people in your [!DNL ChatGPT Ads] campaigns. Creating an audience requires the [!UICONTROL Edit Audience Library] permission.
+
+You can't edit a [!DNL ChatGPT Ads] audience after you create it. To use a different customer list, create a new audience and update the [campaign settings](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md).
+
+### Prepare the audience file
+
+Use a CSV or TXT file up to 500 MB. Supported identifiers include raw or SHA-256-hashed email addresses and phone numbers, and raw Android advertising IDs (GAIDs).
+
+* **CSV:** Include headers that identify the data in each column. Supported headers are `email`, `phone_number`, `phone`, `email_sha256`, `phone_number_sha256`, and `gaid`.
+
+* **TXT:** Include one identifier per line, without a header row. You'll select the identifier type when you upload the file.
+
+### Upload the list and create the audience
+
+1. In the main menu, click **[!UICONTROL Targeting] > [!UICONTROL Audiences]**, and then click the **[!UICONTROL Library]** tab.
+
+1. Select **[!UICONTROL ChatGPT Ads]** from the **[!UICONTROL Network]** menu.
+
+1. Click **[!UICONTROL Create Audience]**.
+
+1. In **[!UICONTROL Basic Settings]**, select [!DNL ChatGPT Ads] and the account.
+
+1. In **[!UICONTROL Audience Details]**, enter an **[!UICONTROL Audience Name]** and an optional **[!UICONTROL Description]**.
+
+1. Read the linked [!DNL Adobe] and [!DNL ChatGPT] privacy policies, and then select the check box to indicate that you agree to their terms.
+
+1. For **[!UICONTROL Audience file]**, select the file from your device or network.
+
+1. (TXT files only) Select the **[!UICONTROL Identifier type]**: *[!UICONTROL Email]*, *[!UICONTROL Phone]*, *[!UICONTROL Android advertising ID (GAID)]*, *[!UICONTROL Hashed Email (SHA-256)]*, or *[!UICONTROL Hashed Phone (SHA-256)]*.
+
+1. Click **[!UICONTROL Upload File]** and wait for the upload to finish.
+
+1. Click **[!UICONTROL Review and Save]**.
+
+1. Review the settings. To change a setting, click **[!UICONTROL Edit]** in the applicable section.
+
+1. Click **[!UICONTROL Create]**.
+
+Processing may take some time. In the [!UICONTROL Library] view, click **[!UICONTROL Refresh]** to update the audience data.
+
+After processing, select the audience in **[!UICONTROL Include audience]** or **[!UICONTROL Exclude audience]** in the [campaign settings](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md). The audience must belong to the same account as the campaign and meet the eligibility requirements for inclusion or exclusion.
 
 ## Create a customer match audience from a customer data list {#audience-customer-list-create}
 
@@ -93,11 +150,9 @@ Restricted to internal beta users: audience creation and library editing.
 
 For [!DNL Microsoft Advertising], the file can include email addresses. For [!DNL Google Ads], the file can include email addresses, mailing addresses, telephone numbers, user IDs, or mobile device IDs.
 
-Creating and editing library audiences requires the [!UICONTROL Edit Audience Library] permission in addition to internal beta access.
+1. Prepare a CSV file of up to 10 MB with the customer data in the required format.
 
-1. Prepare a CSV file with the customer data in the required format.
-
-   First and last names, email addresses, and telephone numbers must be hashed using SHA-256. Follow the network's formatting requirements for the selected identifier type. See the [Google Ads formatting guidelines](https://support.google.com/google-ads/answer/7476159) or the [Microsoft Advertising instructions for preparing customer match lists](https://help.ads.microsoft.com/#apex/ads/en/56921).
+   First and last names, email addresses, and telephone numbers must be hashed using SHA-256. Follow the ad network's formatting requirements for the selected identifier type. See the [Google Ads formatting guidelines](https://support.google.com/google-ads/answer/7476159) or the [Microsoft Advertising instructions for preparing customer match lists](https://help.ads.microsoft.com/#apex/ads/en/56921).
 
 1. In the main menu, click **[!UICONTROL Targeting] > [!UICONTROL Audiences]**, and then click the **[!UICONTROL Library]** tab.
 
@@ -115,7 +170,7 @@ Creating and editing library audiences requires the [!UICONTROL Edit Audience Li
 
    * ([!DNL Google Ads]) **[!UICONTROL Emails, Phones, and/or Mailing Addresses]**, **[!UICONTROL User IDs]**, or **[!UICONTROL Mobile Device IDs]**.
 
-     User ID lists are available only to eligible [!DNL Google Ads] advertisers in the U.S. who are opted in for user ID segments.
+     Use user ID lists only when the [!DNL Google Ads] account is eligible and opted in for user ID segments.
 
 1. (Mobile device ID lists only) Select the **[!UICONTROL OS Type]** and enter the **[!UICONTROL App ID]**.
 
@@ -133,7 +188,7 @@ Creating and editing library audiences requires the [!UICONTROL Edit Audience Li
 
 1. Configure any remaining audience settings, including **[!UICONTROL Membership Days]** when available.
 
-   Membership days specify how long a user's cookie stays in the audience. Use the length of time for which you expect the ad to remain relevant. Customer lists don't expire unless you enter a value.
+   Membership days specify how long users<!-- cookies --> remain in the audience. Follow the limits shown in the form for the selected account and audience type.
 
 1. Click **[!UICONTROL Review and Save]**.
 
@@ -143,11 +198,11 @@ Creating and editing library audiences requires the [!UICONTROL Edit Audience Li
 
 The ad network may take up to 24 hours to process the file. See the [Google Ads documentation on customer match and its limitations](https://support.google.com/displayvideo/answer/9539301).
 
-## Create Google Ads customer match audiences from Adobe audiences {#audience-adobe-create}
+## Create [!DNL Google Ads] customer match audiences from [!DNL Adobe] audiences {#audience-adobe-create}
 
 *Advertisers with an Adobe Advertising-Adobe Audience Manager or Adobe Advertising-Adobe Analytics integration only*
 
-Each [!DNL Adobe] audience can be used for only one [!DNL Google Ads] audience. Each new audience has the same name as the original [!DNL Adobe] audience.
+A separate [!DNL Google Ads] audience is created for each selected [!DNL Adobe] segment. Each new audience has the same name as the original [!DNL Adobe] audience. You can't edit these audiences in the library.
 
 1. Complete the prerequisites:
 
@@ -169,11 +224,11 @@ Each [!DNL Adobe] audience can be used for only one [!DNL Google Ads] audience. 
 
 1. In **[!UICONTROL Basic Settings]**, select [!DNL Google Ads] and the account.
 
-1. In **[!UICONTROL Data Source]**, select the Adobe audience option.
+1. In **[!UICONTROL Data Source]**, select the [!DNL Adobe] audience option.
+
+   If the form prompts you to contact your Adobe Account Manager, the feature isn't enabled for the advertiser. You can't continue until it's enabled.
 
 1. In **[!UICONTROL Adobe Audience]**, select one or more available segments. You can search the list.
-
-   Segments already used for another [!DNL Google Ads] audience aren't available. If you select multiple segments, a separate audience is created for each segment.
 
 1. Select the available customer list user ID option in **[!UICONTROL Audience Type]**.
 
@@ -181,7 +236,7 @@ Each [!DNL Adobe] audience can be used for only one [!DNL Google Ads] audience. 
 
 1. Configure any remaining audience settings, including **[!UICONTROL Membership Days]** when available.
 
-   Remarketing lists have a maximum duration of 540 days. Customer lists don't have a maximum duration; enter 10000 to indicate that the cookie never expires.
+   Follow the limits shown in the form for the selected account and audience type.
 
 1. Click **[!UICONTROL Review and Save]**, review the settings, and then click **[!UICONTROL Create]**.
 
@@ -211,7 +266,7 @@ You can create multiple dynamic remarketing audiences using the same tracking ta
 
 1. In **[!UICONTROL Whom to add to your audience]**, select **[!UICONTROL General Visitors]**, **[!UICONTROL Product Searchers]**, **[!UICONTROL Product Viewers]**, **[!UICONTROL Past Buyers]**, or **[!UICONTROL Shopping Cart Abandoners]**.
 
-1. Configure any remaining audience settings, including **[!UICONTROL Membership Days]** when available. For dynamic remarketing audiences, membership can range from 1-180 days.
+1. Configure any remaining audience settings, including **[!UICONTROL Membership Days]** when available. Follow the limits shown in the form.
 
 1. Click **[!UICONTROL Review and Save]**, review the settings, and then click **[!UICONTROL Create]**.
 
@@ -219,15 +274,21 @@ Dynamic remarketing audiences are eligible for targeting once they include at le
 
 ## Update a customer match audience using a customer data list {#audience-customer-list-edit}
 
-You can update customer match audiences created from data files, but not [!DNL Google Ads] audiences created from [!DNL Adobe] audiences. You can add or delete members, or replace all existing members. You can't edit multiple library audiences at once.
+*[!DNL Google Ads] and [!DNL Microsoft Advertising] accounts only*
 
-1. Prepare a CSV file in the required format, using the same data type as the original list. For mobile device IDs, use the same app and operating system.
+You can update customer match audiences created from data files, but not [!DNL Google Ads] audiences created from [!DNL Adobe] audiences. You can add or delete members, or replace all existing members. You can't edit multiple library audiences at once or change the **[!UICONTROL Audience Name]**, **[!UICONTROL Data Source]**, or **[!UICONTROL Data Upload Type]**.
+
+1. Prepare a CSV file of up to 10 MB in the required format, using the same data type as the original list.
+
+   First and last names, email addresses, and telephone numbers must be hashed using SHA-256. Follow the ad network's formatting requirements for the selected identifier type. See the [Google Ads formatting guidelines](https://support.google.com/google-ads/answer/7476159) or the [Microsoft Advertising instructions for preparing customer match lists](https://help.ads.microsoft.com/#apex/ads/en/56921).
 
 1. In the main menu, click **[!UICONTROL Targeting] > [!UICONTROL Audiences]**, and then click the **[!UICONTROL Library]** tab.
 
 1. Select **[!UICONTROL All Other Network]** from the **[!UICONTROL Network]** menu.
 
 1. Select the check box next to one audience, and then click **[!UICONTROL Edit]** in the bulk actions toolbar.
+
+1. (Mobile device ID lists only) Select the **[!UICONTROL OS Type]** and enter the **[!UICONTROL App ID]** again, using the same app and operating system as the original list.
 
 1. In **[!UICONTROL Select Action]**, select:
 
@@ -239,6 +300,8 @@ You can update customer match audiences created from data files, but not [!DNL G
 
 1. In **[!UICONTROL Select File]**, select the CSV file, accept the privacy policies, and configure the applicable consent setting.
 
+   A new file upload and acceptance of the privacy policies are required each time you update the audience.
+
 1. Click **[!UICONTROL Upload File]** and wait for the upload to finish.
 
 1. Click **[!UICONTROL Review and Save]**, review the settings, and then click **[!UICONTROL Update]**.
@@ -247,7 +310,7 @@ The ad network may take a while to process audience updates.
 
 ## Edit a dynamic remarketing audience {#audience-dynamic-edit}
 
-You can change a [!DNL Microsoft Advertising] dynamic remarketing audience's name, UET tag, and visitor type. You can't change its membership duration or edit multiple library audiences at once.
+You can change a [!DNL Microsoft Advertising] dynamic remarketing audience's name, UET tag, and visitor type. You can't edit multiple library audiences at once.
 
 1. In the main menu, click **[!UICONTROL Targeting] > [!UICONTROL Audiences]**, and then click the **[!UICONTROL Library]** tab.
 
@@ -257,8 +320,9 @@ You can change a [!DNL Microsoft Advertising] dynamic remarketing audience's nam
 
 1. Edit the **[!UICONTROL Audience Name]**, **[!UICONTROL Tag Name]**, or **[!UICONTROL Whom to add to your audience]**.
 
+1. Configure any other settings that are editable in the form.
+
 1. Click **[!UICONTROL Review and Save]**, review the settings, and then click **[!UICONTROL Update]**.
--->
 
 ## Delete a dynamic remarketing audience {#audience-delete}
 
@@ -284,5 +348,5 @@ Copy the visible information in selected rows, according to the applied filters 
 
 >[!MORELIKETHIS]
 >
->* [Manage audience targets for campaigns and ad groups](audience-targets-manage.md)
->* [Manage audience exclusions for campaigns and ad groups](audience-exclusions.md)
+>* [Manage audience targets for [!DNL Google Ads] and [!DNL Microsoft Advertising]](audience-targets-manage.md)
+>* [Manage audience exclusions for [!DNL Google Ads] and [!DNL Microsoft Advertising]](audience-exclusions.md)

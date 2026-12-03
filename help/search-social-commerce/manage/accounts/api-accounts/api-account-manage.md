@@ -64,6 +64,22 @@ The available actions depend on your permissions and the account type.
 
 * [Manage data view reports from the [!UICONTROL Accounts] view](#account-reports)
 
+## [!DNL Meta Ads] token extension and expiration notifications {#meta-token-expiration}
+
+For [!DNL Meta Ads] accounts, Search, Social, & Commerce automatically attempts to extend the authentication token 14 days before it expires. If the extension succeeds, no alert is sent and no user action is needed.
+
+If the extension fails, the [!UICONTROL Accounts] view displays a token-expiration warning, and [!UICONTROL Notification Center] sends email notifications to all users with access to the account at 7, 5, 2, and 1 days before expiration.
+
+Each email includes:
+
+* The account name and the number of days until the token expires.
+
+* The authenticated user's name and email address, so recipients know who needs to act.
+
+* A direct link to [re-authenticate the account](#reauthenticate).
+
+* The functionality that will stop working if the token expires.
+
 ## Create ad network account details {#create-account}
 
 To enable syncing of an account, you must create a corresponding account record containing the account access credentials and tracking options and with the status *enabled*.
@@ -242,7 +258,9 @@ The account settings vary by ad network. You may not see all settings below.
 
 (Visible while you're creating an account that uses popup authentication) Connect to the ad network using the advertiser's credentials. The tab displays the connection status and includes **[!UICONTROL Open login again]** to reopen the login popup.
 
-### [!UICONTROL Select Accounts]/[!UICONTROL Account Details] tab
+### [!UICONTROL Select Accounts]/[!UICONTROL Account Details] tab {#account-details}
+
+For [!DNL ChatGPT Ads] accounts, the tab is named **[!UICONTROL Enter Account Details]**.
 
 **[!UICONTROL Account Name]:** The name to be displayed for the account within Search, Social, & Commerce.
 
@@ -251,6 +269,16 @@ The account settings vary by ad network. You may not see all settings below.
 >If you have a Search, Social, & Commerce-Adobe Analytics integration and change the name of the search account, then ask your Adobe Account Team to update the mapping.
 
 **[!UICONTROL Linked Ad Accounts]:** (Visible while you're creating an account that uses popup authentication) The ad network account to sync. Choose from the ad accounts linked to your network login.
+
+**[!UICONTROL Access Key]:** ([!DNL ChatGPT Ads] accounts only; required) The access key used to connect to the ad account. [!DNL ChatGPT Ads] accounts don't use popup authentication.
+
+**[!UICONTROL Search, Social, & Commerce Tracking] > [!UICONTROL Enable Tracking]:** ([!DNL ChatGPT Ads] accounts only) Whether to enable landing page suffix-based tracking. Tracking is off by default for new accounts. You can also configure tracking for individual campaigns on the [campaign's [!UICONTROL Campaign Tracking] tab](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md).
+
+To specify additional landing page URL parameters, use the [campaign-level [!UICONTROL Landing Page Suffix]](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md) or the [ad group-level [!UICONTROL Landing Page Suffix]](/help/search-social-commerce/manage/ad-groups/ad-group-settings-chatgpt.md).
+
+>[!NOTE]
+>
+>For [!DNL ChatGPT Ads], this tracking setup is separate from creating a [pixel](/help/search-social-commerce/goals/conversions/conversion-pixel-chatgpt-create.md) and [conversion events](/help/search-social-commerce/goals/conversions/conversion-event-chatgpt-create.md). To send campaign data to [!DNL Adobe Analytics], also select report suites on the [[!UICONTROL Set up Adobe Analytics] tab](#adobe-analytics).
 
 **[Login Details]:** ([!DNL Yandex] accounts only) The account credentials to use:
 
@@ -277,6 +305,8 @@ The account settings vary by ad network. You may not see all settings below.
 **[!UICONTROL Account Authentication] > [!UICONTROL Re authenticate]:** (Visible while you're editing an account that uses popup authentication) Refreshes the connection or updates account permissions. The new access token is saved automatically when re-authentication succeeds.
 
 ## [!UICONTROL Setup Tracking] tab
+
+*Not available for [!DNL ChatGPT Ads] accounts. Configure tracking on the [[!UICONTROL Enter Account Details] tab](#account-details) instead.*
 
 <!-- This should be the name of the whole left side of options -- they're all enabled/disabled depending on whether you enable our tracking -->
 
@@ -345,11 +375,13 @@ Accounts that use Adobe Advertising click tracking must include the ad network's
 >* The tracking template at the most granular level overrides the values at all higher levels. For example, if both the account settings and the keyword settings include a value, then the keyword value is applied.
 >* If you update a tracking template at the ad, sitelink, or keyword level, then the relevant ads are resubmitted for review. You can update your tracking templates at the account, campaign, or ad group levels without resubmitting your ads for approval.
 
-## [!UICONTROL Set up Adobe Analytics] tab
+## [!UICONTROL Set up Adobe Analytics] tab {#adobe-analytics}
 
 These settings are available for advertisers with an [[!DNL Adobe Analytics for Advertising] integration](/help/integrations/analytics/overview.md).
 
 **[!UICONTROL Adobe Analytics Report Suite]:** (Optional) One or more Analytics report suites to which Search, Social, & Commerce sends data it collects from the ad network, including entity classifications and click data for the account. This feature is available only to supported ad networks.<!-- What are the repercussions of changing the suites? Timing of updated data? -->
+
+For [!DNL ChatGPT Ads] accounts, select the report suites to receive campaign data and turn on **[!UICONTROL Enable Tracking]** on the [[!UICONTROL Enter Account Details] tab](#account-details).
 
 For the data to appear in the report suites, either (a) the server-side AMO ID feature must be configured for the account or (b) the advertiser-level setting to "[!UICONTROL Enable Advertising reporting in Analytics]" must be enabled. In addition, the advertiser's [!DNL Analytics] account must be configured to receive data from Search, Social, & Commerce. For more information, contact your Adobe Account Team.
 
