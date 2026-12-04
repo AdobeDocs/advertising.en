@@ -79,5 +79,6 @@ Deleting an audience archives it in [!DNL OpenAI]. You can't undo the action.
 
 >[!MORELIKETHIS]
 >
+>* [About [!DNL ChatGPT Ads] in DSP](about.md)
 >* [Manage conversational ad campaigns](campaign-manage.md)
 >* [Manage conversational ad accounts](account-manage.md)
