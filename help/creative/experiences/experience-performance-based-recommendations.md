@@ -20,7 +20,7 @@ topic_v2:
 ---
 # Performance-based recommendations for standard ads
 
-*Beta feature*
+*Beta feature for opted-in users*
 
 The **[!UICONTROL Recommendations]** feature provides suggestions for changing individual ad elements, such as headlines, CTAs, and background images, in standard ads used in your experiences. Review the recommendations and their projected impact on your key performance indicators (KPIs), and then use the [!UICONTROL Ad Variations Generator] to create new variations of eligible flexible HTML5 display creatives.
 
@@ -32,7 +32,7 @@ Recommendations help you decide which ad content to change. They don't automatic
 
 ## Availability {#availability}
 
-The **[!UICONTROL Recommendations]** feature must be enabled for your account. The **[!UICONTROL Recommendations]** column is available in both card and table views of **[!UICONTROL Experiences]** for users with access to the feature, whether or not **[!UICONTROL Metrics]** is enabled.
+Contact your Adobe Account Team to opt in to the **[!UICONTROL Recommendations]** feature.
 
 Recommendation-based ad generation is available for flexible HTML5 display creatives. For an experience with decision tree targeting, the selected bundle must contain at least one flexible creative. For an experience without decision tree targeting, the selected creative must be flexible.
 
