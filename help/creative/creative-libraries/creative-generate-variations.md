@@ -19,6 +19,8 @@ role_v2:
 
 Use the [!UICONTROL Ad Variations Generator] to create new variations of an existing flexible HTML5 creative. The AI assistant generates and refines headlines, CTAs, images, colors, and more, and can create new size variants in a single session. Save the resulting variations as new standard ads in the creative library.
 
+This workflow generates variations from your chat requests. To instead act on performance-based ad-element recommendations, which uses a different workflow, see [Performance-based recommendations for standard ads](/help/creative/experiences/experience-performance-based-recommendations.md)*.
+
 >[!NOTE]
 >
 >You can also generate ad variations from [!UICONTROL Creative Studio]. Both entry points open the same [!UICONTROL Ad Variations Generator]. See "[Generate ad variations for a standard ad in Creative Studio](/help/creative/creative-studio/creative-studio-manage-standard-ads.md#generate-ad-variations)" for the other entry point.

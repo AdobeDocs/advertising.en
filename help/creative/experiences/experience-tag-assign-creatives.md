@@ -53,6 +53,7 @@ You can later [customize the tracking URLs](experience-tracking-urls-no-targetin
 1. (Optional) [Customize creative optimization and scheduling for the creatives](experience-optimization-scheduling-no-targeting.md).
 
 >[!MORELIKETHIS]
+>* [Save and assign ads generated from recommendations](experience-performance-based-recommendations.md#save-nontargeted)
 >* [Manually create an ad tag for an applicable creative size](experience-tag-create-manually.md)
 >* [Customize the tracking URLs for the creatives](experience-tracking-urls-no-targeting.md).
 >* [Customize creative optimization and scheduling for the creatives](experience-optimization-scheduling-no-targeting.md)

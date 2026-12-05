@@ -82,6 +82,7 @@ The following steps apply to both editors. Saving the bundle dialog alone doesn'
 
 >[!MORELIKETHIS]
 >
+>* [Save and assign ads generated from recommendations](experience-performance-based-recommendations.md#save-targeted)
 >* [Add a target node to the final level](experience-target-node-add-final.md)
 >* [Insert a target node between nodes](experience-target-node-add-inner.md)
 >* [Add a sibling target node between nodes](experience-target-node-add-sibling.md)

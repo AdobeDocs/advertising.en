@@ -208,6 +208,7 @@ The following steps apply to both editors.
 
 >[!MORELIKETHIS]
 >
+>* [Save and assign ads generated from recommendations](experience-performance-based-recommendations.md#save-targeted)
 >* [Assign and unassign creative bundles to a final node in an experience](/help/creative/experiences/experience-assign-creative-bundles.md)
 >* [Customize the tracking URLs for creatives](/help/creative/experiences/experience-tracking-urls-targeting.md)
 >* [View the change log for an experience](/help/creative/experiences/experience-view-change-log.md)
