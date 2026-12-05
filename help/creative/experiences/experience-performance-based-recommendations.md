@@ -20,9 +20,9 @@ topic_v2:
 ---
 # Performance-based recommendations for standard ads
 
-<!-- Verify and edit all before publishing. -->
+*Beta feature*
 
-The **[!UICONTROL Recommendations]** feature provides suggestions for changing individual ad elements, such as headlines, CTAs, and background images, in standard ads used in your experiences. Review the recommendations and their projected KPI impact, then use the [!UICONTROL Ad Variations Generator] to create new variations of eligible flexible HTML5 display creatives.
+The **[!UICONTROL Recommendations]** feature provides suggestions for changing individual ad elements, such as headlines, CTAs, and background images, in standard ads used in your experiences. Review the recommendations and their projected impact on your key performance indicators (KPIs), and then use the [!UICONTROL Ad Variations Generator] to create new variations of eligible flexible HTML5 display creatives.
 
 Recommendations help you decide which ad content to change. They don't automatically change your existing ads or replace the [creative rotation and optimization settings](experience-about.md#ad-serving-and-optimization) that determine which ads are served.
 
@@ -31,8 +31,6 @@ Recommendations help you decide which ad content to change. They don't automatic
 >Projected impact is an estimate, not a guarantee of improved campaign performance.
 
 ## Availability {#availability}
-
-<!-- This might just be during closed beta -->
 
 The **[!UICONTROL Recommendations]** feature must be enabled for your account. The **[!UICONTROL Recommendations]** column is available in both card and table views of **[!UICONTROL Experiences]** for users with access to the feature, whether or not **[!UICONTROL Metrics]** is enabled.
 
@@ -52,9 +50,9 @@ You can review recommendations for other standard creatives when recommendations
 
    The recommendations view opens with the **[!UICONTROL Overall]** tab selected. It shows summary counts and projected KPI impact, followed by recommendations organized according to the experience structure:
 
-   * **With decision tree targeting:** Each **[!UICONTROL Target]** group represents a targeting branch and contains rows for its creative bundles.
+   * **Experiences with decision tree targeting:** Each **[!UICONTROL Target]** group represents a targeting branch and contains rows for its creative bundles.
 
-   * **Without decision tree targeting:** Each **[!UICONTROL Tag]** group represents an ad tag and contains rows for its creatives.
+   * **Experiences without decision tree targeting:** Each **[!UICONTROL Tag]** group represents an ad tag and contains rows for its creatives.
 
 1. Expand a bundle or creative row to review its recommendations.
 
@@ -98,11 +96,11 @@ You can review recommendations for other standard creatives when recommendations
 
    You can also click **[!UICONTROL Show me recommendations for specific creative]** to start a request for an individual creative.
 
-1. Review the recommendation checklist. Each recommendation shows the ad element, suggested change, KPI impact, and affected sizes and languages.
+1. Review the recommendation checklist. Each recommendation shows the ad element, suggested change, KPI impact, and affected sizes. Non-English variations include the language.
 
    Recommendations labeled **[!UICONTROL Out of scope]** are visible but can't be selected.
 
-1. Select the check box next to each recommendation to apply, and deselect any that you don't want to apply.
+1. Review the selected check boxes, and deselect any recommendations that you don't want to apply. In-scope recommendations in a new checklist are selected by default.
 
 1. Click **[!UICONTROL Apply selected]**.
 
@@ -110,17 +108,17 @@ You can review recommendations for other standard creatives when recommendations
 
 1. (Optional) Refine the results by sending follow-up requests in chat. To reference a specific concept or variation, use its **[!UICONTROL Add to chat]** action.
 
-   For general canvas and editing controls, see [Manage standard ads in Creative Studio](/help/creative/creative-studio/creative-studio-manage-standard-ads.md#generate-standard-ads). Recommendation-based sessions have different saving behavior, as described below.
+   For general canvas and editing controls, see [Manage standard ads in Creative Studio](/help/creative/creative-studio/creative-studio-manage-standard-ads.md#generate-standard-ads). In recommendation-based sessions, you can delete a concept, but the **[!UICONTROL Delete]** action isn't available for individual variations. Saving also differs, as described below.
 
 ### Give feedback or restore recommendations {#recommendation-feedback}
 
 * To mark a recommendation as helpful, hold the cursor over the recommendation and click the thumbs-up button. This records feedback; it doesn't generate or activate ads.
 
-* To hide a recommendation, hold the cursor over the recommendation and click the thumbs-down button. The request is sent to the AI assistant.
+* To hide a recommendation, hold the cursor over the recommendation and click the thumbs-down button. The request is sent to the AI Assistant.
 
-* If a checklist displays hidden recommendations with a **[!UICONTROL Restore selected]** action, select the recommendations to restore and click **[!UICONTROL Restore selected]**.
+* If a checklist displays hidden recommendations with a **[!UICONTROL Restore selected]** action, optionally select the recommendations to restore and click **[!UICONTROL Restore selected]**.
 
-Earlier checklists become read-only when the conversation moves to another turn. Use the current checklist to select recommendations.
+After you apply recommendations or send another chat message, earlier checklists become read-only. Use the current checklist to select recommendations.
 
 ## Save and assign the generated ads {#save-and-assign}
 
@@ -132,23 +130,19 @@ Earlier checklists become read-only when the conversation moves to another turn.
 
 1. When you're satisfied with the generated concepts, click **[!UICONTROL Save Standard Ads]** in the header.
 
-   The button is disabled until at least one concept exists.
-
 1. In the **[!UICONTROL Save Standard Ads]** dialog:
 
-   * Review the **[!UICONTROL Advertiser]** and **[!UICONTROL Creative Library]**. They are set from the source context and aren't editable.
+   * Review the **[!UICONTROL Advertiser]** and **[!UICONTROL Creative Library]**. They are prefilled from the source context and aren't editable.
 
    * Select the concepts to save, and deselect any that you don't want to save.
 
-   * Review or change the **[!UICONTROL Bundle name]** for each selected concept. Names are prefilled using the source bundle name followed by `-recommendations-` and a counter. Each selected concept is saved to its named bundle.
+   * For each selected concept, review or change the **[!UICONTROL Bundle name]** to which the new creatives are attached. Names are prefilled using the source bundle name followed by `-recommendations-` and a counter. Each selected concept is saved to its named bundle.
 
    * Review or change each variation's **[!UICONTROL Name]**, **[!UICONTROL Language]**, and click-through URLs.
 
-   The **[!UICONTROL Attach to Bundles]** toggle isn't shown in this workflow; the saved creatives are attached to bundles.
-
 1. Click **[!UICONTROL Save Standard Ads]**.
 
-   The creatives and bundles are saved to the source creative library. You return to the originating experience. For a published, live decision tree, the branch's bundle assignment and optimization dialog opens.
+   The creatives and bundles are saved to the source creative library, and you return to the originating experience. For a published, live decision tree, the branch's bundle assignment and optimization dialog opens.
 
 1. If the branch's bundle assignment and optimization dialog opens:
 
@@ -166,17 +160,15 @@ Earlier checklists become read-only when the conversation moves to another turn.
 
 1. In the **[!UICONTROL Save Standard Ads]** dialog:
 
-   * Review the **[!UICONTROL Advertiser]** and **[!UICONTROL Creative Library]**. They are set from the source context and aren't editable.
+   * Review the **[!UICONTROL Advertiser]** and **[!UICONTROL Creative Library]**. They are prefilled from the source context and aren't editable.
 
    * Select the concepts to save, and deselect any that you don't want to save.
 
    * Review or change each variation's **[!UICONTROL Name]**, **[!UICONTROL Language]**, and click-through URLs.
 
-   The **[!UICONTROL Attach to Bundles]** toggle isn't shown in this workflow; the creatives are saved without bundle attachment.
-
 1. Click **[!UICONTROL Save Standard Ads]**.
 
-   The new creatives are saved to the source creative library, and you return to the originating ad tag.
+   The new creatives are saved without bundle attachments to the source creative library, and you return to the originating ad tag.
 
 1. [Assign the new creatives to the ad tag](experience-tag-assign-creatives.md), then review the [creative optimization and scheduling settings](experience-optimization-scheduling-no-targeting.md).
 
