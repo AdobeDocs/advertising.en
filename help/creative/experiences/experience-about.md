@@ -93,9 +93,17 @@ The following performance data are available:
 
 * To monitor performance across your experiences, create a [Custom creative report](/help/creative/reports/report-manage.md).
 
+## Performance-based recommendations {#recommendations}
+
+<!-- May need to add:  When the feature is enabled for your account, t -->
+
+The **[!UICONTROL Recommendations]** column in the **[!UICONTROL Experiences]** view opens suggestions for changing individual elements in standard ads. Review the suggested changes and their projected impact on your key performance indicators, download recommendations, or generate variations of eligible flexible HTML5 display creatives.
+
+Recommendations don't automatically change your ads or creative rotation settings. After saving generated ads, assign the new creatives or bundles to the experience. See [Performance-based recommendations for standard ads](experience-performance-based-recommendations.md).
+
 ## Alert indicators
 
-An "[!UICONTROL Alerts]" column indicates when an experience, or any child creative under it, has an issue. A [!UICONTROL Pulse Panel] icon to the right of the toolbar indicates if any alerts are available for the experience, including any of its child creatives. See "[View alerts](/help/creative/reports/alerts-view.md)" for more information.
+An [!UICONTROL Alerts] column indicates when an experience, or any child creative under it, has an issue. A [!UICONTROL Pulse Panel] icon to the right of the toolbar indicates if any alerts are available for the experience, including any of its child creatives. See "[View alerts](/help/creative/reports/alerts-view.md)" for more information.
 
 ## Experience statuses {#experience-statuses}
 

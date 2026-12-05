@@ -16,6 +16,8 @@ role_v2:
 
 The **[!UICONTROL Creatives]** tab in [!UICONTROL Creative Studio] is your library of standard display ads generated from templates. From here you can create ads using the [!UICONTROL Ad Variations Generator], edit saved ads, generate new variations from an existing ad, view the change log, duplicate, download, and delete.
 
+The workflows below use your chat requests to generate ad content. To instead generate variations based on performance-based ad-element recommendations, which uses a different workflow, see "[Performance-based recommendations for standard ads](/help/creative/experiences/experience-performance-based-recommendations.md)."
+
 ## Create standard ads {#create-standard-ads}
 
 Use the [!UICONTROL Ad Variations Generator] to generate display ad content from a template. The AI assistant generates and refines headlines, CTAs, images, colors, and more, and can create new size variants in a single session.
