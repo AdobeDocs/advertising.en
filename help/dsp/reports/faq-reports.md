@@ -24,6 +24,20 @@ topic_v2:
 ---
 # FAQs about custom reports
 
+## [!DNL Google Sheets] and [!DNL Looker Studio]
+
+### Does [!DNL Looker Studio] connect directly to DSP?
+
+No. DSP delivers custom report data to [!DNL Google Sheets]. You connect the spreadsheet to [!DNL Looker Studio] using its native [!DNL Google Sheets] connector. See "[Use custom report data in Google Looker Studio](looker-studio.md)."
+
+### Does a new DSP report immediately refresh my dashboard?
+
+DSP report delivery and [!DNL Looker Studio] data freshness are separate. Check the latest data in the spreadsheet and the data source's freshness settings in [!DNL Looker Studio].
+
+### Can I enrich the report data with data from other sources?
+
+Yes. Use a dedicated worksheet for DSP delivery, and keep enrichment data and formulas in separate worksheets. Don't configure different reports to write to the same delivery worksheet.
+
 ## Conversion reports
 
 ### How do the [!UICONTROL Conversion] report and the [!UICONTROL DSP Self-Attributed Conversions] report differ?

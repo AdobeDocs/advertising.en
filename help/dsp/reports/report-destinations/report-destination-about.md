@@ -25,6 +25,7 @@ You can create and manage delivery locations, called *[!DNL report destinations]
 
 ## Available [!UICONTROL Destination Types]
 
+* [!DNL Google Sheets]
 * [!DNL Amazon Simple Storage Service] ([!DNL S3])
 * FTP
 * SFTP
@@ -33,6 +34,8 @@ You can create and manage delivery locations, called *[!DNL report destinations]
 >[!NOTE]
 >
 > You can also deliver your custom reports to email recipients, which don't require a saved report destination. You can specify email recipients, instead of saved destinations, within the report settings.
+
+For [!DNL Google Sheets], the saved destination contains service-account credentials. Each report specifies its target spreadsheet and worksheet separately, and the report form accepts one active target. To use the delivered data in dashboards, see "[Use custom report data in Google Looker Studio](/help/dsp/reports/looker-studio.md)."
 
 ## The [!UICONTROL Report Destinations] View
 

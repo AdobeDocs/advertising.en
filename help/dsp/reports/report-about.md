@@ -43,6 +43,8 @@ You can generate reports once, or schedule them daily, weekly, or monthly at 03:
 * FTP SSL <!-- (in beta) -->
 * SFTP
 
+You can also deliver report data to [!DNL Google Sheets] and use it in [!DNL Google Looker Studio] dashboards. See "[Use custom report data in Google Looker Studio](looker-studio.md)."
+
 >[!NOTE]
 >
 >You can also view on-demand data at all levels of a campaign (campaign, package, placement, or ad) [within the relevant campaign management view](/help/dsp/campaign-management/reports/campaign-reports-about.md).

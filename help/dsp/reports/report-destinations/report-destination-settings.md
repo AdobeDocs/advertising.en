@@ -29,6 +29,26 @@ The details required for non-email report destinations vary by destination type.
 >
 > You can also deliver your custom reports to email recipients, which don't require a saved report destination. You can specify email recipients, instead of saved destinations, within the report settings.
 
+## [!UICONTROL Google Sheets] {#google-sheets}
+
+[!UICONTROL Name]: A name to help you identify the destination.
+
+[!UICONTROL GCP Key (JSON content)]: The complete JSON key content for the [!DNL Google Cloud] service account used for report delivery. Paste the JSON content, not a file name or path. The key must be a valid service-account key that [!DNL Google] accepts.
+
+When you save the destination, DSP validates the key with [!DNL Google]. This validation doesn't check access to the report's target spreadsheet or worksheet.
+
+Share each target spreadsheet with the service-account email address, which is the `client_email` value in the JSON key, and grant permission to edit it. If you replace the key with credentials for a different service account, grant the new service account access to all spreadsheets used by linked reports.
+
+If the key is rejected, check that the JSON content is complete and ask your administrator whether the key has been disabled, deleted, or revoked. If [!DNL Google] verification times out or is unavailable, try saving again.
+
+The destination stores only the credentials. Specify the target spreadsheet and worksheet in the [report settings](/help/dsp/reports/report-settings.md#google-sheets-delivery).
+
+>[!IMPORTANT]
+>
+>The JSON key contains private credentials. Don't include it in reports, spreadsheets, or screenshots.
+
+For the complete workflow, see "[Use custom report data in Google Looker Studio](/help/dsp/reports/looker-studio.md)."
+
 ## [!UICONTROL S3]
 
 **[!UICONTROL Name]:** A name to help you identify the destination.
