@@ -41,9 +41,8 @@ You can generate reports once, or schedule them daily, weekly, or monthly at 03:
 * [!DNL Amazon Simple Storage Service] ([!DNL S3])
 * FTP
 * FTP SSL <!-- (in beta) -->
+* [!DNL Google Sheets]
 * SFTP
-
-You can also deliver report data to [!DNL Google Sheets] and use it in [!DNL Google Looker Studio] dashboards. See "[Use custom report data in Google Looker Studio](looker-studio.md)."
 
 >[!NOTE]
 >
@@ -92,7 +91,7 @@ You can also deliver report data to [!DNL Google Sheets] and use it in [!DNL Goo
 
     * **[!UICONTROL Geo]**: Use this pre-populated template to see key metrics by geographic dimensions.
     
-    * **[!UICONTROL Household Conversions]:** Use this report to see view-through conversions at the household level based on IP address, rather than at a device/cookie level. Use the insights to measure and optimize campaign performance. See "[FAQs about custom reports](/help/dsp/reports/faq-reports.md)" for more information. Data isn't available for placements that target universal IDs.
+    * **[!UICONTROL Household Conversions]:** Use this report to see view-through conversions at the household level based on IP address, rather than at a device/cookie level. Use the insights to measure and optimize campaign performance. See "[FAQs about custom reports](/help/dsp/reports/faq-reports.md)" for more information. Data isn't available for placements that target universal IDs. [!DNL Google Sheets] destinations aren't supported for this report type.
 
     * **[!UICONTROL Household Reach & Frequency]:** Use this report to see impressions, reach, and frequency for a single dimension across ad formats at a household level based on IP address, rather than at a device/cookie level. Use the insights to optimize your media mix, improve performance, and identify opportunities for incremental reach. See "[FAQs about custom reports](/help/dsp/reports/faq-reports.md)" for more information. Data isn't available for placements that target universal IDs.
 

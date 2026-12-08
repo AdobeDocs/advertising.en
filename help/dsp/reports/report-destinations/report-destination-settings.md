@@ -31,23 +31,19 @@ The details required for non-email report destinations vary by destination type.
 
 ## [!UICONTROL Google Sheets] {#google-sheets}
 
-[!UICONTROL Name]: A name to help you identify the destination.
+**[!UICONTROL Name]:** A name to help you identify the destination.
 
-[!UICONTROL GCP Key (JSON content)]: The complete JSON key content for the [!DNL Google Cloud] service account used for report delivery. Paste the JSON content, not a file name or path. The key must be a valid service-account key that [!DNL Google] accepts.
+**[!UICONTROL GCP Key (JSON content)]:** The complete JSON key content for the [!DNL Google Cloud] service account used for report delivery, not a file name or path. The key must be a valid service-account key that [!DNL Google] accepts. When you save the destination, DSP validates the key with [!DNL Google] but doesn't check access to the report's target spreadsheet or worksheet.
 
-When you save the destination, DSP validates the key with [!DNL Google]. This validation doesn't check access to the report's target spreadsheet or worksheet.
+Share each target spreadsheet with the service-account email address, which is the `client_email` value in the JSON key, and grant permission to edit it. If you replace the key with credentials for a different service account, then grant the new service account access to all spreadsheets used by linked reports.
 
-Share each target spreadsheet with the service-account email address, which is the `client_email` value in the JSON key, and grant permission to edit it. If you replace the key with credentials for a different service account, grant the new service account access to all spreadsheets used by linked reports.
-
-If the key is rejected, check that the JSON content is complete and ask your administrator whether the key has been disabled, deleted, or revoked. If [!DNL Google] verification times out or is unavailable, try saving again.
-
-The destination stores only the credentials. Specify the target spreadsheet and worksheet in the [report settings](/help/dsp/reports/report-settings.md#google-sheets-delivery).
+If the key is rejected, check that the JSON content is complete and ask your [!DNL Google Cloud] administrator whether the key has been disabled, deleted, or revoked. If [!DNL Google] verification times out or is unavailable, try saving again.
 
 >[!IMPORTANT]
 >
 >The JSON key contains private credentials. Don't include it in reports, spreadsheets, or screenshots.
 
-For the complete workflow, see "[Use custom report data in Google Looker Studio](/help/dsp/reports/looker-studio.md)."
+The destination stores only the credentials. Specify the target spreadsheet and worksheet in the [report settings](/help/dsp/reports/report-settings.md#google-sheets-delivery). For the complete workflow for using the delivered data in [!DNL Google Data Studio] dashboards, see "[Use custom report data in Google Data Studio](/help/dsp/reports/google-data-studio.md)."
 
 ## [!UICONTROL S3]
 

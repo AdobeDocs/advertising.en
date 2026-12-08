@@ -184,7 +184,7 @@ See "[Available report columns](report-columns.md)" for descriptions of all opti
 
 ## [!UICONTROL Add Report Destinations] section
 
-[!UICONTROL Destination Type]: Where to deliver the completed report data. Email destinations can also receive error notifications. You can't change the destination type once you save the report.
+**[!UICONTROL Destination Type]:** Where to deliver the completed report data. Email destinations can also receive error notifications. You can't change the destination type once you save the report.
 
 >[!NOTE]
 >
@@ -192,17 +192,17 @@ See "[Available report columns](report-columns.md)" for descriptions of all opti
 
 * *[!UICONTROL None]:* To not deliver any reports or notifications.
 
-* *[!UICONTROL Google Sheets]:* To deliver report data to a specified spreadsheet and worksheet in [!DNL Google Sheets]. This option isn't supported for [!UICONTROL Household Conversions] reports. See the [[!UICONTROL Google Sheets] delivery settings](#google-sheets-delivery) below.
-
-* *[!UICONTROL S3]:* To send the completed report to one or more [!DNL Amazon Simple Storage Service] ([!DNL Amazon S3]) locations, which you must select in the **[!UICONTROL Destination Name]** field.
-
-* *[!UICONTROL sFTP]:* To send the completed report to one or more SFTP locations, which you must select in the **[!UICONTROL Destination Name]** field.
+* *[!UICONTROL Email]:* To specify email address(es) to which to send completed reports or notifications if the report is canceled because of errors.
 
 * *[!UICONTROL FTP]:* To send the completed report to one or more FTP locations, which you must select in the **[!UICONTROL Destination Name]** field.
 
 * *[!UICONTROL FTP SSL] (Currently in Beta):* To send the completed report to one or more FTP SSL locations, which you must select in the **[!UICONTROL Destination Name]** field.
 
-* *[!UICONTROL Email]:* To specify email address(es) to which to send completed reports or notifications if the report is canceled because of errors.
+* *[!UICONTROL Google Sheets]:* To deliver report data to a specified spreadsheet and worksheet in [!DNL Google Sheets]. This option isn't supported for [!UICONTROL Household Conversions] reports. See the [[!UICONTROL Google Sheets] delivery settings](#google-sheets-delivery) below.
+
+* *[!UICONTROL S3]:* To send the completed report to one or more [!DNL Amazon Simple Storage Service] ([!DNL Amazon S3]) locations, which you must select in the **[!UICONTROL Destination Name]** field.
+
+* *[!UICONTROL sFTP]:* To send the completed report to one or more SFTP locations, which you must select in the **[!UICONTROL Destination Name]** field.
 
 **[!UICONTROL Email]:** (Email destination type only) For each address, enter the address and click **+**.
 
@@ -224,15 +224,15 @@ See "[Available report columns](report-columns.md)" for descriptions of all opti
 
 These settings are available when [!UICONTROL Destination Type] is *[!UICONTROL Google Sheets]*.
 
-[!UICONTROL GCP Key]: The name of a saved [!DNL Google Sheets] report destination containing the service-account JSON credentials. The destination must belong to the same DSP account as the report.
+**[!UICONTROL GCP Key]:** The name of a saved [!DNL Google Sheets] report destination containing the service-account JSON credentials. The destination must belong to the same DSP account as the report.
 
 * To use an existing destination, select its name from **[!UICONTROL GCP Key]**.
 * If a saved destination isn't listed, click **[!UICONTROL Refresh GCP Keys]**.
 * To create a destination, click **[!UICONTROL Add New GCP Key]** to open the destination form in a new browser tab. Follow the procedure in "[Create a report destination](/help/dsp/reports/report-destinations/report-destination-create.md)." When you're finished, return to the report and click **[!UICONTROL Refresh GCP Keys]** to make the destination available.
 
-[!UICONTROL Spreadsheet ID]: The ID of the target spreadsheet, which is the value between `/d/` and `/edit` in its [!DNL Google Sheets] URL. Enter only the ID, not the full URL or the worksheet's `gid` value. The ID can contain 1-128 letters, digits, hyphens, or underscores.
+**[!UICONTROL Spreadsheet ID]:** The ID of the target spreadsheet, which is the value between `/d/` and `/edit` in its [!DNL Google Sheets] URL. Enter only the ID, not the full URL or the worksheet's `gid` value. The ID can contain 1-128 letters, digits, hyphens, or underscores.
 
-[!UICONTROL Sheet Name]: The exact name of the existing worksheet tab to update. The name is required and can contain up to 100 characters.
+**[!UICONTROL Sheet Name]:** The exact name of the existing worksheet tab to update. The name is required and can contain up to 100 characters.
 
 After you enter all three values and move the focus out of the field, the target is added to the delivery table. The form accepts one active [!DNL Google Sheets] target and disables the target fields after the row is added. To replace the target before saving, remove the row using its close control, and then enter the replacement values.
 

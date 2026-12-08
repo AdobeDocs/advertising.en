@@ -24,15 +24,15 @@ topic_v2:
 ---
 # FAQs about custom reports
 
-## [!DNL Google Sheets] and [!DNL Looker Studio]
+## [!DNL Google Sheets] and [!DNL Data Studio]
 
-### Does [!DNL Looker Studio] connect directly to DSP?
+### Does [!DNL Data Studio] connect directly to DSP?
 
-No. DSP delivers custom report data to [!DNL Google Sheets]. You connect the spreadsheet to [!DNL Looker Studio] using its native [!DNL Google Sheets] connector. See "[Use custom report data in Google Looker Studio](looker-studio.md)."
+No. DSP delivers custom report data to [!DNL Google Sheets]. You connect the spreadsheet to [!DNL Data Studio] using its native [!DNL Google Sheets] connector. See "[Use custom report data in Google Data Studio](google-data-studio.md)."
 
 ### Does a new DSP report immediately refresh my dashboard?
 
-DSP report delivery and [!DNL Looker Studio] data freshness are separate. Check the latest data in the spreadsheet and the data source's freshness settings in [!DNL Looker Studio].
+DSP report delivery and [!DNL Data Studio] data freshness are separate. Check the latest data in the spreadsheet and the data source's freshness settings in [!DNL Data Studio].
 
 ### Can I enrich the report data with data from other sources?
 
@@ -111,6 +111,10 @@ To create tags for the placement, [open the placement settings](/help/dsp/campai
 When a placement includes multiple tags, the report considers the entire string as one tag. The report includes one row for each unique string.
 
 ### The [!UICONTROL Household Conversions] report
+
+#### Can I deliver [!UICONTROL Household Conversions] reports to [!DNL Google Sheets]?
+
+No. [!DNL Google Sheets] destinations aren't supported for [!UICONTROL Household Conversions] reports.
 
 #### Which attribution methods are supported in [!UICONTROL Household Conversions] report?
 

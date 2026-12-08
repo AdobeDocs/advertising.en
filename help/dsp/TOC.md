@@ -212,7 +212,7 @@ index: true
   + [Custom report settings](/help/dsp/reports/report-settings.md)
   + [Available report columns](/help/dsp/reports/report-columns.md)
   + [FAQs about custom reports](/help/dsp/reports/faq-reports.md)
-  + [Use custom report data in Google Looker Studio](/help/dsp/reports/looker-studio.md)
+  + [Use custom report data in Google Data Studio](/help/dsp/reports/google-data-studio.md)
   + Report destinations {#report-destinations}
     + [About report destinations](/help/dsp/reports/report-destinations/report-destination-about.md)
     + [Create a report destination](/help/dsp/reports/report-destinations/report-destination-create.md)
