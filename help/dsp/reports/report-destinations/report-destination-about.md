@@ -28,7 +28,7 @@ You can create and manage delivery locations, called *[!DNL report destinations]
 * [!DNL Amazon Simple Storage Service] ([!DNL S3])
 * FTP
 * FTP SSL (in beta)
-* [!DNL Google Sheets]: The saved destination contains service-account credentials. Each report specifies its target spreadsheet and worksheet separately, and the report form accepts one active target. To use the delivered data in [!DNL Google Data Studio] dashboards, see "[Use custom report data in Google Data Studio](/help/dsp/reports/google-data-studio.md)."
+* [!DNL Google Sheets]: The saved destination contains service-account credentials. Each report specifies its target spreadsheet and worksheet separately, and the report form accepts one active target. To use the delivered data in [!DNL Google Data Studio] dashboards, see "[Use custom report data in Google Data Studio](/help/dsp/reports/report-google-data-studio.md)."
 * SFTP
 
 >[!NOTE]

@@ -28,7 +28,7 @@ topic_v2:
 
 ### Does DSP connect directly to [!DNL Google Data Studio]?
 
-No. DSP delivers custom report data to [!DNL Google Sheets] using a [!DNL Google Sheets] destination. You can connect the spreadsheet to [!DNL Google Data Studio] using its native [!DNL Google Sheets] connector. See "[Use custom report data in Google Data Studio](google-data-studio.md)."
+No. DSP delivers custom report data to [!DNL Google Sheets] using a [!DNL Google Sheets] destination. You can connect the spreadsheet to [!DNL Google Data Studio] using its native [!DNL Google Sheets] connector. See "[Use custom report data in Google Data Studio](report-google-data-studio.md)."
 
 ### Does a new DSP report immediately refresh my dashboard?
 

@@ -164,3 +164,4 @@ You can create new custom reports, edit existing reports or duplicate them to cr
 >* [Types of performance reports in campaign management views](/help/dsp/campaign-management/reports/campaign-reports-about.md)
 >* [Available report columns](/help/dsp/reports/report-columns.md)
 >* [About report destinations](/help/dsp/reports/report-destinations/report-destination-about.md)
+>* [Use custom report data in Google Data Studio](/help/dsp/reports/report-google-data-studio.md)

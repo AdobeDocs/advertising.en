@@ -71,7 +71,7 @@ If the key is rejected, check that the JSON content is complete and ask your [!D
 >
 >The JSON key contains private credentials. Don't include it in reports, spreadsheets, or screenshots.
 
-The destination stores only the credentials. Specify the target spreadsheet and worksheet in the [report settings](/help/dsp/reports/report-settings.md#google-sheets-delivery). For the complete workflow for using the delivered data in [!DNL Google Data Studio] dashboards, see "[Use custom report data in Google Data Studio](/help/dsp/reports/google-data-studio.md)."
+The destination stores only the credentials. Specify the target spreadsheet and worksheet in the [report settings](/help/dsp/reports/report-settings.md#google-sheets-delivery). For the complete workflow for using the delivered data in [!DNL Google Data Studio] dashboards, see "[Use custom report data in Google Data Studio](/help/dsp/reports/report-google-data-studio.md)."
 
 ## [!UICONTROL S3]
 
