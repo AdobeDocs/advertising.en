@@ -220,21 +220,15 @@ See "[Available report columns](report-columns.md)" for descriptions of all opti
 
       The new destination is now available from the list of existing destinations, and you can optionally add it to the report.
 
-### [!UICONTROL Google Sheets] delivery settings {#google-sheets-delivery}
-
-These settings are available when [!UICONTROL Destination Type] is *[!UICONTROL Google Sheets]*.
-
-**[!UICONTROL GCP Key]:** The name of a saved [!DNL Google Sheets] report destination containing the service-account JSON credentials. The destination must belong to the same DSP account as the report.
+**[!UICONTROL GCP Key]:** ([!UICONTROL Google Sheets] destination type only) The name of a saved [!DNL Google Sheets] report destination containing the service-account JSON credentials. The destination must belong to the same DSP account as the report.
 
 * To use an existing destination, select its name from **[!UICONTROL GCP Key]**.
 * If a saved destination isn't listed, click **[!UICONTROL Refresh GCP Keys]**.
 * To create a destination, click **[!UICONTROL Add New GCP Key]** to open the destination form in a new browser tab. Follow the procedure in "[Create a report destination](/help/dsp/reports/report-destinations/report-destination-create.md)." When you're finished, return to the report and click **[!UICONTROL Refresh GCP Keys]** to make the destination available.
 
-**[!UICONTROL Spreadsheet ID]:** The ID of the target spreadsheet, which is the value between `/d/` and `/edit` in its [!DNL Google Sheets] URL. Enter only the ID, not the full URL or the worksheet's `gid` value. The ID can contain 1-128 letters, digits, hyphens, or underscores.
+**[!UICONTROL Spreadsheet ID]:** ([!UICONTROL Google Sheets] destination type only) The ID of the target spreadsheet, which is the value between `/d/` and `/edit` in its [!DNL Google Sheets] URL. Enter only the ID, not the full URL or the worksheet's `gid` value. The ID can contain 1-128 letters, digits, hyphens, or underscores.
 
-**[!UICONTROL Sheet Name]:** The exact name of the existing worksheet tab to update. The name is required and can contain up to 100 characters.
-
-After you enter all three values and move the focus out of the field, the target is added to the delivery table. The form accepts one active [!DNL Google Sheets] target and disables the target fields after the row is added. To replace the target before saving, remove the row using its close control, and then enter the replacement values.
+**[!UICONTROL Sheet Name]:** ([!UICONTROL Google Sheets] destination type only) The exact name of the existing worksheet tab to update. The name is required and can contain up to 100 characters.
 
 >[!MORELIKETHIS]
 >
