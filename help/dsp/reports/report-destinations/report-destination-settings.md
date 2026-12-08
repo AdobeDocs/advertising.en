@@ -29,6 +29,34 @@ The details required for non-email report destinations vary by destination type.
 >
 > You can also deliver your custom reports to email recipients, which don't require a saved report destination. You can specify email recipients, instead of saved destinations, within the report settings.
 
+## [!UICONTROL FTP]
+
+**[!UICONTROL Name]:** A name to help you identify the destination.
+
+**[!UICONTROL Server]:** The host name for the server.
+
+**[!UICONTROL Port]:** The port number to use on the server. The default is *[!UICONTROL 21]*.
+
+**[!UICONTROL Username]:** The user name to sign in to the server.
+
+**[!UICONTROL Password]:** The password to sign in to the server.
+
+**[!UICONTROL Path (Optional)]:** The server path to which the files are uploaded.
+
+## [!UICONTROL FTP SSL]
+
+**[!UICONTROL Name]:** A name to help you identify the destination.
+
+**[!UICONTROL Server]:** The host name for the server.
+
+**[!UICONTROL Port]:** The port number to use on the server. The default is *[!UICONTROL 21]*.
+
+**[!UICONTROL Username]:** The user name to sign in to the server.
+
+**[!UICONTROL Password]:** The password to sign in to the server.
+
+**[!UICONTROL Path (Optional)]:** The server path to which the files are uploaded.
+
 ## [!UICONTROL Google Sheets] {#google-sheets}
 
 **[!UICONTROL Name]:** A name to help you identify the destination.
@@ -55,39 +83,11 @@ The destination stores only the credentials. Specify the target spreadsheet and 
 
 **[!UICONTROL Secret Access Key]:** The Secret Access Key to the ([!DNL Amazon S3]) bucket (provided by [!DNL Amazon]).
 
-## [!UICONTROL FTP]
-
-**[!UICONTROL Name]:** A name to help you identify the destination.
-
-**[!UICONTROL Server]:** The host name for the server.
-
-**[!UICONTROL Port]:** The port number to use on the server. The default is *[!UICONTROL 21]*.
-
-**[!UICONTROL Username]:** The user name to sign in to the server.
-
-**[!UICONTROL Password]:** The password to sign in to the server.
-
-**[!UICONTROL Path (Optional)]:** The server path to which the files are uploaded.
-
 ## [!UICONTROL SFTP]
 
 **[!UICONTROL Name]:** A name to help you identify the destination.
 
 **[!UICONTROL Server]:** The host name for the server. 
-
-**[!UICONTROL Port]:** The port number to use on the server. The default is *[!UICONTROL 21]*.
-
-**[!UICONTROL Username]:** The user name to sign in to the server.
-
-**[!UICONTROL Password]:** The password to sign in to the server.
-
-**[!UICONTROL Path (Optional)]:** The server path to which the files are uploaded.
-
-## [!UICONTROL FTP SSL]
-
-**[!UICONTROL Name]:** A name to help you identify the destination.
-
-**[!UICONTROL Server]:** The host name for the server.
 
 **[!UICONTROL Port]:** The port number to use on the server. The default is *[!UICONTROL 21]*.
 
