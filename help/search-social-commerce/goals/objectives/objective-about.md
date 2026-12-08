@@ -63,7 +63,7 @@ You can include any of the following in your objectives:
 
 * [Advertiser-tracked metrics from conversion feed files](/help/search-social-commerce/tracking/conversion-tracking-about.md).<!-- Search only, or might DSP-only clients also have these? -->
 
-* (Advertisers with [!DNL Adobe Analytics for Advertising]) [Conversion and site engagement metrics synced from Adobe Analytics](/help/integrations/analytics/overview.md).
+* (Advertisers with [!DNL Adobe Analytics for Advertising]) [Conversion and site engagement metrics synced from Adobe Analytics](/help/integrations/analytics/analytics-data-in-advertising.md).
 
   In Search, Social, & Commerce, the following [site engagement metrics](/help/integrations/analytics/analytics-data-in-advertising.md) are automatically factored into the portfolio bidding algorithms: `timespent_secs_1stvisit`, `timespent_secs_total`, `pageviews_1stvisit`, `pageviews_total`, and `bounces`.
 
