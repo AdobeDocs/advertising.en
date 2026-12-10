@@ -24,6 +24,20 @@ topic_v2:
 ---
 # FAQs about custom reports
 
+## [!DNL Google Sheets] destinations connected to [!DNL Google Data Studio]
+
+### Does DSP connect directly to [!DNL Google Data Studio]?
+
+No. DSP delivers custom report data to [!DNL Google Sheets] using a [!DNL Google Sheets] destination. You can connect the spreadsheet to [!DNL Google Data Studio] using its native [!DNL Google Sheets] connector. See "[Use custom report data in Google Data Studio](report-google-data-studio.md)."
+
+### Does a new DSP report immediately refresh my dashboard?
+
+DSP report delivery and [!DNL Google Data Studio] data freshness are separate. Check the latest data in the spreadsheet and the data source's freshness settings in [!DNL Google Data Studio].
+
+### Can I enrich the report data with data from other sources?
+
+Yes. Use a dedicated worksheet for DSP delivery, and keep enrichment data and formulas in separate worksheets. Don't configure different reports to write to the same delivery worksheet.
+
 ## Conversion reports
 
 ### How do the [!UICONTROL Conversion] report and the [!UICONTROL DSP Self-Attributed Conversions] report differ?
