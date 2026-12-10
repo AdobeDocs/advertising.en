@@ -30,7 +30,7 @@ role_v2:
 | [!DNL Adform] | X | X | | X | |
 | [!DNL ADITION Technologies] | | X | | | |
 | [!DNL ADman Media] | X | | | | |
-| [!DNL Adobe Advertising Creative] | | | | | |
+| [!DNL Adobe Advertising Creative] | X |  | | X | |
 | [!DNL ADventori] | | X | | | |
 | [!DNL Artsai] | | X | | X | |
 | [!DNL Atlas] | | | | X | |
