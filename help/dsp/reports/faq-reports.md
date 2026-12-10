@@ -32,7 +32,7 @@ No. DSP delivers custom report data to [!DNL Google Sheets] using a [!DNL Google
 
 ### Does a new DSP report immediately refresh my dashboard?
 
-DSP report delivery and [!DNL Data Studio] data freshness are separate. Check the latest data in the spreadsheet and the data source's freshness settings in [!DNL Google Data Studio].
+DSP report delivery and [!DNL Google Data Studio] data freshness are separate. Check the latest data in the spreadsheet and the data source's freshness settings in [!DNL Google Data Studio].
 
 ### Can I enrich the report data with data from other sources?
 

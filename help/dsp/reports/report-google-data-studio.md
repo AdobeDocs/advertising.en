@@ -5,7 +5,7 @@ feature: DSP Custom Reports
 ---
 # Use custom report data in [!DNL Google Data Studio]
 
-You can deliver DSP custom report data to [!DNL Google Sheets] and use the native [!DNL Google Sheets] connector in [!DNL Google Data Studio] to build dashboards. DSP delivers the report data to a spreadsheet; [!DNL Data Studio] reads the spreadsheet rather than connecting directly to DSP.
+You can deliver DSP custom report data to [!DNL Google Sheets] and use the native [!DNL Google Sheets] connector in [!DNL Google Data Studio] to build dashboards. DSP delivers the report data to a spreadsheet; [!DNL Google Data Studio] reads the spreadsheet rather than connecting directly to DSP.
 
 <!-- Author review before publication: Confirm release availability and end-to-end delivery. The supplied workflow specifies replacement rather than appending; the delivery implementation wasn't found for independent verification. Verify empty results, formats, metadata/header removal, numeric/date handling, size limits, and delivery-error notifications. Verify report editing and copying: the inspected UI loads existing subscriptions without restoring the spreadsheet and worksheet metadata used to save Google Sheets targets. -->
 
@@ -29,21 +29,21 @@ Use a dedicated worksheet for DSP delivery. Keep enrichment data and formulas in
 
 Each delivery replaces the existing report data in the target worksheet rather than appending new rows.
 
-## Connect the spreadsheet to [!DNL Data Studio]
+## Connect the spreadsheet to [!DNL Google Data Studio]
 
-Follow [!DNL Google]'s instructions in "[Connect to Google Sheets](https://docs.cloud.google.com/data-studio/connect-to-google-sheets)" to connect [!DNL Data Studio] to the worksheet configured in your DSP report's delivery settings.
+To create dashboards and visualizations in [!DNL Google Data Studio], follow [!DNL Google]'s instructions in "[Connect to Google Sheets](https://docs.cloud.google.com/data-studio/connect-to-google-sheets)" to connect [!DNL Google Data Studio] to the worksheet that's configured in your DSP report's delivery settings.
 
 Before building the dashboard, check the delivered DSP output. If report-description rows (such as a report name or generation timestamp) appear above the column headings, then leave those rows outside the connector's data range. Confirm that DSP dates and metrics are interpreted correctly in the data source.
 
-DSP report generation and [!DNL Data Studio] data freshness are separate. A DSP report schedule controls when new data is delivered to the spreadsheet; it doesn't guarantee that an open dashboard immediately displays the new data.
+DSP report generation and [!DNL Google Data Studio] data freshness are separate. A DSP report schedule controls when new data is delivered to the spreadsheet; it doesn't guarantee that an open dashboard immediately displays the new data.
 
 ## Troubleshooting
 
 * **The destination can't be saved:** Check the [service-account key requirements](/help/dsp/reports/report-destinations/report-destination-settings.md#google-sheets).
 * **The saved destination isn't listed:** Check the [[!UICONTROL GCP Key] settings](report-settings.md#google-sheets-delivery) for account requirements and instructions to refresh the list.
 * **The spreadsheet isn't updated:** Check the report status, spreadsheet ID, and exact worksheet name. Verify that the worksheet still exists and that the service account still has permission to edit the spreadsheet. If you still don't receive the expected data, contact your Adobe Account Team.
-* **The dashboard shows older data:** Check the latest data in the spreadsheet before investigating the data source's freshness settings in [!DNL Data Studio].
-* **Dates or metrics have incorrect field types:** Check the source values and field types in [!DNL Data Studio]. Keep the report's column names and order consistent with the dashboard's data source.
+* **The dashboard shows older data:** Check the latest data in the spreadsheet before investigating the data source's freshness settings in [!DNL Google Data Studio].
+* **Dates or metrics have incorrect field types:** Check the source values and field types in [!DNL Google Data Studio]. Keep the report's column names and order consistent with the dashboard's data source.
 * **The service-account key changes:** Follow the procedure in "[Edit a report destination](/help/dsp/reports/report-destinations/report-destination-edit.md)" using the [updated credentials](/help/dsp/reports/report-destinations/report-destination-settings.md#google-sheets).
 
 >[!MORELIKETHIS]
