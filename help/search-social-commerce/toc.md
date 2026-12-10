@@ -560,7 +560,7 @@ role_v2:
           + [Spreadsheet report feed settings](/help/search-social-commerce/legacy-ui/reports/automation/spreadsheet-feeds/spreadsheet-feed-settings.md)
         + [FTP access to reports](/help/search-social-commerce/legacy-ui/reports/automation/ftp-reports.md)
       + [How attribution rules are calculated](/help/search-social-commerce/reports/attribution-rules.md)
-      + [FAQs About Custom Reports](/help/search-social-commerce/legacy-ui/reports/faqs-report.md)
+      + [FAQs About Custom Reports](/help/search-social-commerce/reports/faqs-report.md)
     + Notifications {#notifications}
       + [About notifications](/help/search-social-commerce/legacy-ui/notifications/notification-about.md)
       + [View your notifications](/help/search-social-commerce/legacy-ui/notifications/notification-view.md)
