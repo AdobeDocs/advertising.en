@@ -69,7 +69,7 @@ When the row includes data for content-enabled search campaigns, display campaig
 +++
 
 +++Because of seasonal or market changes, my reports show atypical data. Does this affect bids once the conditions change?
-The optimization capability builds its revenue models for each bid unit daily to ensure that it identifies and immediately responds to trends, and the models incorporate long-term historical data to help predict seasonal performance. The portfolio's revenue model half-life setting<!-- add link to glossary? --> also determines how heavily recent revenue data is weighted. The best practice is to lower the half-life during a period of atypical performance but increase it after the revenue model is adjusted. If you have questions about whether adjusting the half-life is necessary, contact your Adobe Account Team.
+The optimization capability builds its revenue models for each bid unit daily to ensure that it identifies and immediately responds to trends, and the models incorporate long-term historical data to help predict seasonal performance. The portfolio's [revenue model half-life](/help/search-social-commerce/glossary.md#q-r) setting also determines how heavily recent revenue data is weighted. The best practice is to lower the half-life during a period of atypical performance but increase it after the revenue model is adjusted. If you have questions about whether adjusting the half-life is necessary, contact your Adobe Account Team.
 
 If you don't want the data for the period to affect future bids at all, then you can choose to exclude those dates from the model. Contact your Adobe Account Team to exclude the dates.
 +++
@@ -136,7 +136,7 @@ You may see decimal values in the following cases:
 The following are common reasons for a lack of click data. 
   
 | Cause | Detection/Analysis | Resolution |
-|---|---|---|
+| --- | --- | --- |
 | The process that retrieves click data from the ad account failed. | There is no systematic way to detect this issue, but you may notice that a campaign shows no cost or click information even though the ad account spent money. | Contact your Adobe Account Team.<br><br>If the data is missing for more than 24 hours, then exclude those dates from the cost forecasts until the data is retrieved. Your Adobe Account Team can exclude the dates. |
 | A billing issue between the advertiser and ad network prevents the ad account from spending. | There is no systematic way to detect this issue, but you may notice that a campaign shows no cost or click information. | If you know that an ad account wasn't able to spend because of a billing issue, then exclude those dates from the cost forecasts. Your Adobe Account Team can exclude the dates. |
 
@@ -184,7 +184,7 @@ The report may not include conversion metrics for which conversions occurred.
 
 *Possible solution or work-around:*
 
-1. Verify that the correct columns are included in the reports or data views. If the correct columns aren't available to add, then you or your Adobe Account Team must [make the conversion metrics available to reports](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/conversion-metric-edit-available.md).
+1. Verify that the correct columns are included in the reports or data views. If the correct columns aren't available to add, then you or your Adobe Account Team must [make the conversion metrics available to reports](/help/search-social-commerce/goals/conversions/conversion-metrics-manage.md).
 
 1. Verify that the correct conversion tracking tags are implemented on all applicable webpages. If necessary, ask your Adobe Account Team to create a test transaction for each applicable conversion tracking tag and to capture the details of the transaction, such as the `transactionid` and details from the cookie (such as the `trackingid`, `clickid`, and so on).
 
@@ -212,7 +212,7 @@ The report may not include conversion metrics for which conversions occurred.
 
 *Possible solution or work-around:*
 
-1. Verify that the correct columns are included in the reports or data views. If the correct columns aren't available to add, then you or your Adobe Account Team must [make the conversion metrics available to reports](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/conversion-metric-edit-available.md).
+1. Verify that the correct columns are included in the reports or data views. If the correct columns aren't available to add, then you or your Adobe Account Team must [make the conversion metrics available to reports](/help/search-social-commerce/goals/conversions/conversion-metrics-manage.md).
 
 1. Run the [!UICONTROL Portfolio Report]. If it's empty, then run the [!UICONTROL Campaign Report] and [!UICONTROL Search Engine Report] to see if the revenue appears in those reports. If it does, then the campaigns may not be assigned to the appropriate portfolio.
 
@@ -309,7 +309,7 @@ See the possible causes and solutions for pixel implementations above.
 +++
 
 +++Revenue data is different from data in Adobe Analytics
-See [https://experienceleague.adobe.com/docs/advertising/integrations/analytics/data/data-variances.html](https://experienceleague.adobe.com/docs/advertising/integrations/analytics/data/data-variances.html).<!-- change link URL to relative link -->
+See "[Expected data variances between [!DNL Analytics] and Adobe Advertising](/help/integrations/analytics/data-variances.md)."
 +++
 
 ## Specific reports
@@ -343,17 +343,17 @@ When you generate both reports by portfolio, the data is different if you genera
 +++Report output includes a mix of date ranges.
 You may see different date ranges if the feed aggregates data using any data aggregation level other than "[!UICONTROL Daily]."
 
-To resolve the issue, update the spreadsheet feed to include data aggregated daily. This task includes updating the report template, generating a report using the template, creating a custom [!DNL Microsoft Excel] template using the report, and then updating the feed settings to include the new Excel template. For more information, see "[Edit spreadsheet report feed settings](/help/search-social-commerce/legacy-ui/reports/automation/spreadsheet-feeds/spreadsheet-feed-edit.md)."
+To resolve the issue, update the spreadsheet feed to include data aggregated daily. This task includes updating the report template, generating a report using the template, creating a custom [!DNL Microsoft Excel] template using the report, and then updating the feed settings to include the new Excel template. For more information, see "[Manage spreadsheet report feeds](/help/search-social-commerce/reports/spreadsheet-feeds-manage.md)."
 +++
   
 +++A spreadsheet feed results in an Internal Error.
 This error may happen if you change the columns in the report template but don't update the [!DNL Microsoft Excel] template accordingly.
 
-To resolve the issue, update the spreadsheet feed to include the new columns. This task includes updating the report template, generating a report using the template, creating a custom [!DNL Excel] template using the report, and then updating the feed settings to include the new Excel template. For more information, see "[Edit spreadsheet report feed settings](/help/search-social-commerce/legacy-ui/reports/automation/spreadsheet-feeds/spreadsheet-feed-edit.md)."
+To resolve the issue, update the spreadsheet feed to include the new columns. This task includes updating the report template, generating a report using the template, creating a custom [!DNL Excel] template using the report, and then updating the feed settings to include the new Excel template. For more information, see "[Manage spreadsheet report feeds](/help/search-social-commerce/reports/spreadsheet-feeds-manage.md)."
 +++
   
 +++When I try to open a spreadsheet feed in [!DNL Excel], [!DNL Excel] reports an "unreadable content" error, and data is removed from the recovered content.
 When the [!DNL Microsoft Excel] template doesn't sort data by start date in ascending order, the spreadsheet feed may include blank rows. In particular, [!DNL Excel] reports the error "Excel found unreadable content in '<*report name*>.xlsx.' Do you want to recover the contents of the workbook? If you trust the source of this workbook, click yes." If you click "Yes," you get the following message: "Removed Records: Cell information from /xl/worksheets/sheet1.xml part," and the spreadsheet feed includes blank rows.
 
-To resolve the issue, edit the [!DNL Excel] template associated with the feed to sort data by [!DNL Start date in Ascending (Oldest to Newest) order], and then upload the updated template via the spreadsheet feed settings. For more information, see "[Edit spreadsheet report feeds](/help/search-social-commerce/legacy-ui/reports/automation/spreadsheet-feeds/spreadsheet-feed-edit.md)."
+To resolve the issue, edit the [!DNL Excel] template associated with the feed to sort data by [!DNL Start date in Ascending (Oldest to Newest) order], and then upload the updated template via the spreadsheet feed settings. For more information, see "[Manage spreadsheet report feeds](/help/search-social-commerce/reports/spreadsheet-feeds-manage.md)."
 +++
