@@ -7,7 +7,7 @@ feature: DSP Custom Reports
 
 You can deliver DSP custom report data to [!DNL Google Sheets] and use the native [!DNL Google Sheets] connector in [!DNL Google Data Studio] to build dashboards. DSP delivers the report data to a spreadsheet; [!DNL Data Studio] reads the spreadsheet rather than connecting directly to DSP.
 
-<!-- Author review before publication: Confirm release availability and end-to-end delivery. The supplied delivery plan specifies clear-and-overwrite, but the delivery implementation wasn't found. Verify empty results, formats, metadata/header removal, numeric/date handling, size limits, and delivery-error notifications. Verify report editing and copying: the inspected UI loads existing subscriptions without restoring the spreadsheet and worksheet metadata used to save Google Sheets targets. -->
+<!-- Author review before publication: Confirm release availability and end-to-end delivery. The supplied workflow specifies replacement rather than appending; the delivery implementation wasn't found for independent verification. Verify empty results, formats, metadata/header removal, numeric/date handling, size limits, and delivery-error notifications. Verify report editing and copying: the inspected UI loads existing subscriptions without restoring the spreadsheet and worksheet metadata used to save Google Sheets targets. -->
 
 [!DNL Google Sheets] destinations aren't supported for [!UICONTROL Household Conversions] reports.
 
@@ -21,11 +21,13 @@ Use a dedicated worksheet for DSP delivery. Keep enrichment data and formulas in
 
 ## Configure report delivery
 
-1. Follow the procedure in "[Create a report destination](/help/dsp/reports/report-destinations/report-destination-create.md)" to create a [!DNL Google Sheets] destination using the [service-account credentials](/help/dsp/reports/report-destinations/report-destination-settings.md#google-sheets).
+1. Follow the procedure in "[Create a report destination](/help/dsp/reports/report-destinations/report-destination-create.md)" to create a [!DNL Google Sheets] destination using the **[!UICONTROL GCP Key (JSON content)]** for the service account. See the [credential requirements](/help/dsp/reports/report-destinations/report-destination-settings.md#google-sheets).
 
-1. Follow the procedure in "[Create a custom report](report-create.md)" to configure the report data and schedule. Select **[!UICONTROL Google Sheets]** as the **[!UICONTROL Destination Type]**, and complete the [[!UICONTROL Google Sheets] delivery settings](report-settings.md#google-sheets-delivery) to specify the target spreadsheet and worksheet.
+1. Follow the procedure in "[Create a custom report](report-create.md)" to configure the report data and schedule delivery. Select **[!UICONTROL Google Sheets]** as the **[!UICONTROL Destination Type]**, choose the saved destination from **[!UICONTROL GCP Key]**, and enter the **[!UICONTROL Spreadsheet ID]** and **[!UICONTROL Sheet Name]**. See the [delivery settings](report-settings.md) for field requirements.
 
 1. After the report runs, verify that the expected data is available in the spreadsheet.
+
+Each delivery replaces the existing report data in the target worksheet rather than appending new rows.
 
 ## Connect the spreadsheet to [!DNL Data Studio]
 
