@@ -34,7 +34,7 @@ You configure product groups at the ad group level to determine which products i
 
 When the same product is included in more than one campaign, the ad network first uses the campaign priority to determine which campaign (and associated bid) is eligible for the ad auction. When all campaigns have the same priority, the campaign with the highest bid is eligible.
 
-For more information about [!DNL Google] shopping campaigns and ads, see "[Implement [!DNL Google Ads] shopping campaigns](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-shopping-campaigns.md)" and the [Google Ads documentation](https://support.google.com/google-ads/answer/3455481?visit_id=638205553638977410-2592024034&rd=1). For more information about [!DNL Microsoft] shopping campaigns, see "[Implement [!DNL Microsoft Advertising] shopping campaigns](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/microsoft-shopping-campaigns.md)" and the [[!DNL Microsoft Advertising] documentation](https://help.bingads.microsoft.com/#apex/3/en/50903/1-500).
+For more information about [!DNL Google] shopping campaigns and ads, see "[Implement [!DNL Google Ads] shopping campaigns](/help/search-social-commerce/manage/special-workflows/google-shopping-campaigns.md)" and the [Google Ads documentation](https://support.google.com/google-ads/answer/3455481?visit_id=638205553638977410-2592024034&rd=1). For more information about [!DNL Microsoft] shopping campaigns, see "[Implement [!DNL Microsoft Advertising] shopping campaigns](/help/search-social-commerce/manage/special-workflows/microsoft-shopping-campaigns.md)" and the [[!DNL Microsoft Advertising] documentation](https://help.bingads.microsoft.com/#apex/3/en/50903/1-500).
 
 >[!NOTE]
 >
@@ -347,6 +347,6 @@ This template overrides templates at higher levels and is used only for units wi
 
 >[!MORELIKETHIS]
 >
->* [Implement [!DNL Google Ads] shopping campaigns](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-shopping-campaigns.md)
->* [Implement [!DNL Microsoft Advertising] shopping campaigns](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/microsoft-shopping-campaigns.md)
+>* [Implement [!DNL Google Ads] shopping campaigns](/help/search-social-commerce/manage/special-workflows/google-shopping-campaigns.md)
+>* [Implement [!DNL Microsoft Advertising] shopping campaigns](/help/search-social-commerce/manage/special-workflows/microsoft-shopping-campaigns.md)
 >* [The [!UICONTROL Product Group Report]](/help/search-social-commerce/reports/management/basic-advanced/product-group-report.md)

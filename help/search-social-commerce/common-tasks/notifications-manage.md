@@ -59,7 +59,7 @@ You can view your notifications, mark notifications as read or unread, and delet
 
     * **[!UICONTROL Direct File Upload]**: Notifications that an account data file was uploaded, or an account data upload failed, via [manual account data upload](/help/search-social-commerce/manage/accounts/data-upload-accounts/upload-account-data.md). <!-- Verify description-->
 
-    * **[!UICONTROL File Upload to Cloud Storage]**: Notifications that an account data file was uploaded, or an account data upload failed, via [account data upload to an [!DNL Amazon] [!DNL S3] bucket](/help/search-social-commerce/manage/accounts/data-upload-accounts/upload-account-data.md). <!-- Verify description-->
+    * **[!UICONTROL File Upload to Cloud Storage]**: Notifications that an account data file was uploaded, or an account data upload failed, via [account data upload to an [!DNL Amazon] [!DNL S3] bucket](/help/search-social-commerce/manage/accounts/data-upload-accounts/upload-account-data.md#data-upload-s3). <!-- Verify description-->
 
   * [!UICONTROL Network Errors]
 
