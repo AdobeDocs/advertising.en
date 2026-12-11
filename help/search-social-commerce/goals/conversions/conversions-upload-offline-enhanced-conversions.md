@@ -106,7 +106,7 @@ For more instructions for formatting and hashing the data, see the [!DNL Microso
 
 >[!MORELIKETHIS]
 >
->* [Implement [!DNL Google Ads] enhanced conversions for leads](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-enhanced-conversions-leads.md)
->* [Implement [!DNL Microsoft Advertising] enhanced offline conversions](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/microsoft-enhanced-conversions.md)
+>* [Implement [!DNL Google Ads] enhanced conversions for leads](/help/search-social-commerce/manage/special-workflows/google-enhanced-conversions-leads.md)
+>* [Implement [!DNL Microsoft Advertising] enhanced offline conversions](/help/search-social-commerce/manage/special-workflows/microsoft-enhanced-conversions.md)
 >* [Create a conversion action for a [!DNL Google Ads] enhanced conversion for leads](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/conversion-action-google.md)
 >* [Upload Search, Social, & Commerce-tracked conversion metrics to [!DNL Google Ads]](/help/search-social-commerce/legacy-ui/tools/conversion-metrics-upload-to-google.md)

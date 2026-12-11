@@ -143,6 +143,13 @@ role_v2:
       + [[!DNL Microsoft Advertising] keyword settings](/help/search-social-commerce/manage/keywords/keyword-settings-microsoft.md)
       + [[!DNL Yandex] keyword settings](/help/search-social-commerce/manage/keywords/keyword-settings-yandex.md)
   + [Manage shopping product groups](/help/search-social-commerce/manage/product-groups-manage.md)
+  + Implementing campaigns, ads, and conversions with unique workflows {#special-workflows}
+    + [Implement [!DNL Google Ads] enhanced conversions for leads](/help/search-social-commerce/manage/special-workflows/google-enhanced-conversions-leads.md)
+    + [Implement [!DNL Google Ads] dynamic search ads](/help/search-social-commerce/manage/special-workflows/google-dynamic-search-ads.md)
+    + [Implement [!DNL Google Ads] performance max campaigns](/help/search-social-commerce/manage/special-workflows/google-performance-max-campaigns.md)
+    + [Implement [!DNL Google Ads] shopping campaigns](/help/search-social-commerce/manage/special-workflows/google-shopping-campaigns.md)
+    + [Implement [!DNL Microsoft Advertising] enhanced conversions for offline conversions](/help/search-social-commerce/manage/special-workflows/microsoft-enhanced-conversions.md)
+    + [Implement [!DNL Microsoft Advertising] shopping campaigns](/help/search-social-commerce/manage/special-workflows/microsoft-shopping-campaigns.md)
 + Reports {#reports}
   + [Advertising insights](/help/search-social-commerce/reports/insights.md)
   + Scheduled reports {#scheduled}
@@ -444,13 +451,6 @@ role_v2:
           + [Post campaign data generated from feeds to ad networks](/help/search-social-commerce/legacy-ui/campaign-management/inventory-feeds/propagated-data-post.md)
           + [Stop a posting job for inventory feed data](/help/search-social-commerce/legacy-ui/campaign-management/inventory-feeds/stop-job.md)
           + [Statuses of data generated from feeds](/help/search-social-commerce/legacy-ui/campaign-management/inventory-feeds/propagated-data-status.md)
-      + Implementing campaigns, ads, and conversions with unique workflows{#special-workflows}
-        + [Implement [!DNL Google Ads] enhanced conversions for leads](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-enhanced-conversions-leads.md)
-        + [Implement [!DNL Google Ads] dynamic search ads](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-dynamic-search-ads.md)
-        + [Implement [!DNL Google Ads] performance max campaigns](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-performance-max-campaigns.md)
-        + [Implement [!DNL Google Ads] shopping campaigns](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-shopping-campaigns.md)
-        + [Implement [!DNL Microsoft Advertising] enhanced conversions for offline conversions](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/microsoft-enhanced-conversions.md)
-        + [Implement [!DNL Microsoft Advertising] shopping campaigns](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/microsoft-shopping-campaigns.md)
       + [Manually synchronize ad network data](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/sync-network.md)
     + [Assign campaigns to a portfolio](/help/search-social-commerce/legacy-ui/campaign-management/campaign-assign-to-portfolio.md)
     + [Remove campaigns from a portfolio](/help/search-social-commerce/legacy-ui/campaign-management/campaign-remove-from-portfolio.md)

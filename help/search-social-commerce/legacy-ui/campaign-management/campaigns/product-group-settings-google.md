@@ -60,4 +60,4 @@ This template overrides templates at higher levels and is used only for units wi
 >* [About shopping product groups](product-group-about.md)
 >* [Manage shopping product groups](product-group-manage.md)
 >* [Shopping campaign product filters](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/shopping-campaign-product-filters.md)
->* [Implement [!DNL Google Ads] shopping campaigns](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-shopping-campaigns.md)
+>* [Implement [!DNL Google Ads] shopping campaigns](/help/search-social-commerce/manage/special-workflows/google-shopping-campaigns.md)

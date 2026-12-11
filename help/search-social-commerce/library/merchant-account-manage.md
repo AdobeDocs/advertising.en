@@ -141,5 +141,5 @@ When you disable a merchant account, Search, Social, & Commerce doesn't log in t
 >[!MORELIKETHIS]
 >
 >* [About ad network accounts](/help/search-social-commerce/manage/accounts/ad-network-account-about.md)
->* [Implement [!DNL Google Ads] shopping campaigns](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-shopping-campaigns.md)
->* [Implement [!DNL Microsoft Advertising] shopping campaigns](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/microsoft-shopping-campaigns.md)
+>* [Implement [!DNL Google Ads] shopping campaigns](/help/search-social-commerce/manage/special-workflows/google-shopping-campaigns.md)
+>* [Implement [!DNL Microsoft Advertising] shopping campaigns](/help/search-social-commerce/manage/special-workflows/microsoft-shopping-campaigns.md)
