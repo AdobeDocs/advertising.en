@@ -272,6 +272,7 @@ role_v2:
     + [Manage shared sitelink extensions](/help/search-social-commerce/library/extensions/sitelink-extension-manage.md)
     + [Manage [!DNL Google Ads] shared callout extensions](/help/search-social-commerce/library/extensions/callout-extension-manage.md)
     + [Manage ad extension associations](/help/search-social-commerce/library/extensions/ad-extension-association-manage.md)
+  + [Manage merchant center accounts](/help/search-social-commerce/library/merchant-account-manage.md)
 + Tracking {#tracking}
   + [About tracking](/help/search-social-commerce/tracking/tracking-about.md)
   + Click tracking {#click-tracking}

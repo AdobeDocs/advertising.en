@@ -31,9 +31,7 @@ You can set up shopping campaigns by using [inventory feed templates](/help/sear
 
 1. Set up your [!DNL Microsoft Merchant Center] account and populate it with product data.
 
-1. [Allow Search, Social, & Commerce to download data from the [!DNL Microsoft Merchant Center] account](/help/search-social-commerce/legacy-ui/campaign-management/accounts/merchant-account-manage.md#create-merchant-account) in the legacy UI.
-
-   To add a merchant center account, [switch to the legacy UI](/help/search-social-commerce/getting-started/ui-switch.md). In the new UI, [!UICONTROL Library] > [!UICONTROL Products] provides read-only views of existing merchant center accounts and products.
+1. [Allow Search, Social, & Commerce to download data from the [!DNL Microsoft Merchant Center] account](/help/search-social-commerce/library/merchant-account-manage.md#create-merchant-account).
 
 1. [Create a campaign](/help/search-social-commerce/manage/campaigns/campaign-manage.md#campaign-create) with **[!UICONTROL Campaign Type]** set to **[!UICONTROL Shopping Network]** on the [!UICONTROL Basic Settings] tab.
 
