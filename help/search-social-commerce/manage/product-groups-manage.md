@@ -101,7 +101,7 @@ Before you can create product groups with specific attributes, you must first cr
 
 >[!TIP]
 >
->To create many account components at once, use [campaign bulksheets](/help/search-social-commerce/legacy-ui/campaign-management/bulksheets/bulksheet-about.md).
+>To create many account components at once, use [campaign bulksheets](/help/search-social-commerce/set-up/bulksheets/about.md).
 
 1. In the main menu, click **[!UICONTROL Manage] > [!UICONTROL Product Groups]**.
 

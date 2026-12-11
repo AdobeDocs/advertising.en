@@ -49,11 +49,11 @@ You can view your notifications, mark notifications as read or unread, and delet
 
 * [!UICONTROL Campaign Management]
 
-  * **[!UICONTROL Bulksheets]**: Notifications that a [bulksheet operation](/help/search-social-commerce/legacy-ui/campaign-management/bulksheets/bulksheet-about.md) was completed or failed.<!-- Update link once file for new UI available-->
+  * **[!UICONTROL Bulksheets]**: Notifications that a [bulksheet operation](/help/search-social-commerce/set-up/bulksheets/about.md) was completed or failed.<!-- Update link once file for new UI available-->
 
   * **[!UICONTROL Manager Account Missing]**: Notifications that Search, Social, & Commerce is missing the credentials for an [ad network manager account](/help/search-social-commerce/set-up/manager-account-manage.md), which are required for the correct setup of critical functions.<!-- Moving to Campaign Management > Setup Errors at some point -->
 
-  * **[!UICONTROL UI Actions]**: Notifications that your jobs that are performed in the background were completed or failed. The job types include [bulksheet jobs](/help/search-social-commerce/legacy-ui/campaign-management/bulksheets/bulksheet-about.md)<!-- Update link once file for new UI available-->, bulk edit jobs within the data table or using the toolbar, entity assignment jobs, or other actions within the user interface (such as synchronizing with ad networks, pasting rows, or renaming entities). Entity assignments include assigning or unassigning a [label classification value](/help/search-social-commerce/set-up/label-classifications-manage.md) to any entity, assigning a campaign to a portfolio, and [assigning or unassigning a bid constraint to an entity](/help/search-social-commerce/goals/constraints-manage.md).
+  * **[!UICONTROL UI Actions]**: Notifications that your jobs that are performed in the background were completed or failed. The job types include [bulksheet jobs](/help/search-social-commerce/set-up/bulksheets/about.md)<!-- Update link once file for new UI available-->, bulk edit jobs within the data table or using the toolbar, entity assignment jobs, or other actions within the user interface (such as synchronizing with ad networks, pasting rows, or renaming entities). Entity assignments include assigning or unassigning a [label classification value](/help/search-social-commerce/set-up/label-classifications-manage.md) to any entity, assigning a campaign to a portfolio, and [assigning or unassigning a bid constraint to an entity](/help/search-social-commerce/goals/constraints-manage.md).
 
   * [!UICONTROL Data Upload]
 
@@ -67,11 +67,11 @@ You can view your notifications, mark notifications as read or unread, and delet
 
     * **[!UICONTROL Account Missing]**: Notifications that Search, Social, & Commerce is missing the credentials for an [ad network account](/help/search-social-commerce/manage/accounts/api-accounts/api-account-manage.md).
 
-    * **[!UICONTROL Manager Account Auth Error]**: Notifications that Search, Social, & Commerce was unable to sync with an [ad network manager account](/help/search-social-commerce/legacy-ui/admin/manager-accounts.md) because of invalid credentials or an invalid or expired authorization token.<!-- Update link once file for new UI available-->
+    * **[!UICONTROL Manager Account Auth Error]**: Notifications that Search, Social, & Commerce was unable to sync with an [ad network manager account](/help/search-social-commerce/set-up/manager-account-manage.md) because of invalid credentials or an invalid or expired authorization token.<!-- Update link once file for new UI available-->
 
 * [!UICONTROL Insights & Reports]
 
-  * **[!UICONTROL Advertising Insights]**: Notifications that [an [!DNL Advertising Insight]](/help/search-social-commerce/legacy-ui/advertising-insights/insight-about.md) was completed or failed.
+  * **[!UICONTROL Advertising Insights]**: Notifications that [an [!DNL Advertising Insight]](/help/search-social-commerce/reports/insights.md) was completed or failed.
 
   * **[!UICONTROL Custom Alerts]**: Notifications that [alert instances](/help/search-social-commerce/common-tasks/alerts-manage.md) were triggered for an alert template.
 
@@ -109,7 +109,7 @@ In Campaign Management:
 
     * **[!UICONTROL Adobe Analytics Tracking Setup Error]**: Notifications that an account-level landing page suffix is incorrect due to missing or incorrect [AMO ID (`s_kwcid` parameter)](/help/integrations/analytics/ids.md).
   
-    * **[!UICONTROL Manager Account Missing]**: Notifications that Search, Social, & Commerce is missing the credentials for an [ad network manager account](/help/search-social-commerce/legacy-ui/admin/manager-accounts.md), which are required for the correct setup of critical functions.
+    * **[!UICONTROL Manager Account Missing]**: Notifications that Search, Social, & Commerce is missing the credentials for an [ad network manager account](/help/search-social-commerce/set-up/manager-account-manage.md), which are required for the correct setup of critical functions.
 
 -->
 
