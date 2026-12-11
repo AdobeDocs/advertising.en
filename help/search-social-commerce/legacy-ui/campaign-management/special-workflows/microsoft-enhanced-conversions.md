@@ -30,7 +30,7 @@ topic_v2:
 
 Within Search, Social, & Commerce, you can:
 
-* View your existing enhanced conversions for offline conversions.
+* [View your existing enhanced conversions for offline conversions](/help/search-social-commerce/goals/conversions/conversion-metrics-manage.md) in [!UICONTROL Goals] > [!UICONTROL Conversions] on the [!UICONTROL Other Networks] tab.
 
   Search, Social, & Commerce syncs your existing enhanced conversions daily at 05:00 in the advertiser's time zone.
 
@@ -44,7 +44,7 @@ To use this feature, complete the following steps.
 
 1. [Set up an enhanced conversion goal within [!DNL Microsoft Advertising]](https://help.ads.microsoft.com/#apex/ads/en/60178).
 
-1. As often as needed, upload first-party data, including hashed email addresses or telephone numbers, to attribute to the conversion for a specified account. You can complete this step from within either [Search, Social, & Commerce](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/upload-data-offline-conversions.md) or within [!DNL Microsoft Advertising].
+1. As often as needed, upload first-party data, including hashed email addresses or telephone numbers, to attribute to the conversion for a specified account. You can complete this step from within either [Search, Social, & Commerce](/help/search-social-commerce/goals/conversions/conversions-upload-offline-enhanced-conversions.md) or within [!DNL Microsoft Advertising].
 
    * Within Search, Social, & Commerce, you can download a template in [!DNL Microsoft Excel] format, enter your conversion data and save the file locally, and then upload the edited file.
    
@@ -54,4 +54,4 @@ To use this feature, complete the following steps.
 
 >[!MORELIKETHIS]
 >
->* [Upload offline conversion data for enhanced conversions](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/upload-data-offline-conversions.md)
+>* [Upload offline conversion data for enhanced conversions](/help/search-social-commerce/goals/conversions/conversions-upload-offline-enhanced-conversions.md)

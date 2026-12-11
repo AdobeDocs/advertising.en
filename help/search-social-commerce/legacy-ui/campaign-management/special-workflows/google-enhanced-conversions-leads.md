@@ -32,7 +32,7 @@ topic_v2:
 
 Within Search, Social, & Commerce, you can:
 
-* View your existing enhanced conversions for leads.<!-- Where is this? -->
+* [View your existing enhanced conversions for leads](/help/search-social-commerce/goals/conversions/conversion-metrics-manage.md) in [!UICONTROL Goals] > [!UICONTROL Conversions] on the [!UICONTROL Other Networks] tab.
 
   Search, Social, & Commerce syncs your existing enhanced conversions for leads daily at 05:00 in the advertiser's time zone.
 
@@ -56,11 +56,11 @@ To use this feature, complete the following steps. The steps to create conversio
 
    For instructions, see the [!DNL Google Ads] help to create tags for enhanced conversions for leads [using a [!DNL Google] tag](https://support.google.com/google-ads/answer/11021502) or [using [!DNL Google Tag Manager]](https://support.google.com/google-ads/answer/11347292).
 
-1. Create a conversion action for the enhanced conversion for leads within either [Search, Social, & Commerce](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/conversion-action-google.md) or [Google Ads](https://support.google.com/google-ads/answer/12216226).
+1. Create a conversion action for the enhanced conversion for leads within either [Search, Social, & Commerce](/help/search-social-commerce/goals/conversions/conversion-action-google-create.md) or [Google Ads](https://support.google.com/google-ads/answer/12216226).
 
-   If you create the conversion action within Search, Social, & Commerce, specify the **Type of Conversion** as *Import Conversion* or *Import.*
+   If you create the conversion action within Search, Social, & Commerce, select **[!UICONTROL Create Conversion]** as the **[!UICONTROL Setup Method]** and **[!UICONTROL Import conversion]** as the **[!UICONTROL Type of conversions]**. You can create conversion actions for individual [!DNL Google Ads] accounts, not at a manager account level.
 
-1. As often as needed, upload first-party data, including hashed email addresses or telephone numbers, to attribute to the conversion for a specified account. You can complete this step from within either [Search, Social, & Commerce](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/upload-data-offline-conversions.md) or using [!DNL Google Data Manager].   
+1. As often as needed, upload first-party data, including hashed email addresses or telephone numbers, to attribute to the conversion for a specified account. You can complete this step from within either [Search, Social, & Commerce](/help/search-social-commerce/goals/conversions/conversions-upload-offline-enhanced-conversions.md) or using [!DNL Google Data Manager].
    
    * Within Search, Social, & Commerce, you can download a template in [!DNL Microsoft Excel] format, enter your conversion data and save the file locally, and then upload the edited file. The template includes columns to indicate if user consent was given for uploading data to [!DNL Google] for advertising purposes and for ad personalization purposes.
    
@@ -70,5 +70,5 @@ To use this feature, complete the following steps. The steps to create conversio
 
 >[!MORELIKETHIS]
 >
->* [Create a conversion action for a [!DNL Google Ads] enhanced conversion for leads](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/conversion-action-google.md)
->* [Upload offline conversion data for enhanced conversions](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/upload-data-offline-conversions.md)
+>* [Create a conversion action for a [!DNL Google Ads] enhanced conversion for leads](/help/search-social-commerce/goals/conversions/conversion-action-google-create.md)
+>* [Upload offline conversion data for enhanced conversions](/help/search-social-commerce/goals/conversions/conversions-upload-offline-enhanced-conversions.md)
