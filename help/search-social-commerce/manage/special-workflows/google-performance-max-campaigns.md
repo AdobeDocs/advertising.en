@@ -48,3 +48,27 @@ You can set up performance max campaigns individually from the [!UICONTROL Manag
 1. Click **[!UICONTROL Review and Save]**, review the settings, and then click **[!UICONTROL Create]**.
 
 1. (Optional) Add the campaign to a hybrid portfolio for optimization.
+
+## Best practices
+
+* Organize each asset group around a common theme, such as a product category or service type. You can combibe assets in the same group to create an ad, so make sure they work together. Provide a variety of high-quality text, image, and video assets to support more ad formats and inventory. See the [!DNL Google Ads] help "[How asset groups work](https://support.google.com/google-ads/answer/10724748?hl=en)."
+
+* Run new campaigns for at least six weeks to give [!DNL Google Ads] machine learning time to gather data and optimize performance before evaluating results. Avoid frequent changes to budgets, bid strategies, or campaign status during this initial learning period. See the [!DNL Google Ads] help "[Optimization tips for Performance Max campaign for all business types](https://support.google.com/google-ads/answer/11385582?hl=en)."
+
+## Interaction with search campaigns
+
+Performance max campaigns complement keyword-based search campaigns. [!DNL Google Ads] determines which eligible ad serves when multiple campaigns in the same account can match a search:
+
+* An eligible exact match keyword that's identical to the search term has priority over performance max campaigns. This isn't a blanket preference for search keywords of every match type.
+
+* Identical phrase and broad match keywords and performance max search themes have the next level of priority. For candidates that aren't identical to the search term, [!DNL Google Ads] considers relevance. When candidates have equal priority, the ad with the highest ad rank is prioritized.
+
+* For searches eligible for both [!DNL AI Max] search term matching and performance max, [!DNL Google Ads] uses ad rank to select the ad that serves.
+
+These preferences depend on eligibility. Budget restrictions, targeting, low search volume, or disapproved ads or landing pages can prevent a search campaign from serving. The preferences also don't apply to shopping ad formats.
+
+For details and exceptions, see the [!DNL Google Ads] help "[About ad group and asset group prioritization within a Google Ads account](https://support.google.com/google-ads/answer/2756257?hl=en)" and "[Frequently asked questions about AI Max for Search campaigns](https://support.google.com/google-ads/answer/15913066?hl=en)."
+
+## Performance max for travel goals in [!DNL Google Ads]
+
+[!DNL Google Ads] also offers performance max for travel goals to help hotels drive bookings across its advertising channels. These campaigns use property-specific asset groups and can suggest images, headlines, descriptions, and URLs from hotel data. You can create property lists in [!DNL Google Ads] or link an existing [!DNL Hotel Center] account, and use property-specific reporting to evaluate each hotel's performance. Set up travel goal campaigns directly within [!DNL Google Ads]. For property-specific setup and reporting, see the [!DNL Google Ads] help "[About Performance Max for travel goals](https://support.google.com/google-ads/answer/12200336?hl=en)" and "[About travel goals onboarding](https://support.google.com/google-ads/answer/12415140?hl=en)."
