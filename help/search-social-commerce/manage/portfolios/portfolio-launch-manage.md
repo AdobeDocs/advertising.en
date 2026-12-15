@@ -25,13 +25,19 @@ Adobe Advertising works with each advertiser to set up the data required to laun
 
 Launching a portfolio means changing its status to optimized so that Search, Social, & Commerce begins optimizing it. The actions performed depend on the portfolio type and campaign bid strategies; see "[About portfolios](portfolio-about.md#optimization-by-bid-strategy)."
 
-## Initial portfolio setup tasks {#initial-setup}
+Use the [portfolio lifecycle workflow](#portfolio-workflow) for initial setup and ongoing management. For guidance specific to portfolios with campaign- and ad group-level optimization, see the [optimization considerations](#campaign-ad-group-optimization).
+
+## Portfolio lifecycle workflow {#portfolio-workflow}
+
+### Initial setup and launch {#initial-setup}
 
 After campaign data is available in Adobe Advertising, use the following workflow. The linked topics provide detailed instructions and requirements.
 
 1. Create a business objective unless you'll use an existing one. See "[Create an objective](/help/search-social-commerce/goals/objectives/objective-create.md)."
 
 1. Create the portfolio, assign its objective and campaigns, and configure its settings. See "[Create a portfolio](portfolio-create.md)" and "[Portfolio settings](portfolio-settings.md)."
+
+   For portfolios with campaign- and ad group-level optimization, also review "[About portfolios](portfolio-about.md#conversion-data)" for conversion data requirements and the [launch considerations](#launch-considerations) below.
 
 1. (Optional; eligible bid units in legacy keyword-level portfolios) Set up bidding constraints. See "[Manage constraints](/help/search-social-commerce/goals/constraints-manage.md)."
 
@@ -41,7 +47,7 @@ After campaign data is available in Adobe Advertising, use the following workflo
 
 1. Review the launch requirements, then change the active portfolio's status to **[!UICONTROL Optimized]**. See "[Change the status of a portfolio](portfolio-change-status.md)."
 
-## Ongoing portfolio management tasks {#ongoing-management}
+### Ongoing management {#ongoing-management}
 
 After launch, continue to evaluate results and adjust the portfolio as needed:
 
@@ -57,15 +63,49 @@ After launch, continue to evaluate results and adjust the portfolio as needed:
 
 For monitoring cadence, reports, and guidance on making these changes, see "[Monitoring and managing portfolio performance](portfolio-monitor-manage-performance.md)."
 
-### Change the portfolio status as needed {#manage-status}
+#### Change the portfolio status as needed {#manage-status}
 
 Change the portfolio status to pause or resume modeling and optimization, or delete an inactive portfolio when it is no longer needed.
 
 For instructions, see "[Change the status of a portfolio](portfolio-change-status.md)." For the complete status definitions, see "[About portfolios](portfolio-about.md#portfolio-status)."
 
-### Understand when changes take effect {#execution-timing}
+#### Understand when changes take effect {#execution-timing}
 
 For bid, bid adjustment, and campaign budget execution times, see "[Automated bid cycles for portfolios](portfolio-automated-bid-cycles.md)."
+
+## Considerations for portfolios with campaign- and ad group-level optimization {#campaign-ad-group-optimization}
+
+The following launch and testing considerations supplement the [initial setup and launch](#initial-setup) and [ongoing management](#ongoing-management) workflow for portfolios with campaign- and ad group-level optimization. For guidance on when to use these optimization levels, see "[About portfolios](portfolio-about.md#when-to-use)."
+
+### Launch considerations {#launch-considerations}
+
+Initially, use a daily spending strategy with a spend target based on recent actual spend and a campaign budget multiplier of 1.5-2.0. A multiplier isn't a hard spending limit; use a lower value if the market is volatile or the budget isn't flexible. See "[About portfolios](portfolio-about.md#campaign-budgets)" for how campaign budget limits are calculated.
+
+Within the ad network, disable shared budgets and shared bid strategies for campaigns assigned to the portfolio.
+
+Before enabling optimization, follow "[Establish a baseline for portfolio performance](portfolio-establish-baseline.md)."
+
+### Testing optimization {#testing}
+
+Use a pretest and posttest comparison to distinguish the effect of a bid strategy change from the effect of portfolio optimization.
+
+#### [!DNL Google Ads] {#testing-google}
+
+1. Test changing the campaign bid strategy from CPC to smart bidding outside of portfolios.
+
+1. Compare smart bidding campaigns outside of portfolios with campaigns in portfolios with campaign- or ad group-level optimization.
+
+>[!IMPORTANT]
+>
+>Don't use a test setup in which the control and experiment campaigns share a budget or changing one campaign's budget changes both budgets. Search, Social, & Commerce needs to manage campaign budgets independently to test portfolio optimization.
+
+#### [!DNL Microsoft Advertising] {#testing-microsoft}
+
+When testing objective upload, compare performance before and after the campaigns begin optimizing to the uploaded objective metrics. Measure changes in ROI and conversion rate for those metrics in the ad network.
+
+Avoid seasonal periods, large budget changes, and changes unrelated to the test so that the comparison isolates the effect of using the uploaded metrics.
+
+For objective upload setup, see "[Enable uploading of objectives to ad networks](/help/search-social-commerce/goals/objectives/objective-upload-to-networks.md)."
 
 >[!MORELIKETHIS]
 >

@@ -63,6 +63,81 @@ Search, Social, & Commerce uses click and conversion data to model performance a
 
 For tracking options, see "[About tracking for Search, Social, & Commerce](/help/search-social-commerce/tracking/tracking-about.md)." For conversion and attribution data supplied through integrations, see "[Overview of [!DNL Analytics for Advertising]](/help/integrations/analytics/overview.md)" and "[Overview of the integration between Adobe Advertising and [!DNL Adobe Customer Journey Analytics]](/help/integrations/customer-journey-analytics/overview.md)."
 
+## Optimization levels and bid-strategy support {#optimization-by-bid-strategy}
+
+The optimization level determines how Search, Social, & Commerce manages the portfolio. The campaign or ad group bid strategy determines which actions Search, Social, & Commerce and the ad network perform.
+
+### Optimization levels {#portfolio-types}
+
+* *Campaign-level optimization:* Search, Social, & Commerce optimizes campaign budgets and supported cost per acquisition (CPA) or return on ad spend (ROAS) targets at the campaign level, as well as bids for CPC campaigns.
+
+* *Ad group-level optimization:* Search, Social, & Commerce optimizes supported CPA or ROAS targets at the ad group level. Campaign budgets are still managed at the campaign level, and bids can be optimized for CPC campaigns.
+
+* *Keyword-level optimization:* Search, Social, & Commerce optimizes keyword-level bids and campaign budgets. This is the legacy optimization level.
+
+Campaign- and ad group-level optimization combine Search, Social, & Commerce models with the ad networks' bidding technologies. For smart bidding campaigns, the ad network controls auction-time bids using signals such as the search term, language, and operating system.
+
+Campaign- or ad group-level optimization is recommended even when the portfolio contains only CPC campaigns. For configuration details and considerations when changing the optimization level, see "[Portfolio settings](portfolio-settings.md)."
+
+### When to consider campaign- or ad group-level optimization {#when-to-use}
+
+Consider these optimization levels when:
+
+* A portfolio's performance has plateaued or declined.
+
+* You want to test smart bidding using familiar Search, Social, & Commerce controls.
+
+* You want to use smart bidding with third-party automation and oversight.
+
+* The account contains many broad match keywords.
+
+### Support by bid strategy {#bid-strategy-support}
+
+The following table lists the supported actions for each campaign or ad group bid strategy. The bid unit column identifies the supported optimization level by ad network. Portfolios with campaign- and ad group-level optimization can also optimize keyword bids for CPC campaigns, so the portfolio's optimization level and an individual campaign's bid unit aren't necessarily the same.
+
+For campaigns with manual CPC bidding, Search, Social, & Commerce can optimize bids directly. For campaigns with automated bidding, the ad network controls final bids, while Search, Social, & Commerce can optimize supported campaign budgets and bid strategy targets.
+
+>[!NOTE]
+>
+>"Smart bidding" and "automated bidding" often are used interchangeably, but they're not the same thing. Smart bidding refers only to [!DNL Google Ads] and [!DNL Microsoft Advertising] automated bidding strategies that use auction-time bidding, which means that the ad network optimizes for conversions or conversion values at the time of each auction.
+
+<!-- Add "Frequency of Bidding (or other actions, like adjusting campaign budget or bid adjustment values?) -->
+
+| Bid Strategy | Smart Bidding? | Keyword-/Product Group-Level Bid? | Support Level | Objective Type | Bid Unit | What Does Adobe Set? | What Does the Ad Network Set? |
+|---|---|---|---|---|---|---|---|
+| Manual CPC ([!DNL Google Ads]-only option) | &mdash; | Yes | Create, Edit, Optimize | Single or multi-property objective with any weight value | Keyword + Match Type + Campaign | Keyword bid, campaign budget, bid adjustment values | n/a |
+| ECPC (Enhanced CPC) | Yes | Yes | Create, Edit, Optimize | Single or multi-property objective with any weight value | Keyword + Match Type + Campaign | Keyword bid, campaign budget | Adjusts bids in real time |
+| Maximize Clicks[^1] | &mdash; | &mdash; | Create, Edit, Optimize | None; optimizes towards clicks only | Campaign | Campaign budget | Adjusts bid in real time to maximize clicks within the budget |
+| Maximize Conversions<br>(with or without TCPA) | Yes | &mdash; | Create, Edit, Optimize | Single-property objective using a weight of 1 | Campaign or ad group ([!DNL Google Ads])<br>Campaign only ([!DNL Microsoft Advertising]) | Campaign budget, Target CPA when set<br>TCPA can be a standalone bid strategy in [!DNL Microsoft Advertising]) | Adjusts bid in real time to maximize orders/leads within the budget, meeting a CPA goal when the target is set |
+| Maximize Conversion Value<br>(with or without TROAS) | Yes | &mdash; | Create, Edit, Optimize | Multi-property objective with any weight value, or single-property objective with a weight value greater than 1 (to represent a monetary value) | Campaign or ad group ([!DNL Google Ads])<br>Campaign only ([!DNL Microsoft Advertising]) | Campaign budget, Target ROAS when set<br>TROAS can be a standalone bid strategy in [!DNL Microsoft Advertising]) | Adjusts bids in real time to maximize revenue/profit within the budget, meeting an ROAS goal when the target is set |
+| Target Impression Share | &mdash; | &mdash; | Create, Edit | n/a | n/a | n/a - can't be assigned to a portfolio | Adjusts bids in real time to meet an impression share goal |
+
+[^1]: The [!UICONTROL Maximize Clicks] bid strategy setting on the ad network isn't the same as the Search, Social, & Commerce objective [!UICONTROL Maximize Clicks]. If the bid strategy is [!UICONTROL Maximize Clicks], then you should assign it only to a portfolio with campaign-level or ad group-level optimization, not a portfolio with keyword-level optimization.
+
+### Conversion data requirements for campaign- and ad group-level optimization {#conversion-data}
+
+For portfolios with campaign- and ad group-level optimization, Search, Social, & Commerce and the ad network must optimize to the same conversion metrics. The supported sources depend on the campaigns and objective in the portfolio. Check with your Adobe Account Team if you're unsure which source is best for your organization.
+
+#### [!DNL Google Ads]-tracked conversions {#google-conversions}
+
+For portfolios with campaign- and ad group-level optimization that contain only [!DNL Google Ads] campaigns, you can use an objective containing only [!DNL Google Ads]-tracked conversions, each with a weight of 1. The selected conversions must match those for which [!DNL Google Ads] optimizes the campaigns in the portfolio.
+
+For available metrics and data syncing, see "[[!DNL Google Ads] conversion data](/help/search-social-commerce/tracking/google-conversion-data.md)."
+
+#### [!DNL Microsoft Advertising]-tracked conversions {#microsoft-conversions}
+
+For portfolios with campaign- and ad group-level optimization that contain only [!DNL Microsoft Advertising] campaigns, you can use an objective containing only [!DNL Microsoft Advertising]-tracked conversions, each with a weight of 1. The selected conversions must match those for which [!DNL Microsoft Advertising] optimizes the campaigns in the portfolio.
+
+For available metrics and data syncing, see "[[!DNL Microsoft Advertising] conversion data](/help/search-social-commerce/tracking/microsoft-conversion-data.md)."
+
+#### [!DNL Adobe] and other first-party conversion data {#first-party-conversions}
+
+To use objectives that include Adobe Advertising-tracked conversions, [!DNL Adobe Analytics]-tracked standard and custom metrics, or conversions from first-party enterprise feeds for campaign- and ad group-level optimization, enable objective upload.
+
+These portfolios can include [!DNL Google Ads] and [!DNL Microsoft Advertising] campaigns with CPC and supported automated bidding strategies, as well as CPC campaigns from other ad networks.
+
+For setup and conversion-goal requirements, see "[Enable uploading of objectives to ad networks](/help/search-social-commerce/goals/objectives/objective-upload-to-networks.md)."
+
 ## Forecasting and modeling {#forecasting-models}
 
 Search, Social, & Commerce uses forecasting models to estimate campaign performance at different spend levels. The optimization capability uses these forecasts to make allocation decisions, and simulations help you evaluate potential changes before applying them.
@@ -97,7 +172,7 @@ For optimized and active portfolios with the same objective and currency, the [!
 
 Learning and exposure options help test new or under-tested bid units instead of allocating the entire budget to established performers:
 
-* *Learning* uses [!UICONTROL Set Learning Budget] to allocate a percentage of the portfolio's spend target to testing unlearned bid units. This option applies to hybrid campaign-level and legacy keyword-level optimization.
+* *Learning* uses [!UICONTROL Set Learning Budget] to allocate a percentage of the portfolio's spend target to testing unlearned bid units. This option applies to campaign-level and legacy keyword-level optimization.
 
 * *Zero impression exposure* uses [!UICONTROL Manually manage zero impression bid units] to increase bids for CPC bid units that lack enough data to generate cost models, using specified increments, intervals, and bid limits. Spending can exceed the allotted learning budget.
 
@@ -105,7 +180,7 @@ Learning and exposure options help test new or under-tested bid units instead of
 
 Intraday optimization helps respond to changes during the current day. The available options depend on the portfolio type and campaign bid strategies:
 
-* [!UICONTROL Enable Intraday Pacing] adjusts campaign budgets multiple times a day without permanently changing the portfolio's daily spend target. It applies to hybrid campaign- and ad group-level portfolios containing only [!DNL Google Ads] and [!DNL Microsoft Advertising] smart bidding campaigns.
+* [!UICONTROL Enable Intraday Pacing] adjusts campaign budgets multiple times a day without permanently changing the portfolio's daily spend target. It applies to portfolios with campaign- and ad group-level optimization that contain only [!DNL Google Ads] and [!DNL Microsoft Advertising] smart bidding campaigns.
 
 * [!UICONTROL Enable Intraday Model And Optimize] retrieves additional click and cost data, updates models, and adjusts bids as needed during the day. It applies to [!DNL Google Ads] and [!DNL Microsoft Advertising] campaigns in legacy keyword-level portfolios.
 
@@ -156,29 +231,6 @@ Audience and location exclusions aren't optimized. Each adjustment type is calcu
 ### Brand exposure {#brand-awareness}
 
 Brand keywords may assist conversions after a later click on a non-brand keyword, even without receiving direct conversion credit. Evaluate conversion paths to identify terms that may warrant greater exposure. For eligible bid units in optimized legacy keyword-level portfolios, constraints can support brand exposure but override the optimizer's bidding decisions. For evaluation guidance, see "[Monitoring and managing portfolio performance](portfolio-monitor-manage-performance.md#brand-strategy)."
-
-## Optimization support by bid strategy {#optimization-by-bid-strategy}
-
-Campaigns are eligible for optimization based on the campaign or ad group bid strategy.
-
-For campaigns with manual CPC bidding, Search, Social, & Commerce can optimize bids directly. For campaigns with automated bidding, the ad network controls final bids, while Search, Social, & Commerce can optimize supported campaign budgets and bid strategy targets. The following table lists the supported actions for each bid strategy.
-
->[!NOTE]
->
->"Smart bidding" and "automated bidding" often are used interchangeably, but they're not the same thing. Smart bidding refers only to [!DNL Google Ads] and [!DNL Microsoft Advertising] automated bidding strategies that use auction-time bidding, which means that the ad network optimizes for conversions or conversion values at the time of each auction.
-
-<!-- Add "Frequency of Bidding (or other actions, like adjusting campaign budget or bid adjustment values?) -->
-
-| Bid Strategy | Smart Bidding? | Keyword-/Product Group-Level Bid? | Support Level | Objective Type | Bid Unit | What Does Adobe Set? | What Does the Ad Network Set? |
-|---|---|---|---|---|---|---|---|
-| Manual CPC ([!DNL Google Ads]-only option) | &mdash; | Yes | Create, Edit, Optimize | Single or multi-property objective with any weight value | Keyword + Match Type + Campaign | Keyword bid, campaign budget, bid adjustment values | n/a |
-| ECPC (Enhanced CPC) | Yes | Yes | Create, Edit, Optimize | Single or multi-property objective with any weight value | Keyword + Match Type + Campaign | Keyword bid, campaign budget | Adjusts bids in real time |
-| Maximize Clicks[^1] | &mdash; | &mdash; | Create, Edit, Optimize | None; optimizes towards clicks only | Campaign | Campaign budget | Adjusts bid in real time to maximize clicks within the budget |
-| Maximize Conversions<br>(with or without TCPA) | Yes | &mdash; | Create, Edit, Optimize | Single-property objective using a weight of 1 | Campaign or ad group ([!DNL Google Ads])<br>Campaign only ([!DNL Microsoft Advertising]) | Campaign budget, Target CPA when set<br>TCPA can be a standalone bid strategy in [!DNL Microsoft Advertising]) | Adjusts bid in real time to maximize orders/leads within the budget, meeting a CPA goal when the target is set |
-| Maximize Conversion Value<br>(with or without TROAS) | Yes | &mdash; | Create, Edit, Optimize | Multi-property objective with any weight value, or single-property objective with a weight value greater than 1 (to represent a monetary value) | Campaign or ad group ([!DNL Google Ads])<br>Campaign only ([!DNL Microsoft Advertising]) | Campaign budget, Target ROAS when set<br>TROAS can be a standalone bid strategy in [!DNL Microsoft Advertising]) | Adjusts bids in real time to maximize revenue/profit within the budget, meeting an ROAS goal when the target is set |
-| Target Impression Share | &mdash; | &mdash; | Create, Edit | n/a | n/a | n/a - can't be assigned to a portfolio | Adjusts bids in real time to meet an impression share goal |
-
-[^1]: The [!UICONTROL Maximize Clicks] bid strategy setting on the ad network isn't the same as the Search, Social, & Commerce objective [!UICONTROL Maximize Clicks]. If the bid strategy is [!UICONTROL Maximize Clicks], then you should assign it only to a portfolio with campaign-level or ad group-level optimization, not a portfolio with keyword-level optimization.
 
 ## Portfolio statuses {#portfolio-status}
 

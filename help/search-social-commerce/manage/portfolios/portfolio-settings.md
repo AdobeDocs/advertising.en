@@ -25,6 +25,8 @@ topic_v2:
 
 *Beta feature*
 
+For portfolio-type descriptions and optimization support by bid strategy, see "[About portfolios](portfolio-about.md#optimization-by-bid-strategy)."
+
 For more information about the portfolio settings, see the Optimization Guide, which is available from within Search, Social, & Commerce.
 
 >[!MORELIKETHIS]
