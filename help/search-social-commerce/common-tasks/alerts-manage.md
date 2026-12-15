@@ -23,6 +23,33 @@ When an alert instance is triggered for an alert template:
 
 <!-- This doesn't seem to be true as of 5/22 -- check on this behavior:    * The alert is listed in the [!UICONTROL Notifications] center in the applicable entity view, which is available from the right toolbar. Notifications remain in the [!UICONTROL Notifications] center unless you delete them or mark them as read. -->
 
+## Example use cases
+
+Use the following examples to identify performance issues and account configuration gaps. Replace the example thresholds with values appropriate for your business, and select the conversion metric that represents your goal.
+
+The columns available under [!UICONTROL Alert me when] depend on the advertiser and the entity selected under [!UICONTROL What entity to monitor?]. Use only columns and operators available for that entity. For calculated measures such as CPA, ROI, or a tracking ratio, select an existing metric or first [create a custom metric](/help/search-social-commerce/common-tasks/custom-metrics/custom-metric-create.md) and confirm that it appears in the condition list. You can't enter a formula directly in an alert condition.
+
+All conditions in an alert are joined using AND. To trigger an alert when any one of multiple conditions is met, create a separate alert template for each condition.
+
+In the expressions below, *X* represents your threshold and *Conversions* represents your selected conversion metric. The expressions summarize the conditions to select in the UI; they aren't formulas to enter.
+
+| Use case | Entity to monitor | Example conditions and data window | Purpose |
+|---|---|---|---|
+| High CPA or low ROI | [!UICONTROL Campaign] or [!UICONTROL Ad Group] | CPA `>` *X*<br>Separate alert: ROI `<` *X*<br>Window: [!UICONTROL Last 7 Days], or another range with enough conversions. Match each threshold to the selected metric's definition and units. | Identify campaigns or ad groups that aren't meeting efficiency goals. For spend without conversions, use the "High cost without conversions" example rather than a CPA ratio with a zero denominator. |
+| High cost without conversions | [!UICONTROL Campaign] or [!UICONTROL Ad Group] | [!UICONTROL Cost] `>` *X* AND *Conversions* `= 0`<br>Window: [!UICONTROL Last 7 Days]. | Identify spend that isn't producing the desired conversions. |
+| High CPC for brand traffic | [!UICONTROL Campaign], [!UICONTROL Ad Group], or [!UICONTROL Keyword] | [!UICONTROL CPC] `>` *X* AND name `contains "brand"`<br>Window: [!UICONTROL Last 7 Days]. Replace the name condition with your brand naming convention or an available label classification condition. | Identify rising click costs for your brand traffic. Use a naming convention or label that reliably distinguishes brand traffic. |
+| Keyword clicks without conversions | [!UICONTROL Keyword] | [!UICONTROL Clicks] `>` *X* AND *Conversions* `= 0`<br>Window: [!UICONTROL Last 7 Days]. | Identify keywords that attract clicks without producing the desired conversions. |
+| Keyword impressions without clicks | [!UICONTROL Keyword] | [!UICONTROL Impressions] `>` *X* AND [!UICONTROL Clicks] `= 0`<br>Window: [!UICONTROL Last 7 Days]. | Identify keywords with exposure but no click-through activity. |
+| Ad impressions without cost | [!UICONTROL Ad] | [!UICONTROL Impressions] `>` *X* AND [!UICONTROL Cost] `= 0`<br>Window: [!UICONTROL Last 7 Days]. | Identify ads with impressions but no recorded cost. Review clicks and click-through rate to evaluate engagement. |
+| Active campaigns without spend | [!UICONTROL Campaign] | [!UICONTROL Status] `= active` AND [!UICONTROL Cost] `= 0`<br>Window: [!UICONTROL Yesterday]. | Identify unexpected inactivity. Investigate delivery, approvals, budgets, billing, and data synchronization as appropriate. |
+| Active campaigns without conversions | [!UICONTROL Campaign] | [!UICONTROL Status] `= active` AND *Conversions* `= 0`<br>Window: [!UICONTROL Yesterday], or [!UICONTROL Last 7 Days] for campaigns with lower conversion volume. | Identify possible delivery, site, or tracking issues. Review traffic and normal conversion volume before drawing conclusions. |
+| Low Adobe Analytics instances-to-clicks ratio | [!UICONTROL Campaign] | Instances-to-clicks ratio `< 0.5` AND [!UICONTROL Clicks] `> 0`<br>Window: [!UICONTROL Yesterday]. First create a custom numeric metric for `instances / clicks` using the available [!DNL Analytics] instances metric. | Flag a ratio below 50% for investigation. Use the actual imported metric name, and confirm that the custom metric is available as an alert condition. |
+| No Adobe Analytics page views | [!UICONTROL Campaign] | Page views `= 0`<br>Window: [!UICONTROL Yesterday]. Requires an imported [!DNL Analytics] page-view metric available as an alert condition. | Identify campaigns with no recorded page views. Review traffic and data availability to distinguish inactivity from a possible site or tracking issue. |
+| Active campaigns without a portfolio | [!UICONTROL Campaign] | [!UICONTROL Status] `= active` AND [!UICONTROL Portfolio] `=` [!UICONTROL unassigned]. | Identify campaigns that may need to be assigned to a portfolio. Review whether the lack of an assignment is intentional. |
+| Active campaigns without a label | [!UICONTROL Campaign] | [!UICONTROL Status] `= active` AND label classification `=` [!UICONTROL unassigned]. Requires that classification column and operator to be available. | Identify missing labels that can cause incomplete segmentation in reports. Create a separate template for each classification you need to check independently. |
+
+For examples that use conversions or [!DNL Analytics] metrics, allow for normal reporting and attribution delays when choosing the data window and notification time. An alert identifies matching conditions; it doesn't establish the cause of an issue.
+
 ## The [!UICONTROL Custom Alerts] view
 
 To open the [!UICONTROL Custom Alerts] panel, click ![Custom Alert](/help/search-social-commerce/assets/custom-alert.png "Custom Alert") in the upper right.
