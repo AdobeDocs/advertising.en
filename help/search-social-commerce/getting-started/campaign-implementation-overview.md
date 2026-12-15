@@ -77,7 +77,7 @@ This checklist provides the account and campaign details for the broader [implem
 
    Confirm that cost, click, and conversion data is available for each campaign. Compare conversion data with the appropriate source, including [!DNL Google Ads] and [!DNL Microsoft Advertising] when applicable. Use consistent date ranges and attribution settings when comparing reports.
 
-   For a new portfolio, [activate it](/help/search-social-commerce/manage/portfolios/portfolio-change-status.md) to gather and model data. Validate the data and portfolio settings before enabling optimization.
+   For a new portfolio, [activate it](/help/search-social-commerce/manage/portfolios/portfolio-change-status.md) to gather and model data. Validate the data and portfolio settings before enabling optimization. See "[Establish a baseline for portfolio performance](/help/search-social-commerce/manage/portfolios/portfolio-establish-baseline.md)."
 
 1. **(Optional) Launch portfolio optimization.**
 

@@ -192,7 +192,7 @@ When you remove a campaign from a portfolio, Search, Social, & Commerce can't op
 
 The action is logged in the portfolio's change history.
 
-For more information about optimization, see the Optimization Guide, which is available from within Search, Social, & Commerce.
+For more information about optimization, see "[About portfolios](/help/search-social-commerce/manage/portfolios/portfolio-about.md)."
 
 1. In the main menu, click **[!UICONTROL Manage] > [!UICONTROL Portfolios]**.
 
