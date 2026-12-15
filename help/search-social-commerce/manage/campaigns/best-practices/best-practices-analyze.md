@@ -27,7 +27,7 @@ Advanced reports can help you make strategic decisions about the keywords and ma
 
 * Be conservative in excluding websites from your campaigns because content and market changes can rapidly change the value of a site's traffic.
 
-For more information about adjusting your keywords and campaign settings, see "Adjusting the portfolio strategies"  in the Portfolios section of the Optimization Guide, which is available from within Search, Social, & Commerce.<!-- verify convention for referencing Optimization Guide here -->
+For more information about adjusting your keywords and campaign settings, see "[Monitoring and managing portfolio performance](/help/search-social-commerce/manage/portfolios/portfolio-monitor-manage-performance.md#growth-opportunities)."
 
 >[!TIP]
 >

@@ -37,7 +37,7 @@ Spend recommendation reports include the following data:
 
 * Two donut charts showing the spend and expected revenue or click distribution by portfolio for 1\) the current spend targets and 2\) the proposed spend targets.
 
-* A bar chart for each of the portfolios, showing the recommended daily spend (cost) and predicted revenue distribution or click distribution when you maintain the current total daily spend target across all selected portfolios, or for a proposed total spend target. You can optionally apply the recommended spend targets to the selected portfolios, which affects bidding in the next bid execution cycle.
+* A bar chart for each of the portfolios, showing the recommended daily spend (cost) and predicted revenue distribution or click distribution when you maintain the current total daily spend target across all selected portfolios, or for a proposed total spend target. You can optionally apply the recommended spend targets to the selected portfolios, which affects bidding in the [next bid execution cycle](/help/search-social-commerce/manage/portfolios/portfolio-automated-bid-cycles.md).
 
 ## Available actions
 

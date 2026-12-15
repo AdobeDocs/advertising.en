@@ -48,7 +48,7 @@ All changes to the portfolio status are logged in the portfolio's change history
      >[!NOTE]
      >
      >* You can change the status to optimized only if the portfolio is already active and contains at least one active campaign with at least one active ad and keyword/placement.
-     >* Before you change the status to optimized, you must implement conversion tracking tags in the advertiser's webpages. In addition, the best practice is to perform a baseline analysis.
+     >* Before you change the status to optimized, you must implement conversion tracking tags in the advertiser's webpages. In addition, the best practice is to [perform a baseline analysis](portfolio-establish-baseline.md).
      >* When you launch a new portfolio, make sure that the start date is today or later.
      >* Avoid changing the portfolio in the first week after optimization, even though performance is volatile.
      >* Once Search, Social, & Commerce begins optimizing a portfolio, let it manage all future campaign budget and (when applicable) bid change (when applicable). Search, Social, & Commerce will overwrite any changes you make from within the ad network.

@@ -57,6 +57,8 @@ To enable portfolio optimization, [create a portfolio](/help/search-social-comme
 
 For the detailed setup sequence, see "[Set up ad network accounts and campaigns](/help/search-social-commerce/getting-started/campaign-implementation-overview.md)."
 
+For portfolio setup and launch, see "[Overview of launching and managing portfolios](/help/search-social-commerce/manage/portfolios/portfolio-launch-manage.md)."
+
 ## Monitor campaign and portfolio performance {#monitor-performance}
 
 The account team, agency, or advertiser is responsible for monitoring performance and making adjustments, according to the terms of the service agreement. Routinely:
@@ -72,6 +74,8 @@ The account team, agency, or advertiser is responsible for monitoring performanc
 * Use [simulations](/help/search-social-commerce/plan/simulations/simulation-about.md), when available, to evaluate the predicted effects of different spending levels.
 
 * Investigate differences between your reported conversions and source data. See the guidance for [!DNL Google Ads] and [!DNL Microsoft Advertising] conversion data in the related links.
+
+For portfolio-specific monitoring and adjustment guidance, see "[Monitoring and managing portfolio performance](/help/search-social-commerce/manage/portfolios/portfolio-monitor-manage-performance.md)."
 
 ## Adjust campaigns and portfolios
 
