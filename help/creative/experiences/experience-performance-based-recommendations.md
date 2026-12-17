@@ -20,7 +20,7 @@ topic_v2:
 ---
 # Performance-based recommendations for standard ads
 
-*Beta feature for opted-in users*
+*Beta feature*
 
 The **[!UICONTROL Recommendations]** feature provides suggestions for changing individual ad elements, such as headlines, CTAs, and background images, in standard ads used in your experiences. Review the recommendations and their projected impact on your key performance indicators (KPIs), and then use the [!UICONTROL Ad Variations Generator] to create new variations of eligible flexible HTML5 display creatives.
 
