@@ -29,16 +29,6 @@ The details required for non-email report destinations vary by destination type.
 >
 > You can also deliver your custom reports to email recipients, which don't require a saved report destination. You can specify email recipients, instead of saved destinations, within the report settings.
 
-## [!UICONTROL S3]
-
-**[!UICONTROL Name]:** A name to help you identify the destination.
-
-**[!UICONTROL S3 Bucket URL]:** The full path to the folder on the [!DNL Amazon Simple Storage Service] (S3) bucket to which the report is uploaded. Example: `s3://dsp_account/reports`
-
-**[!UICONTROL Access Key ID]:** The Access Key ID to the ([!DNL Amazon S3]) bucket (provided by [!DNL Amazon]).
-
-**[!UICONTROL Secret Access Key]:** The Secret Access Key to the ([!DNL Amazon S3]) bucket (provided by [!DNL Amazon]).
-
 ## [!UICONTROL FTP]
 
 **[!UICONTROL Name]:** A name to help you identify the destination.
@@ -53,11 +43,11 @@ The details required for non-email report destinations vary by destination type.
 
 **[!UICONTROL Path (Optional)]:** The server path to which the files are uploaded.
 
-## [!UICONTROL SFTP]
+## [!UICONTROL FTP SSL]
 
 **[!UICONTROL Name]:** A name to help you identify the destination.
 
-**[!UICONTROL Server]:** The host name for the server. 
+**[!UICONTROL Server]:** The host name for the server.
 
 **[!UICONTROL Port]:** The port number to use on the server. The default is *[!UICONTROL 21]*.
 
@@ -67,11 +57,39 @@ The details required for non-email report destinations vary by destination type.
 
 **[!UICONTROL Path (Optional)]:** The server path to which the files are uploaded.
 
-## [!UICONTROL FTP SSL]
+## [!UICONTROL Google Sheets] {#google-sheets}
 
 **[!UICONTROL Name]:** A name to help you identify the destination.
 
-**[!UICONTROL Server]:** The host name for the server.
+**[!UICONTROL GCP Key (JSON content)]:** The complete JSON key content for the [!DNL Google Cloud] service account used for report delivery, not a file name or path. The key must be a valid service-account key that [!DNL Google] accepts. When you save the destination, DSP validates the key with [!DNL Google] but doesn't check access to the report's target spreadsheet or worksheet.
+
+Expand **[!UICONTROL How to create a GCP key]** for instructions to enable the [!DNL Google Sheets API], create a service account, download its JSON key, and share the spreadsheet with the service account as an *[!UICONTROL Editor]*.
+
+Share each target spreadsheet with the service-account email address, which is the `client_email` value in the JSON key, and grant permission to edit it. If you replace the key with credentials for a different service account, then grant the new service account access to all spreadsheets used by linked reports.
+
+If the key is rejected, check that the JSON content is complete and ask your [!DNL Google Cloud] administrator whether the key has been disabled, deleted, or revoked. If [!DNL Google] verification times out or is unavailable, try saving again.
+
+>[!IMPORTANT]
+>
+>The JSON key contains private credentials. Don't include it in reports, spreadsheets, or screenshots.
+
+The destination stores only the credentials. Specify the target spreadsheet and worksheet in the [report settings](/help/dsp/reports/report-settings.md#google-sheets-delivery). For the complete workflow for using the delivered data in [!DNL Google Data Studio] dashboards, see "[Use custom report data in Google Data Studio](/help/dsp/reports/report-google-data-studio.md)."
+
+## [!UICONTROL S3]
+
+**[!UICONTROL Name]:** A name to help you identify the destination.
+
+**[!UICONTROL S3 Bucket URL]:** The full path to the folder on the [!DNL Amazon Simple Storage Service] (S3) bucket to which the report is uploaded. Example: `s3://dsp_account/reports`
+
+**[!UICONTROL Access Key ID]:** The Access Key ID to the ([!DNL Amazon S3]) bucket (provided by [!DNL Amazon]).
+
+**[!UICONTROL Secret Access Key]:** The Secret Access Key to the ([!DNL Amazon S3]) bucket (provided by [!DNL Amazon]).
+
+## [!UICONTROL SFTP]
+
+**[!UICONTROL Name]:** A name to help you identify the destination.
+
+**[!UICONTROL Server]:** The host name for the server. 
 
 **[!UICONTROL Port]:** The port number to use on the server. The default is *[!UICONTROL 21]*.
 

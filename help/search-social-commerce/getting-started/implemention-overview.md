@@ -91,7 +91,7 @@ The following is the general workflow for implementing and using Search, Social,
       >
       >Search, Social, & Commerce still tracks and reports data for campaigns that aren't assigned to portfolios, but it doesn't provide optimization for them.
 
-   1. After enough data is available to create a baseline, the team can [change the portfolio status to optimized](/help/search-social-commerce/manage/portfolios/portfolio-change-status.md) &mdash; allowing Search, Social, & Commerce to optimize bids, budgets, and/or bid strategy targets for the portfolio, based on the portfolio type and campaign bid strategies.
+   1. After enough data is available to [establish a baseline](/help/search-social-commerce/manage/portfolios/portfolio-establish-baseline.md), the team can [change the portfolio status to optimized](/help/search-social-commerce/manage/portfolios/portfolio-change-status.md) &mdash; allowing Search, Social, & Commerce to optimize bids, budgets, and/or bid strategy targets for the portfolio, based on the portfolio type and campaign bid strategies.
    
    See "[About portfolios](/help/search-social-commerce/manage/portfolios/portfolio-about.md)" for optimization support and portfolio statuses.
 

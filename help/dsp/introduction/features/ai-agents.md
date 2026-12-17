@@ -22,7 +22,7 @@ subfeature_v2:
 
 DSP provides AI-assisted agents that use natural language prompts to help you with multiple tasks:
 
-* [Search for conceptual and how-to content](/help/dsp/agent-chat.md)
+* [Search for conceptual and how-to content](/help/dsp/ai-assistant/documentation-search.md)
 
 * Unified AI Assistant:
 

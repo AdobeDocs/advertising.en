@@ -98,4 +98,4 @@ Support isn't available for [!DNL Microsoft Advertising] accounts.
 >
 >* [(New UI) Upload offline conversion data for enhanced conversions](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/upload-data-offline-conversions.md)
 >* [Upload offline conversion data for enhanced conversions](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/upload-data-offline-conversions.md)
->* [Implement [!DNL Google Ads] enhanced conversions for leads](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-enhanced-conversions-leads.md)
+>* [Implement [!DNL Google Ads] enhanced conversions for leads](/help/search-social-commerce/manage/special-workflows/google-enhanced-conversions-leads.md)

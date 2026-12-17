@@ -30,8 +30,9 @@ role_v2:
   
    * (Free-form values) Change the value(s), and then click **Apply**.
 
-
 ## (Legacy UI) Edit settings within a row
+
+See also "[Create and edit campaign data in bulk using Copy and Paste](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/copy-paste.md)."
    
 1. Click inside the cell to make it active.
 
@@ -42,7 +43,3 @@ role_v2:
    * (Dates) Enter a new date, or click ![Calendar](/help/search-social-commerce/assets/calendar.png "Calendar") to open the calendar and [select a new date](/help/search-social-commerce/common-tasks/navigation-editing-selection/calendar.md).
    
    * (Free-form values) Enter a new value, and then click ![Save](/help/search-social-commerce/assets/select.png "Save") or press the **Enter** key.
-
-   >[!MORELIKETHIS]
-   >
-   >* [Create and edit campaign data in bulk using Copy and Paste](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/copy-paste.md)

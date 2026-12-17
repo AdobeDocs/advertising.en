@@ -25,7 +25,7 @@ topic_v2:
 
 Search, Social, & Commerce can use conversion data that's tracked in the following ways:
 
-* **Adobe Advertising-tracked conversions:** The advertiser inserts an Adobe Advertising conversion-tracking tag on each conversion page. The tag sends the conversion data to a tracking server. You can use either the legacy third-party pixel or the newer first-party pixel. See "[Comparison of each conversion tracking method](#conversion-tracking-comparison)."
+* **Adobe Advertising-tracked conversions:** The advertiser inserts an Adobe Advertising conversion-tracking tag on each conversion page. The tag sends the conversion data to a tracking server. You can use either the legacy third-party pixel or the newer first-party pixel. See "[Comparison of each conversion tracking method](#conversion-tracking-comparison)" and "[Generate and implement an Adobe Advertising conversion-tracking tag](/help/search-social-commerce/goals/conversions/conversion-tag-generate.md)."
 
 * **Adobe Analytics conversions:** The advertiser uses Adobe Analytics tracking for all conversions. This option requires an Adobe Advertising-Adobe Analytics integration. See "[Adobe Analytics conversion tracking](conversion-tracking-analytics.md)" for more information.
 

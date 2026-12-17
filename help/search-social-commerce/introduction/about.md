@@ -41,7 +41,7 @@ Multiple types of optimization are available, allowing Search, Social, & Commerc
 
 Depending on your role, you may be able to view portfolio performance simulations, which use predictive modeling to identify your optimal spend point, and detailed forecast accuracy reports. All users can use the Spend Recommendation Tool to identify the optimal budget distribution across portfolios.
 
-For more information, see the Portfolios chapter in the Optimization Guide, which is available within Search, Social, & Commerce.
+For more information, see "[About portfolios](/help/search-social-commerce/manage/portfolios/portfolio-about.md)" and "[Overview of launching and managing portfolios](/help/search-social-commerce/manage/portfolios/portfolio-launch-manage.md)."
 
 ## The advertising management interface
 

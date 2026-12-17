@@ -32,7 +32,7 @@ topic_v2:
 
 *Advertisers with an Adobe Advertising-Adobe Analytics Integration Only*
 
-A common question from users learning about the integration of the Adobe Advertising and [!DNL Marketing Channels] data sets is "What causes the variance in data between the AMO ID and [!DNL Marketing Channels]?" Or, sometimes, "Why is the data broken? I need all metrics to match across the reports." Fortunately, discrepancies don't indicate that the data is "broken," and discrepancies are expected and even desired. Let's look at why the integration was designed this way.
+Differences between the data sets are expected and don't necessarily indicate a data issue.
 
 The two data sets have different primary use cases:
 

@@ -132,7 +132,7 @@ The data table shows the progress of each simulation; the [!UICONTROL Target Mid
 
 Monitor simulation reports in the following situations:
 
-* Before you launch a portfolio to estimate the performance you can expect with the corresponding portfolio settings; use at least two weeks of data. If the simulation results indicate lower performance than you would expect based on historical data for the included campaigns, investigate and resolve the issues before launching the portfolio.
+* Before you launch a portfolio, [establish a performance baseline](/help/search-social-commerce/manage/portfolios/portfolio-establish-baseline.md) to estimate the performance you can expect with the corresponding portfolio settings; use at least two weeks of data. If the simulation results indicate lower performance than you would expect based on historical data for the included campaigns, investigate and resolve the issues before launching the portfolio.
 
 * After any major change to a portfolio, such as adding a campaign or changing the objective. If you make changes to the portfolio's modeling start date, the weight of a conversion metric, or the click value of an objective, then wait until after 17:00 PST the next day to run the simulation, when updated cost and revenue models are available.
 

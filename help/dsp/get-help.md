@@ -25,7 +25,7 @@ You can submit an AI-assisted query across all [!DNL DSP] and (advertisers with 
 
 ## Search for information using an AI-assisted chat interface 
 
-See "[Search for product documentation using an AI-assisted chat interface](/help/dsp/agent-chat.md)."
+See "[Search for product documentation using an AI-assisted chat interface](/help/dsp/ai-assistant/documentation-search.md)."
 
 ## Open a full user guide
 

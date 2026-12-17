@@ -76,14 +76,18 @@ role_v2:
   + [About managing campaigns and portfolios](/help/search-social-commerce/manage/manage-about.md)
   + Portfolios {#portfolios}
     + [About portfolios](/help/search-social-commerce/manage/portfolios/portfolio-about.md)
-    + [Manage portfolio groups](/help/search-social-commerce/manage/portfolios/portfolio-group-manage.md)
+    + [Overview of launching and managing portfolios](/help/search-social-commerce/manage/portfolios/portfolio-launch-manage.md)
     + [Create a portfolio](/help/search-social-commerce/manage/portfolios/portfolio-create.md)
     + [Duplicate a portfolio](/help/search-social-commerce/manage/portfolios/portfolio-duplicate.md)
     + [Edit portfolio details](/help/search-social-commerce/manage/portfolios/portfolio-edit.md)
     + [Bulk edit portfolio settings using bulksheet files](/help/search-social-commerce/manage/portfolios/portfolio-bulksheets.md)
     + [Rename a portfolio](/help/search-social-commerce/manage/portfolios/portfolio-rename.md)
-    + [Change the status of a portfolio](/help/search-social-commerce/manage/portfolios/portfolio-change-status.md)
     + [Portfolio settings](/help/search-social-commerce/manage/portfolios/portfolio-settings.md)
+    + [Establish a baseline for portfolio performance](/help/search-social-commerce/manage/portfolios/portfolio-establish-baseline.md)
+    + [Change the status of a portfolio](/help/search-social-commerce/manage/portfolios/portfolio-change-status.md)
+    + [Monitoring and managing portfolio performance](/help/search-social-commerce/manage/portfolios/portfolio-monitor-manage-performance.md)
+    + [Automated bid cycles for portfolios](/help/search-social-commerce/manage/portfolios/portfolio-automated-bid-cycles.md)
+    + [Manage portfolio groups](/help/search-social-commerce/manage/portfolios/portfolio-group-manage.md)
     + [Run and download simulations from the [!UICONTROL Portfolios] view](/help/search-social-commerce/manage/portfolios/portfolio-create-simulation.md)
     + [View a performance graph in the [!UICONTROL Portfolios] view](/help/search-social-commerce/manage/portfolios/portfolio-view-performance-graph.md)
     + [View portfolio performance details](/help/search-social-commerce/manage/portfolios/portfolio-details.md)
@@ -143,6 +147,13 @@ role_v2:
       + [[!DNL Microsoft Advertising] keyword settings](/help/search-social-commerce/manage/keywords/keyword-settings-microsoft.md)
       + [[!DNL Yandex] keyword settings](/help/search-social-commerce/manage/keywords/keyword-settings-yandex.md)
   + [Manage shopping product groups](/help/search-social-commerce/manage/product-groups-manage.md)
+  + Implementing campaigns, ads, and conversions with unique workflows {#special-workflows}
+    + [Implement [!DNL Google Ads] enhanced conversions for leads](/help/search-social-commerce/manage/special-workflows/google-enhanced-conversions-leads.md)
+    + [Implement [!DNL Google Ads] dynamic search ads](/help/search-social-commerce/manage/special-workflows/google-dynamic-search-ads.md)
+    + [Implement [!DNL Google Ads] performance max campaigns](/help/search-social-commerce/manage/special-workflows/google-performance-max-campaigns.md)
+    + [Implement [!DNL Google Ads] shopping campaigns](/help/search-social-commerce/manage/special-workflows/google-shopping-campaigns.md)
+    + [Implement [!DNL Microsoft Advertising] enhanced conversions for offline conversions](/help/search-social-commerce/manage/special-workflows/microsoft-enhanced-conversions.md)
+    + [Implement [!DNL Microsoft Advertising] shopping campaigns](/help/search-social-commerce/manage/special-workflows/microsoft-shopping-campaigns.md)
 + Reports {#reports}
   + [Advertising insights](/help/search-social-commerce/reports/insights.md)
   + Scheduled reports {#scheduled}
@@ -212,8 +223,8 @@ role_v2:
         + [Model accuracy report settings](/help/search-social-commerce/reports/management/model-accuracy/model-accuracy-report-settings.md)
     + [Manage report templates](/help/search-social-commerce/reports/report-templates-manage.md)
     + [FTP access to reports](/help/search-social-commerce/reports/ftp-reports.md)
-    + [How attribution rules are calculated](https://experienceleague.adobe.com/en/docs/advertising/search-social-commerce/reports/attribution-rules){target="_blank"}
-    + [FAQs About Custom Reports](https://experienceleague.adobe.com/en/docs/advertising/search-social-commerce/legacy-ui/reports/faqs-report){target="_blank"}
+    + [How attribution rules are calculated](/help/search-social-commerce/reports/attribution-rules.md)
+    + [FAQs About Custom Reports](/help/search-social-commerce/reports/faqs-report.md)
   + [Manage spreadsheet report feeds](/help/search-social-commerce/reports/spreadsheet-feeds-manage.md)
   + [View change history logs](/help/search-social-commerce/reports/history-logs.md)
 + Plan {#plan}
@@ -272,6 +283,7 @@ role_v2:
     + [Manage shared sitelink extensions](/help/search-social-commerce/library/extensions/sitelink-extension-manage.md)
     + [Manage [!DNL Google Ads] shared callout extensions](/help/search-social-commerce/library/extensions/callout-extension-manage.md)
     + [Manage ad extension associations](/help/search-social-commerce/library/extensions/ad-extension-association-manage.md)
+  + [Manage merchant center accounts](/help/search-social-commerce/library/merchant-account-manage.md)
 + Tracking {#tracking}
   + [About tracking](/help/search-social-commerce/tracking/tracking-about.md)
   + Click tracking {#click-tracking}
@@ -296,7 +308,6 @@ role_v2:
     + [[!DNL Microsoft Advertising] conversion data in Search, Social, & Commerce](/help/search-social-commerce/tracking/microsoft-conversion-data.md)
     + Adobe Advertising conversion tracking {#advertising-conversion-tracking}
       + [About Adobe Advertising conversion-tracking tags](/help/search-social-commerce/tracking/conversion-tracking-advertising.md)
-      + [Generate and implement an Adobe Advertising conversion tag](https://experienceleague.adobe.com/en/docs/advertising/search-social-commerce/legacy-ui/tools/conversion-tag-generate){target="_blank"}
       + [Format of JavaScript conversion tracking tags version 3](/help/search-social-commerce/tracking/format-conversion-tag-jsv3.md)
       + [Format of JavaScript conversion tracking tags version 2](/help/search-social-commerce/tracking/format-conversion-tag-jsv2.md)
       + [Format of image conversion tracking tags](/help/search-social-commerce/tracking/format-conversion-tag-image.md)
@@ -444,13 +455,6 @@ role_v2:
           + [Post campaign data generated from feeds to ad networks](/help/search-social-commerce/legacy-ui/campaign-management/inventory-feeds/propagated-data-post.md)
           + [Stop a posting job for inventory feed data](/help/search-social-commerce/legacy-ui/campaign-management/inventory-feeds/stop-job.md)
           + [Statuses of data generated from feeds](/help/search-social-commerce/legacy-ui/campaign-management/inventory-feeds/propagated-data-status.md)
-      + Implementing campaigns, ads, and conversions with unique workflows{#special-workflows}
-        + [Implement [!DNL Google Ads] enhanced conversions for leads](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-enhanced-conversions-leads.md)
-        + [Implement [!DNL Google Ads] dynamic search ads](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-dynamic-search-ads.md)
-        + [Implement [!DNL Google Ads] performance max campaigns](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-performance-max-campaigns.md)
-        + [Implement [!DNL Google Ads] shopping campaigns](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-shopping-campaigns.md)
-        + [Implement [!DNL Microsoft Advertising] enhanced conversions for offline conversions](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/microsoft-enhanced-conversions.md)
-        + [Implement [!DNL Microsoft Advertising] shopping campaigns](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/microsoft-shopping-campaigns.md)
       + [Manually synchronize ad network data](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/sync-network.md)
     + [Assign campaigns to a portfolio](/help/search-social-commerce/legacy-ui/campaign-management/campaign-assign-to-portfolio.md)
     + [Remove campaigns from a portfolio](/help/search-social-commerce/legacy-ui/campaign-management/campaign-remove-from-portfolio.md)
@@ -559,8 +563,6 @@ role_v2:
           + [Delete spreadsheet report feeds](/help/search-social-commerce/legacy-ui/reports/automation/spreadsheet-feeds/spreadsheet-feed-delete.md)
           + [Spreadsheet report feed settings](/help/search-social-commerce/legacy-ui/reports/automation/spreadsheet-feeds/spreadsheet-feed-settings.md)
         + [FTP access to reports](/help/search-social-commerce/legacy-ui/reports/automation/ftp-reports.md)
-      + [How attribution rules are calculated](/help/search-social-commerce/reports/attribution-rules.md)
-      + [FAQs About Custom Reports](/help/search-social-commerce/legacy-ui/reports/faqs-report.md)
     + Notifications {#notifications}
       + [About notifications](/help/search-social-commerce/legacy-ui/notifications/notification-about.md)
       + [View your notifications](/help/search-social-commerce/legacy-ui/notifications/notification-view.md)

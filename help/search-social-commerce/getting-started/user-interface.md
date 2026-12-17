@@ -115,7 +115,7 @@ The new user interface features a new main menu on the left, which organizes tas
 
   * **[!UICONTROL Extensions]** List and manage your callout extensions, sitelink extensions, and associations between your ad extensions and account entities.
 
-  * **[!UICONTROL Products]** Opens read-only views of your existing merchant center accounts and products. To add a merchant center account, use the legacy [!UICONTROL Campaigns] > [!UICONTROL Products] view. Return to the legacy user interface by clicking the [[!UICONTROL Switch to Old UI] button](/help/search-social-commerce/getting-started/ui-switch.md).
+  * **[!UICONTROL Products]** View product data. On the [!UICONTROL Accounts] tab, [create and manage merchant center accounts](/help/search-social-commerce/library/merchant-account-manage.md).
 
 <!--
  What's happening to these?
